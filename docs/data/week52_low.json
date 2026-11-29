@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T06:30:36.869Z",
+  "updatedAt": "2026-11-29T07:00:49.227Z",
   "source": "5paisa",
   "count": 50,
   "items": [
@@ -283,15 +283,6 @@
       "volume": "18,000"
     },
     {
-      "name": "MO Nifty PSU Bank ETF",
-      "week52": "101.99",
-      "ltp": "95.20",
-      "gainPct": "-0.7 %",
-      "dayLow": "95.20",
-      "dayHigh": "0.00",
-      "volume": "538"
-    },
-    {
       "name": "Crystal Crop",
       "week52": "283.65",
       "ltp": "263.40",
@@ -344,6 +335,15 @@
       "dayLow": "23.10",
       "dayHigh": "0.00",
       "volume": "60,000"
+    },
+    {
+      "name": "MO Nifty PSU Bank ETF",
+      "week52": "101.99",
+      "ltp": "95.20",
+      "gainPct": "-0.7 %",
+      "dayLow": "95.20",
+      "dayHigh": "0.00",
+      "volume": "538"
     },
     {
       "name": "Soma Textiles",
@@ -436,15 +436,6 @@
       "volume": "9,000"
     },
     {
-      "name": "Vedant Poly Fabs",
-      "week52": "94",
-      "ltp": "41.25",
-      "gainPct": "-9.9 %",
-      "dayLow": "41.25",
-      "dayHigh": "0.00",
-      "volume": "88,800"
-    },
-    {
       "name": "SecureKloud Tech",
       "week52": "27.46",
       "ltp": "12.29",
@@ -452,6 +443,15 @@
       "dayLow": "12.00",
       "dayHigh": "27.70",
       "volume": "16,528"
+    },
+    {
+      "name": "Pansari Develop.",
+      "week52": "388.9",
+      "ltp": "260.00",
+      "gainPct": "5.8 %",
+      "dayLow": "232.05",
+      "dayHigh": "0.00",
+      "volume": "38,726"
     }
   ]
 }

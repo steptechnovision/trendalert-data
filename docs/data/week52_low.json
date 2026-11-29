@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:30:39.346Z",
+  "updatedAt": "2026-11-29T11:00:46.056Z",
   "source": "5paisa",
   "count": 50,
   "items": [
@@ -283,15 +283,6 @@
       "volume": "18,000"
     },
     {
-      "name": "MO Nifty PSU Bank ETF",
-      "week52": "101.99",
-      "ltp": "95.20",
-      "gainPct": "-0.7 %",
-      "dayLow": "95.20",
-      "dayHigh": "0.00",
-      "volume": "538"
-    },
-    {
       "name": "IL&FS Transport",
       "week52": "3.12",
       "ltp": "1.41",
@@ -299,6 +290,15 @@
       "dayLow": "1.35",
       "dayHigh": "3.10",
       "volume": "46,227"
+    },
+    {
+      "name": "MO Nifty PSU Bank ETF",
+      "week52": "101.99",
+      "ltp": "95.20",
+      "gainPct": "-0.7 %",
+      "dayLow": "95.20",
+      "dayHigh": "0.00",
+      "volume": "538"
     },
     {
       "name": "Soma Textiles",
@@ -373,6 +373,24 @@
       "volume": "60,000"
     },
     {
+      "name": "Q-Line Biotech",
+      "week52": "735",
+      "ltp": "380.00",
+      "gainPct": "-2.3 %",
+      "dayLow": "378.00",
+      "dayHigh": "0.00",
+      "volume": "74,000"
+    },
+    {
+      "name": "J.K. Shah Commerce Education",
+      "week52": "218",
+      "ltp": "176.20",
+      "gainPct": "0.2 %",
+      "dayLow": "167.05",
+      "dayHigh": "224.90",
+      "volume": "54,205"
+    },
+    {
       "name": "WPIL",
       "week52": "510.35",
       "ltp": "342.20",
@@ -400,24 +418,6 @@
       "volume": "1,675,536"
     },
     {
-      "name": "Q-Line Biotech",
-      "week52": "735",
-      "ltp": "380.00",
-      "gainPct": "-2.3 %",
-      "dayLow": "378.00",
-      "dayHigh": "0.00",
-      "volume": "74,000"
-    },
-    {
-      "name": "J.K. Shah Commerce Education",
-      "week52": "218",
-      "ltp": "176.20",
-      "gainPct": "0.2 %",
-      "dayLow": "167.05",
-      "dayHigh": "224.90",
-      "volume": "54,205"
-    },
-    {
       "name": "Ashutosh Fibre",
       "week52": "174.5",
       "ltp": "118.70",
@@ -436,22 +436,22 @@
       "volume": "9,000"
     },
     {
-      "name": "Pansari Develop.",
-      "week52": "388.9",
-      "ltp": "260.00",
-      "gainPct": "5.8 %",
-      "dayLow": "232.05",
+      "name": "Vedant Poly Fabs",
+      "week52": "94",
+      "ltp": "41.25",
+      "gainPct": "-9.9 %",
+      "dayLow": "41.25",
       "dayHigh": "0.00",
-      "volume": "38,726"
+      "volume": "88,800"
     },
     {
-      "name": "ARC Insulation",
-      "week52": "89.95",
-      "ltp": "25.10",
-      "gainPct": "-1.2 %",
-      "dayLow": "24.55",
-      "dayHigh": "0.00",
-      "volume": "16,000"
+      "name": "ION Exchange",
+      "week52": "486",
+      "ltp": "273.20",
+      "gainPct": "3.0 %",
+      "dayLow": "261.10",
+      "dayHigh": "485.80",
+      "volume": "580,958"
     }
   ]
 }

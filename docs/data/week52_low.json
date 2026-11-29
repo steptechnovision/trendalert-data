@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T11:00:46.056Z",
+  "updatedAt": "2026-11-29T12:30:46.358Z",
   "source": "5paisa",
   "count": 50,
   "items": [
@@ -283,15 +283,6 @@
       "volume": "18,000"
     },
     {
-      "name": "IL&FS Transport",
-      "week52": "3.12",
-      "ltp": "1.41",
-      "gainPct": "1.4 %",
-      "dayLow": "1.35",
-      "dayHigh": "3.10",
-      "volume": "46,227"
-    },
-    {
       "name": "MO Nifty PSU Bank ETF",
       "week52": "101.99",
       "ltp": "95.20",
@@ -299,6 +290,15 @@
       "dayLow": "95.20",
       "dayHigh": "0.00",
       "volume": "538"
+    },
+    {
+      "name": "IL&FS Transport",
+      "week52": "3.12",
+      "ltp": "1.41",
+      "gainPct": "1.4 %",
+      "dayLow": "1.35",
+      "dayHigh": "3.10",
+      "volume": "46,227"
     },
     {
       "name": "Soma Textiles",
@@ -445,13 +445,13 @@
       "volume": "88,800"
     },
     {
-      "name": "ION Exchange",
-      "week52": "486",
-      "ltp": "273.20",
-      "gainPct": "3.0 %",
-      "dayLow": "261.10",
-      "dayHigh": "485.80",
-      "volume": "580,958"
+      "name": "SecureKloud Tech",
+      "week52": "27.46",
+      "ltp": "12.29",
+      "gainPct": "0.0 %",
+      "dayLow": "12.00",
+      "dayHigh": "27.70",
+      "volume": "16,528"
     }
   ]
 }

@@ -1,519 +1,111 @@
 {
-  "updatedAt": "2026-11-30T03:30:40.565Z",
+  "updatedAt": "2026-11-30T04:00:51.749Z",
   "source": "5paisa",
-  "count": 64,
+  "count": 13,
   "items": [
     {
-      "name": "Adani Enterp.",
-      "ltp": "2640.40",
-      "gainPct": "-0.7 %",
-      "dayLow": "2625.00",
-      "dayHigh": "2695.80",
-      "volume": "1624172"
-    },
-    {
-      "name": "Adani Ports",
-      "ltp": "1880.00",
-      "gainPct": "-1.6 %",
-      "dayLow": "1878.30",
-      "dayHigh": "1945.30",
-      "volume": "6750224"
-    },
-    {
       "name": "Apollo Hospitals",
-      "ltp": "9128.00",
-      "gainPct": "-1.0 %",
-      "dayLow": "9111.50",
-      "dayHigh": "9302.50",
-      "volume": "186188"
-    },
-    {
-      "name": "Asian Paints",
-      "ltp": "2532.60",
-      "gainPct": "-0.4 %",
-      "dayLow": "2508.30",
-      "dayHigh": "2554.80",
-      "volume": "523618"
-    },
-    {
-      "name": "Axis Bank",
-      "ltp": "1380.10",
-      "gainPct": "-2.0 %",
-      "dayLow": "1380.00",
-      "dayHigh": "1407.70",
-      "volume": "5674143"
-    },
-    {
-      "name": "BSE",
-      "ltp": "3945.00",
-      "gainPct": "-1.1 %",
-      "dayLow": "3941.30",
-      "dayHigh": "4079.90",
-      "volume": "4825910"
-    },
-    {
-      "name": "Bajaj Auto",
-      "ltp": "10485.00",
-      "gainPct": "-3.4 %",
-      "dayLow": "10465.00",
-      "dayHigh": "10900.00",
-      "volume": "494313"
-    },
-    {
-      "name": "Bajaj Finance",
-      "ltp": "1080.00",
-      "gainPct": "-1.6 %",
-      "dayLow": "1079.00",
-      "dayHigh": "1106.20",
-      "volume": "6877133"
-    },
-    {
-      "name": "Bajaj Finserv",
-      "ltp": "1849.00",
-      "gainPct": "-2.0 %",
-      "dayLow": "1842.30",
-      "dayHigh": "1890.10",
-      "volume": "667297"
-    },
-    {
-      "name": "Bharti Airtel",
-      "ltp": "2067.90",
-      "gainPct": "-1.7 %",
-      "dayLow": "2056.50",
-      "dayHigh": "2102.50",
-      "volume": "3626984"
-    },
-    {
-      "name": "Cipla",
-      "ltp": "1439.90",
-      "gainPct": "-0.7 %",
-      "dayLow": "1434.90",
-      "dayHigh": "1453.00",
-      "volume": "1003806"
-    },
-    {
-      "name": "Coal India",
-      "ltp": "388.85",
-      "gainPct": "0.0 %",
-      "dayLow": "384.50",
-      "dayHigh": "390.70",
-      "volume": "7264118"
+      "ltp": "9115.00",
+      "gainPct": "-0.1 %",
+      "dayLow": "9105.50",
+      "dayHigh": "9219.00",
+      "volume": "30766"
     },
     {
       "name": "Dr Reddys Labs",
-      "ltp": "1381.70",
-      "gainPct": "-0.7 %",
-      "dayLow": "1374.70",
-      "dayHigh": "1399.80",
-      "volume": "1157680"
-    },
-    {
-      "name": "Eicher Motors",
-      "ltp": "8003.50",
-      "gainPct": "-2.2 %",
-      "dayLow": "8003.50",
-      "dayHigh": "8180.50",
-      "volume": "441446"
-    },
-    {
-      "name": "Eternal",
-      "ltp": "363.00",
-      "gainPct": "-1.3 %",
-      "dayLow": "360.80",
-      "dayHigh": "371.30",
-      "volume": "18960033"
-    },
-    {
-      "name": "Grasim Inds",
-      "ltp": "3124.20",
-      "gainPct": "-1.7 %",
-      "dayLow": "3110.00",
-      "dayHigh": "3221.00",
-      "volume": "367956"
-    },
-    {
-      "name": "HCL Technologies",
-      "ltp": "1424.10",
-      "gainPct": "-3.0 %",
-      "dayLow": "1420.00",
-      "dayHigh": "1464.80",
-      "volume": "3646381"
-    },
-    {
-      "name": "HDFC Bank",
-      "ltp": "857.25",
-      "gainPct": "-0.6 %",
-      "dayLow": "855.30",
-      "dayHigh": "866.25",
-      "volume": "32950848"
-    },
-    {
-      "name": "HDFC Life Insur.",
-      "ltp": "588.45",
-      "gainPct": "-1.0 %",
-      "dayLow": "585.40",
-      "dayHigh": "597.95",
-      "volume": "1973291"
-    },
-    {
-      "name": "Hind. Unilever",
-      "ltp": "2117.20",
-      "gainPct": "-0.6 %",
-      "dayLow": "2114.80",
-      "dayHigh": "2146.80",
-      "volume": "2326338"
-    },
-    {
-      "name": "ICICI Bank",
-      "ltp": "1593.40",
-      "gainPct": "-1.1 %",
-      "dayLow": "1584.90",
-      "dayHigh": "1616.00",
-      "volume": "8937833"
-    },
-    {
-      "name": "ITC",
-      "ltp": "304.70",
-      "gainPct": "-0.8 %",
-      "dayLow": "303.65",
-      "dayHigh": "308.05",
-      "volume": "12535532"
-    },
-    {
-      "name": "Infosys",
-      "ltp": "1151.30",
-      "gainPct": "-2.7 %",
-      "dayLow": "1151.30",
-      "dayHigh": "1179.00",
-      "volume": "10015114"
-    },
-    {
-      "name": "Jio Financial",
-      "ltp": "222.60",
-      "gainPct": "-1.9 %",
-      "dayLow": "222.10",
-      "dayHigh": "228.50",
-      "volume": "10783357"
-    },
-    {
-      "name": "Kotak Mah. Bank",
-      "ltp": "500.00",
-      "gainPct": "-2.0 %",
-      "dayLow": "499.80",
-      "dayHigh": "508.70",
-      "volume": "10623892"
-    },
-    {
-      "name": "Larsen & Toubro",
-      "ltp": "4108.50",
-      "gainPct": "-0.6 %",
-      "dayLow": "4105.00",
-      "dayHigh": "4153.70",
-      "volume": "998067"
-    },
-    {
-      "name": "M & M",
-      "ltp": "3450.00",
-      "gainPct": "-1.1 %",
-      "dayLow": "3438.10",
-      "dayHigh": "3509.00",
-      "volume": "2254367"
-    },
-    {
-      "name": "Maruti Suzuki",
-      "ltp": "13765.00",
-      "gainPct": "-1.8 %",
-      "dayLow": "13700.00",
-      "dayHigh": "14060.00",
-      "volume": "392664"
-    },
-    {
-      "name": "Max Healthcare",
-      "ltp": "1071.30",
-      "gainPct": "-0.9 %",
-      "dayLow": "1066.15",
-      "dayHigh": "1107.70",
-      "volume": "2156891"
-    },
-    {
-      "name": "NTPC",
-      "ltp": "319.75",
-      "gainPct": "-0.2 %",
-      "dayLow": "317.35",
-      "dayHigh": "324.90",
-      "volume": "6659032"
-    },
-    {
-      "name": "Nestle India",
-      "ltp": "1317.00",
-      "gainPct": "-0.3 %",
-      "dayLow": "1309.00",
-      "dayHigh": "1327.90",
-      "volume": "1185311"
-    },
-    {
-      "name": "Reliance Industries",
-      "ltp": "1382.60",
-      "gainPct": "-1.0 %",
-      "dayLow": "1373.10",
-      "dayHigh": "1398.00",
-      "volume": "12173225"
-    },
-    {
-      "name": "SBI",
-      "ltp": "1123.90",
-      "gainPct": "-1.1 %",
-      "dayLow": "1123.05",
-      "dayHigh": "1147.50",
-      "volume": "7996060"
-    },
-    {
-      "name": "Shriram Finance",
-      "ltp": "923.50",
-      "gainPct": "-4.0 %",
-      "dayLow": "918.25",
-      "dayHigh": "963.00",
-      "volume": "20990978"
-    },
-    {
-      "name": "Sun Pharma.Inds.",
-      "ltp": "1899.90",
-      "gainPct": "-0.8 %",
-      "dayLow": "1890.50",
-      "dayHigh": "1917.30",
-      "volume": "1653921"
-    },
-    {
-      "name": "TCS",
-      "ltp": "2572.50",
-      "gainPct": "-2.6 %",
-      "dayLow": "2563.10",
-      "dayHigh": "2629.90",
-      "volume": "3272501"
-    },
-    {
-      "name": "Tata Consumer",
-      "ltp": "1155.00",
-      "gainPct": "-0.8 %",
-      "dayLow": "1147.60",
-      "dayHigh": "1163.30",
-      "volume": "747631"
-    },
-    {
-      "name": "Tata Motors PVeh",
-      "ltp": "258.00",
-      "gainPct": "-1.5 %",
-      "dayLow": "257.50",
-      "dayHigh": "261.80",
-      "volume": "7572767"
-    },
-    {
-      "name": "Tech Mahindra",
-      "ltp": "1813.90",
-      "gainPct": "-2.2 %",
-      "dayLow": "1813.90",
-      "dayHigh": "1869.40",
-      "volume": "1988572"
-    },
-    {
-      "name": "UltraTech Cem.",
-      "ltp": "12578.00",
-      "gainPct": "-1.3 %",
-      "dayLow": "12472.00",
-      "dayHigh": "12834.00",
-      "volume": "258999"
-    },
-    {
-      "name": "Adani Ports",
-      "ltp": "1881.90",
-      "gainPct": "-1.6 %",
-      "dayLow": "1878.60",
-      "dayHigh": "1945.25",
-      "volume": "58217"
-    },
-    {
-      "name": "Asian Paints",
-      "ltp": "2532.25",
-      "gainPct": "-0.4 %",
-      "dayLow": "2509.90",
-      "dayHigh": "2554.00",
-      "volume": "19374"
-    },
-    {
-      "name": "Axis Bank",
-      "ltp": "1380.10",
-      "gainPct": "-2.0 %",
-      "dayLow": "1380.00",
-      "dayHigh": "1406.50",
-      "volume": "271514"
-    },
-    {
-      "name": "Bajaj Finance",
-      "ltp": "1083.00",
-      "gainPct": "-1.5 %",
-      "dayLow": "1079.25",
-      "dayHigh": "1105.95",
-      "volume": "795781"
-    },
-    {
-      "name": "Bajaj Finserv",
-      "ltp": "1848.00",
-      "gainPct": "-2.2 %",
-      "dayLow": "1843.15",
-      "dayHigh": "1888.00",
-      "volume": "29102"
-    },
-    {
-      "name": "Bharti Airtel",
-      "ltp": "2065.00",
-      "gainPct": "-1.3 %",
-      "dayLow": "2057.05",
-      "dayHigh": "2101.25",
-      "volume": "79653"
-    },
-    {
-      "name": "Eternal",
-      "ltp": "362.60",
-      "gainPct": "-1.5 %",
-      "dayLow": "360.75",
-      "dayHigh": "371.25",
-      "volume": "435057"
+      "ltp": "1375.00",
+      "gainPct": "-0.5 %",
+      "dayLow": "1371.90",
+      "dayHigh": "1393.50",
+      "volume": "83572"
     },
     {
       "name": "HCL Technologies",
       "ltp": "1423.80",
-      "gainPct": "-2.8 %",
-      "dayLow": "1420.00",
-      "dayHigh": "1467.00",
-      "volume": "158495"
+      "gainPct": "0.0 %",
+      "dayLow": "1408.10",
+      "dayHigh": "1429.90",
+      "volume": "118935"
     },
     {
-      "name": "HDFC Bank",
-      "ltp": "857.25",
-      "gainPct": "-1.1 %",
-      "dayLow": "856.15",
-      "dayHigh": "866.20",
-      "volume": "1370306"
-    },
-    {
-      "name": "Hind. Unilever",
-      "ltp": "2120.00",
-      "gainPct": "-0.5 %",
-      "dayLow": "2116.50",
-      "dayHigh": "2146.35",
-      "volume": "100585"
-    },
-    {
-      "name": "ICICI Bank",
-      "ltp": "1595.00",
-      "gainPct": "-1.3 %",
-      "dayLow": "1587.00",
-      "dayHigh": "1615.85",
-      "volume": "448150"
-    },
-    {
-      "name": "ITC",
-      "ltp": "304.50",
-      "gainPct": "-0.8 %",
-      "dayLow": "303.60",
-      "dayHigh": "309.75",
-      "volume": "859281"
-    },
-    {
-      "name": "Infosys",
-      "ltp": "1152.00",
-      "gainPct": "-2.6 %",
-      "dayLow": "1151.55",
-      "dayHigh": "1181.70",
-      "volume": "368112"
-    },
-    {
-      "name": "Kotak Mah. Bank",
-      "ltp": "500.05",
-      "gainPct": "-1.8 %",
-      "dayLow": "499.80",
-      "dayHigh": "508.70",
-      "volume": "358793"
-    },
-    {
-      "name": "Larsen & Toubro",
-      "ltp": "4111.25",
-      "gainPct": "-0.7 %",
-      "dayLow": "4108.00",
-      "dayHigh": "4150.25",
-      "volume": "158570"
-    },
-    {
-      "name": "M & M",
-      "ltp": "3453.00",
-      "gainPct": "-1.0 %",
-      "dayLow": "3440.00",
-      "dayHigh": "3508.40",
-      "volume": "239889"
-    },
-    {
-      "name": "Maruti Suzuki",
-      "ltp": "13760.00",
-      "gainPct": "-1.9 %",
-      "dayLow": "13700.00",
-      "dayHigh": "14060.25",
-      "volume": "23321"
-    },
-    {
-      "name": "NTPC",
-      "ltp": "318.40",
-      "gainPct": "-0.7 %",
-      "dayLow": "318.15",
-      "dayHigh": "324.85",
-      "volume": "138331"
-    },
-    {
-      "name": "Reliance Industries",
-      "ltp": "1380.00",
-      "gainPct": "-1.2 %",
-      "dayLow": "1373.10",
-      "dayHigh": "1398.00",
-      "volume": "779370"
-    },
-    {
-      "name": "SBI",
-      "ltp": "1126.00",
-      "gainPct": "-1.0 %",
-      "dayLow": "1123.50",
-      "dayHigh": "1147.65",
-      "volume": "624606"
-    },
-    {
-      "name": "Sun Pharma.Inds.",
-      "ltp": "1900.95",
+      "name": "Hindalco Inds.",
+      "ltp": "917.65",
       "gainPct": "-0.6 %",
-      "dayLow": "1891.00",
-      "dayHigh": "1917.25",
-      "volume": "16739"
+      "dayLow": "914.00",
+      "dayHigh": "924.75",
+      "volume": "407662"
+    },
+    {
+      "name": "Interglobe Aviat",
+      "ltp": "5540.40",
+      "gainPct": "-2.1 %",
+      "dayLow": "5536.00",
+      "dayHigh": "5624.90",
+      "volume": "69266"
+    },
+    {
+      "name": "Max Healthcare",
+      "ltp": "1067.55",
+      "gainPct": "-0.4 %",
+      "dayLow": "1063.10",
+      "dayHigh": "1077.05",
+      "volume": "151338"
+    },
+    {
+      "name": "O N G C",
+      "ltp": "224.01",
+      "gainPct": "-0.1 %",
+      "dayLow": "223.55",
+      "dayHigh": "224.70",
+      "volume": "807752"
     },
     {
       "name": "TCS",
-      "ltp": "2575.00",
-      "gainPct": "-2.5 %",
-      "dayLow": "2564.15",
-      "dayHigh": "2640.00",
-      "volume": "259282"
+      "ltp": "2566.20",
+      "gainPct": "-0.2 %",
+      "dayLow": "2541.30",
+      "dayHigh": "2587.00",
+      "volume": "227801"
     },
     {
       "name": "Tech Mahindra",
-      "ltp": "1815.00",
-      "gainPct": "-2.2 %",
-      "dayLow": "1814.40",
-      "dayHigh": "1869.20",
-      "volume": "89897"
+      "ltp": "907.80",
+      "gainPct": "-50.0 %",
+      "dayLow": "897.90",
+      "dayHigh": "911.00",
+      "volume": "222386"
     },
     {
-      "name": "UltraTech Cem.",
-      "ltp": "12555.15",
-      "gainPct": "-1.4 %",
-      "dayLow": "12468.20",
-      "dayHigh": "12828.00",
-      "volume": "32256"
+      "name": "HCL Technologies",
+      "ltp": "1421.15",
+      "gainPct": "-0.2 %",
+      "dayLow": "1409.40",
+      "dayHigh": "1434.95",
+      "volume": "6703"
+    },
+    {
+      "name": "Interglobe Aviat",
+      "ltp": "5556.00",
+      "gainPct": "-1.8 %",
+      "dayLow": "5540.00",
+      "dayHigh": "5630.00",
+      "volume": "3965"
+    },
+    {
+      "name": "TCS",
+      "ltp": "2556.65",
+      "gainPct": "-0.7 %",
+      "dayLow": "2540.60",
+      "dayHigh": "2585.35",
+      "volume": "14558"
+    },
+    {
+      "name": "Tech Mahindra",
+      "ltp": "907.10",
+      "gainPct": "-50.0 %",
+      "dayLow": "898.10",
+      "dayHigh": "914.00",
+      "volume": "13245"
     }
   ]
 }

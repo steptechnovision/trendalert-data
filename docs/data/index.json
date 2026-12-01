@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T09:00:55.955Z",
+  "updatedAt": "2026-12-01T09:30:44.240Z",
   "feeds": [
     "gmp",
     "upcoming_mainboard",
@@ -24,103 +24,107 @@
       "ok": true,
       "source": "ipoji",
       "count": 14,
-      "updatedAt": "2026-12-01T09:00:55.955Z"
+      "updatedAt": "2026-12-01T09:30:44.240Z"
     },
     "upcoming_mainboard": {
       "ok": true,
-      "source": "nse",
-      "count": 2,
-      "updatedAt": "2026-12-01T09:00:55.955Z"
+      "source": "ipoji",
+      "count": 7,
+      "updatedAt": "2026-12-01T09:30:44.240Z"
     },
     "upcoming_sme": {
       "ok": true,
       "source": "ipoji",
       "count": 5,
-      "updatedAt": "2026-12-01T09:00:55.955Z"
+      "updatedAt": "2026-12-01T09:30:44.240Z"
     },
     "ipo_reviews": {
       "ok": true,
       "source": "ipowatch",
       "count": 10,
-      "updatedAt": "2026-12-01T09:00:55.955Z"
+      "updatedAt": "2026-12-01T09:30:44.240Z"
     },
     "stocks_today": {
       "ok": true,
       "source": "5paisa",
       "count": 5,
-      "updatedAt": "2026-12-01T09:00:55.955Z"
+      "updatedAt": "2026-12-01T09:30:44.240Z"
     },
     "penny": {
       "ok": true,
       "source": "5paisa",
       "count": 5,
-      "updatedAt": "2026-12-01T09:00:55.955Z"
+      "updatedAt": "2026-12-01T09:30:44.240Z"
     },
     "intraday": {
       "ok": true,
       "source": "5paisa",
       "count": 20,
-      "updatedAt": "2026-12-01T09:00:55.955Z"
+      "updatedAt": "2026-12-01T09:30:44.240Z"
     },
     "gainers": {
       "ok": true,
       "source": "5paisa",
       "count": 30,
-      "updatedAt": "2026-12-01T09:00:55.955Z"
+      "updatedAt": "2026-12-01T09:30:44.240Z"
     },
     "losers": {
       "ok": true,
       "source": "5paisa",
       "count": 50,
-      "updatedAt": "2026-12-01T09:00:55.955Z"
+      "updatedAt": "2026-12-01T09:30:44.240Z"
     },
     "week52_high": {
       "ok": true,
       "source": "5paisa",
       "count": 50,
-      "updatedAt": "2026-12-01T09:00:55.955Z"
+      "updatedAt": "2026-12-01T09:30:44.240Z"
     },
     "week52_low": {
       "ok": true,
       "source": "5paisa",
       "count": 50,
-      "updatedAt": "2026-12-01T09:00:55.955Z"
+      "updatedAt": "2026-12-01T09:30:44.240Z"
     },
     "bulk_deals": {
-      "ok": true,
-      "source": "nse",
-      "count": 80,
-      "updatedAt": "2026-12-01T09:00:55.955Z"
+      "ok": false,
+      "source": null,
+      "staleHours": 0.5,
+      "errors": [
+        "trendlyne: HTTP 405 https://trendlyne.com/portfolio/bulk-block-deals/",
+        "nse: HTTP 403 https://www.nseindia.com/api/snapshot-capital-market-largedeal"
+      ],
+      "updatedAt": null
     },
     "subscription": {
       "ok": true,
       "source": "ipoji",
       "count": 3,
-      "updatedAt": "2026-12-01T09:00:55.955Z"
+      "updatedAt": "2026-12-01T09:30:44.240Z"
     },
     "indices": {
       "ok": true,
       "source": "yahoo",
       "count": 6,
-      "updatedAt": "2026-12-01T09:00:55.955Z"
+      "updatedAt": "2026-12-01T09:30:44.240Z"
     },
     "listing": {
       "ok": true,
       "source": "ipoji",
       "count": 34,
-      "updatedAt": "2026-12-01T09:00:55.955Z"
+      "updatedAt": "2026-12-01T09:30:44.240Z"
     },
     "news": {
       "ok": true,
       "source": "rss",
       "count": 60,
-      "updatedAt": "2026-12-01T09:00:55.955Z"
+      "updatedAt": "2026-12-01T09:30:44.240Z"
     },
     "calendar": {
       "ok": true,
       "source": "derived",
       "count": 14,
-      "updatedAt": "2026-12-01T09:00:55.955Z"
+      "updatedAt": "2026-12-01T09:30:44.240Z"
     }
   }
 }

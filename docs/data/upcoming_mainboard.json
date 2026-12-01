@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T12:30:39.901Z",
+  "updatedAt": "2026-12-01T13:00:53.585Z",
   "source": "nse",
-  "count": 2,
+  "count": 3,
   "items": [
     {
       "title": "Monomark Engineering (India) Limited",
@@ -18,6 +18,15 @@
       "closeDate": "04 Dec",
       "size": "7,62,03,006 shares",
       "priceBand": "₹105 to ₹111",
+      "type": "Mainboard",
+      "url": ""
+    },
+    {
+      "title": "Encube Ethicals Limited",
+      "openDate": "03 Dec",
+      "closeDate": "07 Dec",
+      "size": "4,52,93,341 shares",
+      "priceBand": "₹625 to ₹657",
       "type": "Mainboard",
       "url": ""
     }

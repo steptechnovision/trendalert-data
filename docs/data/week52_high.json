@@ -1,232 +1,34 @@
 {
-  "updatedAt": "2026-12-01T08:00:48.858Z",
+  "updatedAt": "2026-12-01T08:30:47.076Z",
   "source": "5paisa",
   "count": 50,
   "items": [
     {
-      "name": "Action Const.Eq.",
-      "week52": "1368",
-      "ltp": "1354.00",
-      "gainPct": "0.8 %",
-      "dayLow": "1319.00",
-      "dayHigh": "1354.50",
-      "volume": "370,371"
-    },
-    {
-      "name": "Kotak Mah. Bank",
-      "week52": "523.35",
-      "ltp": "522.85",
-      "gainPct": "2.2 %",
-      "dayLow": "510.40",
-      "dayHigh": "521.30",
-      "volume": "12,446,253"
-    },
-    {
-      "name": "Jyoti CNC Auto.",
-      "week52": "1145",
-      "ltp": "1112.70",
-      "gainPct": "1.8 %",
-      "dayLow": "1083.90",
-      "dayHigh": "1134.00",
-      "volume": "1,039,682"
-    },
-    {
-      "name": "Sona BLW Precis.",
-      "week52": "945.9",
-      "ltp": "936.90",
-      "gainPct": "2.0 %",
-      "dayLow": "913.40",
-      "dayHigh": "934.80",
-      "volume": "1,671,002"
-    },
-    {
-      "name": "Bajaj Holdings",
-      "week52": "12899",
-      "ltp": "12642.00",
-      "gainPct": "0.7 %",
-      "dayLow": "12462.00",
-      "dayHigh": "12791.00",
-      "volume": "97,111"
-    },
-    {
-      "name": "Glenmark Pharma.",
-      "week52": "2909.6",
-      "ltp": "2905.00",
-      "gainPct": "4.5 %",
-      "dayLow": "2789.00",
-      "dayHigh": "2846.95",
-      "volume": "691,168"
-    },
-    {
       "name": "Bank of Maha",
       "week52": "101.42",
-      "ltp": "100.11",
-      "gainPct": "1.2 %",
+      "ltp": "99.11",
+      "gainPct": "0.2 %",
       "dayLow": "97.80",
       "dayHigh": "100.67",
-      "volume": "18,386,924"
-    },
-    {
-      "name": "Syncom Formul.",
-      "week52": "28.45",
-      "ltp": "27.16",
-      "gainPct": "11.8 %",
-      "dayLow": "24.27",
-      "dayHigh": "27.53",
-      "volume": "116,499,864"
-    },
-    {
-      "name": "Hind.Aeronautics",
-      "week52": "5430.5",
-      "ltp": "5405.50",
-      "gainPct": "2.5 %",
-      "dayLow": "5245.50",
-      "dayHigh": "5305.15",
-      "volume": "1,842,412"
-    },
-    {
-      "name": "Sunshine Picture",
-      "week52": "555.55",
-      "ltp": "533.70",
-      "gainPct": "0.6 %",
-      "dayLow": "531.00",
-      "dayHigh": "550.30",
-      "volume": "186,356"
-    },
-    {
-      "name": "Milkfood",
-      "week52": "123.55",
-      "ltp": "121.73",
-      "gainPct": "18.2 %",
-      "dayLow": "102.96",
-      "dayHigh": "105.20",
-      "volume": "238,787"
-    },
-    {
-      "name": "Veefin Solutions",
-      "week52": "350",
-      "ltp": "347.00",
-      "gainPct": "7.0 %",
-      "dayLow": "322.50",
-      "dayHigh": "403.00",
-      "volume": "464,137"
-    },
-    {
-      "name": "NINtec Systems",
-      "week52": "1069.2",
-      "ltp": "1043.80",
-      "gainPct": "2.5 %",
-      "dayLow": "1017.50",
-      "dayHigh": "1023.45",
-      "volume": "12,187"
-    },
-    {
-      "name": "Divis Lab.",
-      "week52": "12162",
-      "ltp": "12140.00",
-      "gainPct": "-0.2 %",
-      "dayLow": "11847.00",
-      "dayHigh": "11900.00",
-      "volume": "408,893"
-    },
-    {
-      "name": "International Gemological Instit",
-      "week52": "489.4",
-      "ltp": "467.55",
-      "gainPct": "-0.7 %",
-      "dayLow": "467.15",
-      "dayHigh": "473.10",
-      "volume": "2,963,229"
-    },
-    {
-      "name": "Navin Fluo.Intl.",
-      "week52": "10645",
-      "ltp": "10613.00",
-      "gainPct": "2.1 %",
-      "dayLow": "10311.00",
-      "dayHigh": "10610.80",
-      "volume": "88,257"
-    },
-    {
-      "name": "Mankind Pharma",
-      "week52": "2749.7",
-      "ltp": "2735.20",
-      "gainPct": "0.2 %",
-      "dayLow": "2711.60",
-      "dayHigh": "2742.00",
-      "volume": "249,459"
-    },
-    {
-      "name": "Marico",
-      "week52": "942.2",
-      "ltp": "932.15",
-      "gainPct": "1.8 %",
-      "dayLow": "915.20",
-      "dayHigh": "943.85",
-      "volume": "1,191,811"
-    },
-    {
-      "name": "Sheetal Cool",
-      "week52": "755.9",
-      "ltp": "746.95",
-      "gainPct": "3.5 %",
-      "dayLow": "714.20",
-      "dayHigh": "749.00",
-      "volume": "56,672"
-    },
-    {
-      "name": "SFC Enviro.",
-      "week52": "510.1",
-      "ltp": "477.60",
-      "gainPct": "12.4 %",
-      "dayLow": "426.70",
-      "dayHigh": "486.55",
-      "volume": "8,401,524"
-    },
-    {
-      "name": "Manaksia Steels",
-      "week52": "134.4",
-      "ltp": "134.21",
-      "gainPct": "4.9 %",
-      "dayLow": "126.99",
-      "dayHigh": "131.70",
-      "volume": "177,595"
-    },
-    {
-      "name": "Oberoi Realty",
-      "week52": "2002.3",
-      "ltp": "1958.00",
-      "gainPct": "-1.4 %",
-      "dayLow": "1948.50",
-      "dayHigh": "1985.00",
-      "volume": "322,696"
-    },
-    {
-      "name": "Shalimar Paints",
-      "week52": "118.02",
-      "ltp": "116.48",
-      "gainPct": "3.0 %",
-      "dayLow": "114.50",
-      "dayHigh": "117.50",
-      "volume": "8,505,690"
-    },
-    {
-      "name": "Tech Mahindra",
-      "week52": "952.45",
-      "ltp": "914.85",
-      "gainPct": "-3.8 %",
-      "dayLow": "910.00",
-      "dayHigh": "936.45",
-      "volume": "4,318,044"
+      "volume": "19,722,428"
     },
     {
       "name": "Shukra Medtech",
       "week52": "107.33",
-      "ltp": "105.40",
-      "gainPct": "5.4 %",
+      "ltp": "105.19",
+      "gainPct": "5.2 %",
       "dayLow": "102.21",
       "dayHigh": "106.88",
-      "volume": "14,913,183"
+      "volume": "15,222,039"
+    },
+    {
+      "name": "Laurus Labs",
+      "week52": "2599.9",
+      "ltp": "2538.10",
+      "gainPct": "-1.4 %",
+      "dayLow": "2431.00",
+      "dayHigh": "2540.00",
+      "volume": "2,686,184"
     },
     {
       "name": "HEG Advanced Materials",
@@ -235,223 +37,421 @@
       "gainPct": "20.0 %",
       "dayLow": "279.40",
       "dayHigh": "317.50",
-      "volume": "40,036,703"
+      "volume": "40,059,954"
     },
     {
-      "name": "Anand Rathi Wea.",
-      "week52": "2478.4",
-      "ltp": "2435.00",
+      "name": "Aether Industri.",
+      "week52": "1826.1",
+      "ltp": "1795.50",
+      "gainPct": "0.4 %",
+      "dayLow": "1781.40",
+      "dayHigh": "1813.00",
+      "volume": "167,004"
+    },
+    {
+      "name": "Action Const.Eq.",
+      "week52": "1368",
+      "ltp": "1358.70",
+      "gainPct": "1.1 %",
+      "dayLow": "1319.00",
+      "dayHigh": "1354.50",
+      "volume": "382,241"
+    },
+    {
+      "name": "Divis Lab.",
+      "week52": "12162",
+      "ltp": "12129.00",
       "gainPct": "-0.2 %",
-      "dayLow": "2428.70",
-      "dayHigh": "2453.10",
-      "volume": "239,465"
+      "dayLow": "11847.00",
+      "dayHigh": "11900.00",
+      "volume": "431,954"
     },
     {
-      "name": "Sharda Motor",
-      "week52": "1141.8",
-      "ltp": "1121.90",
-      "gainPct": "6.3 %",
-      "dayLow": "1038.80",
-      "dayHigh": "1059.65",
-      "volume": "492,955"
-    },
-    {
-      "name": "Allied Blenders",
-      "week52": "888.95",
-      "ltp": "862.40",
-      "gainPct": "-0.2 %",
-      "dayLow": "843.10",
-      "dayHigh": "870.00",
-      "volume": "769,085"
-    },
-    {
-      "name": "Cupid",
-      "week52": "431.95",
-      "ltp": "427.95",
-      "gainPct": "1.9 %",
-      "dayLow": "415.10",
-      "dayHigh": "422.05",
-      "volume": "19,187,734"
-    },
-    {
-      "name": "Indo-MIM",
-      "week52": "1458.2",
-      "ltp": "1397.00",
-      "gainPct": "-0.2 %",
-      "dayLow": "1394.90",
-      "dayHigh": "1405.25",
-      "volume": "1,185,856"
-    },
-    {
-      "name": "Steamhouse India",
-      "week52": "178.95",
-      "ltp": "169.27",
-      "gainPct": "-1.7 %",
-      "dayLow": "166.97",
-      "dayHigh": "176.05",
-      "volume": "1,735,269"
+      "name": "Tech Mahindra",
+      "week52": "952.45",
+      "ltp": "914.10",
+      "gainPct": "-3.8 %",
+      "dayLow": "910.00",
+      "dayHigh": "936.45",
+      "volume": "4,463,299"
     },
     {
       "name": "Greaves Cotton",
       "week52": "361",
-      "ltp": "356.15",
-      "gainPct": "6.5 %",
+      "ltp": "357.20",
+      "gainPct": "6.8 %",
       "dayLow": "331.40",
       "dayHigh": "338.15",
-      "volume": "6,905,075"
+      "volume": "7,260,607"
     },
     {
       "name": "Gland Pharma",
       "week52": "3506.3",
-      "ltp": "3499.30",
+      "ltp": "3498.70",
       "gainPct": "0.9 %",
       "dayLow": "3449.40",
       "dayHigh": "3496.90",
-      "volume": "148,976"
+      "volume": "163,405"
     },
     {
       "name": "Anthem Bioscienc",
       "week52": "1042.8",
-      "ltp": "1038.50",
-      "gainPct": "1.7 %",
+      "ltp": "1034.40",
+      "gainPct": "1.3 %",
       "dayLow": "1014.00",
       "dayHigh": "1040.00",
-      "volume": "335,223"
+      "volume": "350,269"
     },
     {
       "name": "Federal Bank",
       "week52": "378.05",
-      "ltp": "364.25",
-      "gainPct": "-3.5 %",
+      "ltp": "362.80",
+      "gainPct": "-3.9 %",
       "dayLow": "362.50",
       "dayHigh": "376.20",
-      "volume": "9,291,713"
+      "volume": "9,708,863"
     },
     {
-      "name": "Eternal",
-      "week52": "382",
-      "ltp": "374.70",
-      "gainPct": "-1.9 %",
-      "dayLow": "372.30",
-      "dayHigh": "377.75",
-      "volume": "14,785,198"
+      "name": "International Gemological Instit",
+      "week52": "489.4",
+      "ltp": "469.35",
+      "gainPct": "-0.3 %",
+      "dayLow": "467.15",
+      "dayHigh": "473.10",
+      "volume": "3,098,252"
     },
     {
-      "name": "Laurus Labs",
-      "week52": "2599.9",
-      "ltp": "2539.50",
-      "gainPct": "-1.3 %",
-      "dayLow": "2431.00",
-      "dayHigh": "2540.00",
-      "volume": "2,634,246"
+      "name": "Oberoi Realty",
+      "week52": "2002.3",
+      "ltp": "1957.30",
+      "gainPct": "-1.4 %",
+      "dayLow": "1948.50",
+      "dayHigh": "1985.00",
+      "volume": "343,452"
     },
     {
-      "name": "Bafna Pharma.",
-      "week52": "616.5",
-      "ltp": "616.50",
-      "gainPct": "5.0 %",
-      "dayLow": "599.00",
-      "dayHigh": "595.20",
-      "volume": "70,015"
+      "name": "Anand Rathi Wea.",
+      "week52": "2478.4",
+      "ltp": "2432.30",
+      "gainPct": "-0.3 %",
+      "dayLow": "2428.70",
+      "dayHigh": "2453.10",
+      "volume": "246,398"
     },
     {
-      "name": "HDFC Nifty 50",
-      "week52": "306.15",
-      "ltp": "292.29",
-      "gainPct": "-0.2 %",
-      "dayLow": "290.04",
-      "dayHigh": "300.00",
-      "volume": "106,306"
+      "name": "Navin Fluo.Intl.",
+      "week52": "10645",
+      "ltp": "10600.00",
+      "gainPct": "2.0 %",
+      "dayLow": "10311.00",
+      "dayHigh": "10610.80",
+      "volume": "95,614"
     },
     {
-      "name": "Nitin Spinners",
-      "week52": "733.8",
-      "ltp": "731.95",
-      "gainPct": "1.6 %",
-      "dayLow": "716.60",
-      "dayHigh": "724.45",
-      "volume": "102,058"
+      "name": "Krishna Defence",
+      "week52": "1434",
+      "ltp": "1401.20",
+      "gainPct": "5.7 %",
+      "dayLow": "1311.00",
+      "dayHigh": "0.00",
+      "volume": "283,140"
     },
     {
       "name": "Leela Palaces Hotels",
       "week52": "722.9",
-      "ltp": "706.70",
-      "gainPct": "-0.4 %",
+      "ltp": "708.95",
+      "gainPct": "-0.1 %",
       "dayLow": "703.40",
       "dayHigh": "716.80",
-      "volume": "325,908"
+      "volume": "343,664"
     },
     {
-      "name": "Phoenix Mills",
-      "week52": "2564.7",
-      "ltp": "2248.20",
-      "gainPct": "-3.6 %",
-      "dayLow": "2245.30",
-      "dayHigh": "2327.00",
-      "volume": "1,483,562"
+      "name": "SFC Enviro.",
+      "week52": "510.1",
+      "ltp": "469.15",
+      "gainPct": "10.4 %",
+      "dayLow": "426.70",
+      "dayHigh": "486.55",
+      "volume": "8,543,363"
     },
     {
-      "name": "Wockhardt",
-      "week52": "2465",
-      "ltp": "2441.50",
-      "gainPct": "6.0 %",
-      "dayLow": "2305.10",
-      "dayHigh": "2420.00",
-      "volume": "2,517,395"
+      "name": "Shyam Metalics",
+      "week52": "1427",
+      "ltp": "1394.50",
+      "gainPct": "5.7 %",
+      "dayLow": "1310.70",
+      "dayHigh": "1383.10",
+      "volume": "678,647"
     },
     {
-      "name": "Milky Mist Dairy",
-      "week52": "372",
-      "ltp": "360.10",
-      "gainPct": "-0.3 %",
-      "dayLow": "355.05",
-      "dayHigh": "369.30",
-      "volume": "685,368"
+      "name": "Aarti Pharma",
+      "week52": "1068.4",
+      "ltp": "1037.00",
+      "gainPct": "1.0 %",
+      "dayLow": "1034.90",
+      "dayHigh": "1053.00",
+      "volume": "587,820"
+    },
+    {
+      "name": "Glenmark Pharma.",
+      "week52": "2926",
+      "ltp": "2924.80",
+      "gainPct": "5.2 %",
+      "dayLow": "2789.00",
+      "dayHigh": "2846.95",
+      "volume": "803,197"
     },
     {
       "name": "Bosch",
       "week52": "53985",
-      "ltp": "53565.00",
-      "gainPct": "0.9 %",
+      "ltp": "53630.00",
+      "gainPct": "1.0 %",
       "dayLow": "52505.00",
       "dayHigh": "53598.10",
-      "volume": "52,295"
+      "volume": "53,898"
+    },
+    {
+      "name": "Phoenix Mills",
+      "week52": "2564.7",
+      "ltp": "2244.40",
+      "gainPct": "-3.7 %",
+      "dayLow": "2242.50",
+      "dayHigh": "2327.00",
+      "volume": "1,508,112"
+    },
+    {
+      "name": "Wockhardt",
+      "week52": "2465",
+      "ltp": "2443.10",
+      "gainPct": "6.0 %",
+      "dayLow": "2305.10",
+      "dayHigh": "2420.00",
+      "volume": "2,557,889"
+    },
+    {
+      "name": "Milky Mist Dairy",
+      "week52": "372",
+      "ltp": "358.30",
+      "gainPct": "-0.8 %",
+      "dayLow": "355.05",
+      "dayHigh": "369.30",
+      "volume": "724,579"
+    },
+    {
+      "name": "Craftsman Auto",
+      "week52": "12336",
+      "ltp": "12157.00",
+      "gainPct": "0.1 %",
+      "dayLow": "12022.00",
+      "dayHigh": "12262.10",
+      "volume": "25,822"
+    },
+    {
+      "name": "Cupid",
+      "week52": "431.95",
+      "ltp": "427.70",
+      "gainPct": "1.8 %",
+      "dayLow": "415.10",
+      "dayHigh": "422.05",
+      "volume": "19,455,052"
+    },
+    {
+      "name": "Indo-MIM",
+      "week52": "1458.2",
+      "ltp": "1393.50",
+      "gainPct": "-0.5 %",
+      "dayLow": "1392.10",
+      "dayHigh": "1405.25",
+      "volume": "1,233,524"
     },
     {
       "name": "Timex Group",
       "week52": "796.2",
-      "ltp": "782.65",
-      "gainPct": "3.1 %",
+      "ltp": "781.45",
+      "gainPct": "3.0 %",
       "dayLow": "763.55",
       "dayHigh": "767.50",
-      "volume": "471,497"
+      "volume": "496,836"
+    },
+    {
+      "name": "Jyoti CNC Auto.",
+      "week52": "1145",
+      "ltp": "1114.00",
+      "gainPct": "2.0 %",
+      "dayLow": "1083.90",
+      "dayHigh": "1134.00",
+      "volume": "1,083,465"
+    },
+    {
+      "name": "Eternal",
+      "week52": "382",
+      "ltp": "374.40",
+      "gainPct": "-1.9 %",
+      "dayLow": "372.30",
+      "dayHigh": "377.75",
+      "volume": "15,593,811"
+    },
+    {
+      "name": "Nitin Spinners",
+      "week52": "733.8",
+      "ltp": "732.50",
+      "gainPct": "1.7 %",
+      "dayLow": "716.60",
+      "dayHigh": "724.45",
+      "volume": "106,705"
     },
     {
       "name": "Metropolis Healt",
       "week52": "615",
-      "ltp": "610.75",
-      "gainPct": "3.4 %",
+      "ltp": "606.25",
+      "gainPct": "2.6 %",
       "dayLow": "589.50",
       "dayHigh": "611.80",
-      "volume": "314,225"
+      "volume": "396,959"
     },
     {
-      "name": "Eimco Elecon(I)",
-      "week52": "2931.8",
-      "ltp": "2868.10",
-      "gainPct": "-0.9 %",
-      "dayLow": "2857.10",
-      "dayHigh": "2921.95",
-      "volume": "17,641"
+      "name": "North Eastn.Car.",
+      "week52": "27.51",
+      "ltp": "27.48",
+      "gainPct": "2.4 %",
+      "dayLow": "26.96",
+      "dayHigh": "26.89",
+      "volume": "1,142,323"
+    },
+    {
+      "name": "Mankind Pharma",
+      "week52": "2749.7",
+      "ltp": "2736.10",
+      "gainPct": "0.2 %",
+      "dayLow": "2711.60",
+      "dayHigh": "2742.00",
+      "volume": "256,119"
+    },
+    {
+      "name": "Marico",
+      "week52": "942.2",
+      "ltp": "932.15",
+      "gainPct": "1.8 %",
+      "dayLow": "915.20",
+      "dayHigh": "943.85",
+      "volume": "1,239,471"
+    },
+    {
+      "name": "Sheetal Cool",
+      "week52": "758.05",
+      "ltp": "751.60",
+      "gainPct": "4.1 %",
+      "dayLow": "714.20",
+      "dayHigh": "749.00",
+      "volume": "75,117"
+    },
+    {
+      "name": "Sharda Motor",
+      "week52": "1141.8",
+      "ltp": "1122.60",
+      "gainPct": "6.4 %",
+      "dayLow": "1038.80",
+      "dayHigh": "1059.65",
+      "volume": "527,016"
+    },
+    {
+      "name": "Syncom Formul.",
+      "week52": "28.45",
+      "ltp": "27.19",
+      "gainPct": "11.9 %",
+      "dayLow": "24.27",
+      "dayHigh": "27.53",
+      "volume": "117,894,953"
+    },
+    {
+      "name": "Ramkrishna Forg.",
+      "week52": "818.45",
+      "ltp": "806.15",
+      "gainPct": "3.0 %",
+      "dayLow": "784.90",
+      "dayHigh": "803.55",
+      "volume": "1,198,742"
+    },
+    {
+      "name": "Steamhouse India",
+      "week52": "178.95",
+      "ltp": "169.22",
+      "gainPct": "-1.7 %",
+      "dayLow": "166.97",
+      "dayHigh": "176.05",
+      "volume": "1,777,664"
+    },
+    {
+      "name": "Bajaj Holdings",
+      "week52": "12899",
+      "ltp": "12624.00",
+      "gainPct": "0.5 %",
+      "dayLow": "12462.00",
+      "dayHigh": "12791.00",
+      "volume": "97,813"
+    },
+    {
+      "name": "Sunshine Picture",
+      "week52": "555.55",
+      "ltp": "533.45",
+      "gainPct": "0.6 %",
+      "dayLow": "531.00",
+      "dayHigh": "550.30",
+      "volume": "187,999"
+    },
+    {
+      "name": "Allied Blenders",
+      "week52": "888.95",
+      "ltp": "858.65",
+      "gainPct": "-0.7 %",
+      "dayLow": "843.10",
+      "dayHigh": "870.00",
+      "volume": "783,162"
+    },
+    {
+      "name": "Haleos Labs Limited",
+      "week52": "2084",
+      "ltp": "1973.50",
+      "gainPct": "0.6 %",
+      "dayLow": "1888.00",
+      "dayHigh": "1976.00",
+      "volume": "6,842"
     },
     {
       "name": "Rubicon Research",
       "week52": "1940",
-      "ltp": "1934.90",
+      "ltp": "1936.10",
       "gainPct": "3.7 %",
       "dayLow": "1865.00",
       "dayHigh": "1933.00",
-      "volume": "144,650"
+      "volume": "151,438"
+    },
+    {
+      "name": "Tour. Fin. Corp.",
+      "week52": "175.59",
+      "ltp": "175.44",
+      "gainPct": "0.5 %",
+      "dayLow": "174.25",
+      "dayHigh": "175.50",
+      "volume": "5,390,302"
+    },
+    {
+      "name": "Veefin Solutions",
+      "week52": "350",
+      "ltp": "345.65",
+      "gainPct": "6.6 %",
+      "dayLow": "322.50",
+      "dayHigh": "403.00",
+      "volume": "475,602"
+    },
+    {
+      "name": "Asahi India Glas",
+      "week52": "1208.9",
+      "ltp": "1185.90",
+      "gainPct": "0.4 %",
+      "dayLow": "1181.70",
+      "dayHigh": "1204.85",
+      "volume": "88,157"
     }
   ]
 }

@@ -1,14 +1,42 @@
 {
-  "updatedAt": "2026-12-01T05:00:42.182Z",
+  "updatedAt": "2026-12-01T05:30:42.797Z",
   "source": "5paisa",
-  "count": 1,
+  "count": 5,
   "items": [
     {
-      "companyName": "Data currently Unavailable, please check after some time.",
-      "ltp": "",
-      "change": "",
-      "volume": "",
-      "marketCap": ""
+      "companyName": "Dharan Infra-EPC Ltd",
+      "ltp": "₹0.13",
+      "change": "8.33",
+      "volume": "3,342,833",
+      "marketCap": "₹62.75"
+    },
+    {
+      "companyName": "GACM Technologies Ltd",
+      "ltp": "₹0.50",
+      "change": "-1.96",
+      "volume": "3,104,910",
+      "marketCap": "₹81.48"
+    },
+    {
+      "companyName": "Suvidhaa Infoserve Ltd",
+      "ltp": "₹1.45",
+      "change": "-15.7",
+      "volume": "1,924,871",
+      "marketCap": "₹49.62"
+    },
+    {
+      "companyName": "Sanwaria Consumer Ltd",
+      "ltp": "₹0.19",
+      "change": "5.56",
+      "volume": "594,712",
+      "marketCap": "₹13.25"
+    },
+    {
+      "companyName": "Vaxtex Cotfab Ltd",
+      "ltp": "₹2.17",
+      "change": "4.83",
+      "volume": "523,183",
+      "marketCap": "₹38.03"
     }
   ]
 }

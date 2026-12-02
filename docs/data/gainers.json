@@ -1,63 +1,87 @@
 {
-  "updatedAt": "2026-12-02T04:30:46.208Z",
+  "updatedAt": "2026-12-02T05:00:41.480Z",
   "source": "5paisa",
-  "count": 7,
+  "count": 10,
   "items": [
     {
+      "name": "Adani Enterp.",
+      "ltp": "2618.60",
+      "gainPct": "0.0 %",
+      "dayLow": "2607.50",
+      "dayHigh": "2636.10",
+      "volume": "316061"
+    },
+    {
       "name": "Adani Ports",
-      "ltp": "1889.30",
-      "gainPct": "1.2 %",
+      "ltp": "1898.50",
+      "gainPct": "1.7 %",
       "dayLow": "1868.90",
-      "dayHigh": "1890.70",
-      "volume": "329490"
+      "dayHigh": "1899.50",
+      "volume": "674946"
     },
     {
       "name": "Bajaj Auto",
-      "ltp": "10304.00",
-      "gainPct": "0.7 %",
+      "ltp": "10261.00",
+      "gainPct": "0.3 %",
       "dayLow": "10110.00",
       "dayHigh": "10311.00",
-      "volume": "60531"
+      "volume": "91937"
     },
     {
-      "name": "Bajaj Finance",
-      "ltp": "1086.20",
+      "name": "Eicher Motors",
+      "ltp": "8071.50",
       "gainPct": "0.0 %",
-      "dayLow": "1079.10",
-      "dayHigh": "1087.40",
-      "volume": "657478"
-    },
-    {
-      "name": "Coal India",
-      "ltp": "394.05",
-      "gainPct": "0.1 %",
-      "dayLow": "392.10",
-      "dayHigh": "397.00",
-      "volume": "686885"
+      "dayLow": "7890.50",
+      "dayHigh": "8100.00",
+      "volume": "227697"
     },
     {
       "name": "Hindalco Inds.",
-      "ltp": "924.10",
-      "gainPct": "1.5 %",
+      "ltp": "916.20",
+      "gainPct": "0.7 %",
       "dayLow": "907.50",
       "dayHigh": "929.00",
-      "volume": "2173560"
+      "volume": "2889780"
     },
     {
-      "name": "Larsen & Toubro",
-      "ltp": "4138.00",
+      "name": "Maruti Suzuki",
+      "ltp": "13619.00",
       "gainPct": "0.1 %",
-      "dayLow": "4110.00",
-      "dayHigh": "4142.40",
-      "volume": "145530"
+      "dayLow": "13340.00",
+      "dayHigh": "13672.00",
+      "volume": "150392"
+    },
+    {
+      "name": "Trent",
+      "ltp": "3341.40",
+      "gainPct": "0.5 %",
+      "dayLow": "3286.10",
+      "dayHigh": "3350.30",
+      "volume": "303216"
     },
     {
       "name": "Adani Ports",
-      "ltp": "1889.40",
-      "gainPct": "1.1 %",
+      "ltp": "1899.30",
+      "gainPct": "1.6 %",
       "dayLow": "1868.95",
-      "dayHigh": "1890.00",
-      "volume": "10341"
+      "dayHigh": "1899.40",
+      "volume": "25011"
+    },
+    {
+      "name": "Maruti Suzuki",
+      "ltp": "13629.60",
+      "gainPct": "0.0 %",
+      "dayLow": "13360.00",
+      "dayHigh": "13670.15",
+      "volume": "4828"
+    },
+    {
+      "name": "Trent",
+      "ltp": "3340.00",
+      "gainPct": "0.5 %",
+      "dayLow": "3284.50",
+      "dayHigh": "3348.00",
+      "volume": "14328"
     }
   ]
 }

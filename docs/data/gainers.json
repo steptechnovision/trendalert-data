@@ -1,55 +1,63 @@
 {
-  "updatedAt": "2026-12-02T05:30:41.619Z",
+  "updatedAt": "2026-12-02T06:00:51.143Z",
   "source": "5paisa",
-  "count": 6,
+  "count": 7,
   "items": [
     {
       "name": "Adani Ports",
-      "ltp": "1900.00",
+      "ltp": "1898.40",
       "gainPct": "1.7 %",
       "dayLow": "1868.90",
       "dayHigh": "1904.60",
-      "volume": "1120183"
+      "volume": "1451589"
+    },
+    {
+      "name": "Bajaj Auto",
+      "ltp": "10263.00",
+      "gainPct": "0.3 %",
+      "dayLow": "10110.00",
+      "dayHigh": "10311.00",
+      "volume": "137809"
     },
     {
       "name": "Hindalco Inds.",
-      "ltp": "914.80",
+      "ltp": "915.00",
       "gainPct": "0.5 %",
       "dayLow": "907.50",
       "dayHigh": "929.00",
-      "volume": "3392388"
-    },
-    {
-      "name": "Maruti Suzuki",
-      "ltp": "13640.00",
-      "gainPct": "0.3 %",
-      "dayLow": "13340.00",
-      "dayHigh": "13672.00",
-      "volume": "185529"
+      "volume": "3862721"
     },
     {
       "name": "Max Healthcare",
-      "ltp": "1038.70",
-      "gainPct": "0.4 %",
+      "ltp": "1038.30",
+      "gainPct": "0.3 %",
       "dayLow": "1024.00",
       "dayHigh": "1045.00",
-      "volume": "540189"
+      "volume": "626135"
+    },
+    {
+      "name": "Trent",
+      "ltp": "3340.90",
+      "gainPct": "0.5 %",
+      "dayLow": "3286.10",
+      "dayHigh": "3350.30",
+      "volume": "392732"
     },
     {
       "name": "Adani Ports",
-      "ltp": "1900.00",
-      "gainPct": "1.7 %",
+      "ltp": "1899.30",
+      "gainPct": "1.6 %",
       "dayLow": "1868.95",
       "dayHigh": "1903.75",
-      "volume": "64167"
+      "volume": "73475"
     },
     {
-      "name": "Maruti Suzuki",
-      "ltp": "13643.25",
-      "gainPct": "0.1 %",
-      "dayLow": "13360.00",
-      "dayHigh": "13670.15",
-      "volume": "6663"
+      "name": "Trent",
+      "ltp": "3338.85",
+      "gainPct": "0.4 %",
+      "dayLow": "3284.50",
+      "dayHigh": "3348.00",
+      "volume": "20640"
     }
   ]
 }

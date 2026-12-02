@@ -1,23 +1,8 @@
 {
-  "updatedAt": "2026-12-01T19:08:01.930Z",
+  "updatedAt": "2026-12-02T02:30:34.134Z",
   "source": "derived",
-  "count": 15,
+  "count": 16,
   "items": [
-    {
-      "name": "Airpro Technology India",
-      "type": "NSE SME",
-      "open": "2026-11-27",
-      "close": "2026-12-01",
-      "allotment": "2026-12-03",
-      "listing": "2026-12-04",
-      "priceBand": "₹99",
-      "size": "",
-      "gmp": "",
-      "gain": "",
-      "registrar": "",
-      "listingGain": "",
-      "status": "open"
-    },
     {
       "name": "Matangi Rubber",
       "type": "Mainboard",
@@ -49,19 +34,34 @@
       "status": "open"
     },
     {
-      "name": "Shree Siddhivinayak Greentech Industries",
-      "type": "NSE SME",
-      "open": "2026-11-25",
-      "close": "2026-11-27",
-      "allotment": "2026-12-01",
-      "listing": "2026-12-02",
-      "priceBand": "₹130-142",
+      "name": "Monomark Engineering (India)",
+      "type": "Mainboard",
+      "open": "2026-12-02",
+      "close": "2026-12-04",
+      "allotment": "2026-12-07",
+      "listing": "2026-12-09",
+      "priceBand": "₹60-65",
       "size": "",
       "gmp": "",
       "gain": "",
-      "registrar": "",
+      "registrar": "Check Status",
       "listingGain": "",
-      "status": "allotment"
+      "status": "open"
+    },
+    {
+      "name": "Swara Baby Products",
+      "type": "Mainboard",
+      "open": "2026-12-02",
+      "close": "2026-12-04",
+      "allotment": "2026-12-07",
+      "listing": "2026-12-09",
+      "priceBand": "₹105-111",
+      "size": "",
+      "gmp": "",
+      "gain": "",
+      "registrar": "Check Status",
+      "listingGain": "",
+      "status": "open"
     },
     {
       "name": "Foodlink F&B Holdings (India)",
@@ -79,34 +79,19 @@
       "status": "allotment"
     },
     {
-      "name": "Monomark Engineering (India)",
-      "type": "Mainboard",
-      "open": "2026-12-02",
-      "close": "2026-12-04",
-      "allotment": "2026-12-07",
-      "listing": "2026-12-09",
-      "priceBand": "₹60-65",
+      "name": "Shree Siddhivinayak Greentech Industries",
+      "type": "NSE SME",
+      "open": "2026-11-25",
+      "close": "2026-11-27",
+      "allotment": "2026-12-01",
+      "listing": "2026-12-02",
+      "priceBand": "₹130-142",
       "size": "",
       "gmp": "",
       "gain": "",
-      "registrar": "Check Status",
+      "registrar": "",
       "listingGain": "",
-      "status": "upcoming"
-    },
-    {
-      "name": "Swara Baby Products",
-      "type": "Mainboard",
-      "open": "2026-12-02",
-      "close": "2026-12-04",
-      "allotment": "2026-12-07",
-      "listing": "2026-12-09",
-      "priceBand": "₹105-111",
-      "size": "",
-      "gmp": "",
-      "gain": "",
-      "registrar": "Check Status",
-      "listingGain": "",
-      "status": "upcoming"
+      "status": "listing"
     },
     {
       "name": "Encube Ethicals Limited",
@@ -205,7 +190,7 @@
       "close": "2026-12-09",
       "allotment": "2026-12-11",
       "listing": "2026-12-14",
-      "priceBand": "—",
+      "priceBand": "₹142-152",
       "size": "",
       "gmp": "",
       "gain": "",
@@ -227,6 +212,36 @@
       "registrar": "",
       "listingGain": "",
       "status": "upcoming"
+    },
+    {
+      "name": "Milestone Gears",
+      "type": "Mainboard",
+      "open": "2026-12-08",
+      "close": "2026-12-10",
+      "allotment": "2026-12-14",
+      "listing": "2026-12-15",
+      "priceBand": "—",
+      "size": "",
+      "gmp": "",
+      "gain": "",
+      "registrar": "",
+      "listingGain": "",
+      "status": "upcoming"
+    },
+    {
+      "name": "Airpro Technology India",
+      "type": "NSE SME",
+      "open": "2026-11-27",
+      "close": "2026-12-01",
+      "allotment": "2026-12-03",
+      "listing": "2026-12-04",
+      "priceBand": "₹99",
+      "size": "",
+      "gmp": "",
+      "gain": "",
+      "registrar": "",
+      "listingGain": "",
+      "status": "closed"
     }
   ]
 }

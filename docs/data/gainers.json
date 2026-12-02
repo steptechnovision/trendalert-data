@@ -1,63 +1,79 @@
 {
-  "updatedAt": "2026-12-02T09:00:43.303Z",
+  "updatedAt": "2026-12-02T09:30:46.690Z",
   "source": "5paisa",
-  "count": 7,
+  "count": 9,
   "items": [
     {
       "name": "Adani Ports",
-      "ltp": "1913.70",
-      "gainPct": "2.5 %",
+      "ltp": "1903.90",
+      "gainPct": "1.9 %",
       "dayLow": "1868.90",
       "dayHigh": "1919.80",
-      "volume": "2784205"
+      "volume": "3206823"
     },
     {
       "name": "Bajaj Auto",
-      "ltp": "10261.00",
-      "gainPct": "0.3 %",
+      "ltp": "10254.00",
+      "gainPct": "0.2 %",
       "dayLow": "10110.00",
       "dayHigh": "10348.00",
-      "volume": "229687"
+      "volume": "255977"
+    },
+    {
+      "name": "Eicher Motors",
+      "ltp": "8076.00",
+      "gainPct": "0.1 %",
+      "dayLow": "7890.50",
+      "dayHigh": "8145.00",
+      "volume": "654343"
     },
     {
       "name": "Hindalco Inds.",
-      "ltp": "919.30",
-      "gainPct": "1.0 %",
+      "ltp": "918.50",
+      "gainPct": "0.9 %",
       "dayLow": "907.50",
       "dayHigh": "929.00",
-      "volume": "5747005"
+      "volume": "6152012"
+    },
+    {
+      "name": "ICICI Bank",
+      "ltp": "1649.50",
+      "gainPct": "0.2 %",
+      "dayLow": "1633.10",
+      "dayHigh": "1650.00",
+      "volume": "10492515"
     },
     {
       "name": "Max Healthcare",
-      "ltp": "1041.10",
+      "ltp": "1040.80",
       "gainPct": "0.6 %",
       "dayLow": "1024.00",
       "dayHigh": "1045.00",
-      "volume": "932601"
+      "volume": "969319"
     },
     {
       "name": "Trent",
-      "ltp": "3447.90",
-      "gainPct": "3.7 %",
+      "ltp": "3445.00",
+      "gainPct": "3.6 %",
       "dayLow": "3286.10",
-      "dayHigh": "3463.10",
-      "volume": "1819071"
+      "dayHigh": "3465.00",
+      "volume": "2168310"
     },
     {
       "name": "Adani Ports",
-      "ltp": "1912.95",
-      "gainPct": "2.4 %",
+      "ltp": "1904.50",
+      "gainPct": "1.9 %",
       "dayLow": "1868.95",
       "dayHigh": "1919.85",
-      "volume": "126143"
+      "volume": "135406"
     },
     {
       "name": "Trent",
-      "ltp": "3446.95",
-      "gainPct": "3.7 %",
+      "ltp": "3444.95",
+      "gainPct": "3.6 %",
       "dayLow": "3284.50",
-      "dayHigh": "3463.25",
-      "volume": "80632"
+      "dayHigh": "3465.00",
+      "volume": "92437"
     }
   ]
 }

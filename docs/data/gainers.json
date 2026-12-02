@@ -1,63 +1,87 @@
 {
-  "updatedAt": "2026-12-02T07:00:58.193Z",
+  "updatedAt": "2026-12-02T07:30:34.359Z",
   "source": "5paisa",
-  "count": 7,
+  "count": 10,
   "items": [
     {
       "name": "Adani Ports",
-      "ltp": "1903.60",
-      "gainPct": "1.9 %",
+      "ltp": "1911.30",
+      "gainPct": "2.3 %",
       "dayLow": "1868.90",
-      "dayHigh": "1908.90",
-      "volume": "1969615"
+      "dayHigh": "1915.50",
+      "volume": "2223520"
     },
     {
       "name": "Bajaj Auto",
-      "ltp": "10296.00",
-      "gainPct": "0.6 %",
+      "ltp": "10308.00",
+      "gainPct": "0.7 %",
       "dayLow": "10110.00",
       "dayHigh": "10320.00",
-      "volume": "166101"
+      "volume": "175081"
+    },
+    {
+      "name": "Eicher Motors",
+      "ltp": "8096.00",
+      "gainPct": "0.3 %",
+      "dayLow": "7890.50",
+      "dayHigh": "8100.00",
+      "volume": "469860"
     },
     {
       "name": "Hindalco Inds.",
-      "ltp": "915.05",
+      "ltp": "914.65",
       "gainPct": "0.5 %",
       "dayLow": "907.50",
       "dayHigh": "929.00",
-      "volume": "4403689"
+      "volume": "4686410"
+    },
+    {
+      "name": "ICICI Bank",
+      "ltp": "1646.30",
+      "gainPct": "0.0 %",
+      "dayLow": "1633.10",
+      "dayHigh": "1649.80",
+      "volume": "5866176"
+    },
+    {
+      "name": "Max Healthcare",
+      "ltp": "1037.30",
+      "gainPct": "0.2 %",
+      "dayLow": "1024.00",
+      "dayHigh": "1045.00",
+      "volume": "767254"
     },
     {
       "name": "Shriram Finance",
-      "ltp": "922.00",
-      "gainPct": "0.2 %",
+      "ltp": "922.95",
+      "gainPct": "0.3 %",
       "dayLow": "905.35",
       "dayHigh": "924.80",
-      "volume": "3768191"
+      "volume": "4047586"
     },
     {
       "name": "Trent",
-      "ltp": "3356.20",
-      "gainPct": "0.9 %",
+      "ltp": "3386.90",
+      "gainPct": "1.9 %",
       "dayLow": "3286.10",
-      "dayHigh": "3359.60",
-      "volume": "617499"
+      "dayHigh": "3387.50",
+      "volume": "764563"
     },
     {
       "name": "Adani Ports",
-      "ltp": "1903.70",
-      "gainPct": "1.9 %",
+      "ltp": "1911.40",
+      "gainPct": "2.3 %",
       "dayLow": "1868.95",
-      "dayHigh": "1908.90",
-      "volume": "94840"
+      "dayHigh": "1915.65",
+      "volume": "104960"
     },
     {
       "name": "Trent",
-      "ltp": "3354.35",
-      "gainPct": "0.9 %",
+      "ltp": "3386.00",
+      "gainPct": "1.8 %",
       "dayLow": "3284.50",
-      "dayHigh": "3359.00",
-      "volume": "33760"
+      "dayHigh": "3386.80",
+      "volume": "40177"
     }
   ]
 }

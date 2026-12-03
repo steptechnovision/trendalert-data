@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T07:30:34.988Z",
+  "updatedAt": "2026-12-03T08:00:58.613Z",
   "source": "nse",
-  "count": 4,
+  "count": 5,
   "items": [
     {
       "title": "Integris Medtech Limited",
@@ -37,6 +37,15 @@
       "size": "1,85,00,000 shares",
       "priceBand": "₹142 to ₹152",
       "type": "Mainboard",
+      "url": ""
+    },
+    {
+      "title": "Shreyas Fabtech Limited",
+      "openDate": "07 Dec",
+      "closeDate": "09 Dec",
+      "size": "57,72,000 shares",
+      "priceBand": "₹66 to ₹70",
+      "type": "SME",
       "url": ""
     }
   ]

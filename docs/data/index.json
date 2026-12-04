@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T03:05:44.142Z",
+  "updatedAt": "2026-12-04T03:30:34.753Z",
   "feeds": [
     "gmp",
     "upcoming_mainboard",
@@ -24,30 +24,30 @@
       "ok": true,
       "source": "ipoji",
       "count": 21,
-      "updatedAt": "2026-12-04T03:05:44.142Z"
+      "updatedAt": "2026-12-04T03:30:34.753Z"
     },
     "upcoming_mainboard": {
       "ok": true,
       "source": "ipoji",
       "count": 11,
-      "updatedAt": "2026-12-04T03:05:44.142Z"
+      "updatedAt": "2026-12-04T03:30:34.753Z"
     },
     "upcoming_sme": {
       "ok": true,
       "source": "ipoji",
       "count": 7,
-      "updatedAt": "2026-12-04T03:05:44.142Z"
+      "updatedAt": "2026-12-04T03:30:34.753Z"
     },
     "ipo_reviews": {
       "ok": true,
-      "source": "chittorgarh",
-      "count": 199,
-      "updatedAt": "2026-12-04T03:05:44.142Z"
+      "source": "ipowatch",
+      "count": 10,
+      "updatedAt": "2026-12-04T03:30:34.753Z"
     },
     "stocks_today": {
       "ok": false,
       "source": null,
-      "staleHours": 38.1,
+      "staleHours": 38.5,
       "errors": [
         "5paisa: no table https://www.5paisa.com/share-market-today/stocks-to-buy-or-sell-today"
       ],
@@ -56,7 +56,7 @@
     "penny": {
       "ok": false,
       "source": null,
-      "staleHours": 38.1,
+      "staleHours": 38.5,
       "errors": [
         "5paisa: no table https://www.5paisa.com/share-market-today/penny-stocks"
       ],
@@ -66,12 +66,12 @@
       "ok": true,
       "source": "5paisa",
       "count": 20,
-      "updatedAt": "2026-12-04T03:05:44.142Z"
+      "updatedAt": "2026-12-04T03:30:34.753Z"
     },
     "gainers": {
       "ok": false,
       "source": null,
-      "staleHours": 16.1,
+      "staleHours": 16.5,
       "errors": [
         "5paisa: no table https://www.5paisa.com/share-market-today/top-gainers",
         "nse: HTTP 403 https://www.nseindia.com/api/live-analysis-variations?index=gainers"
@@ -81,7 +81,7 @@
     "losers": {
       "ok": false,
       "source": null,
-      "staleHours": 16.1,
+      "staleHours": 16.5,
       "errors": [
         "5paisa: no table https://www.5paisa.com/share-market-today/top-losers",
         "nse: HTTP 403 https://www.nseindia.com/api/live-analysis-variations?index=loosers"
@@ -91,7 +91,7 @@
     "week52_high": {
       "ok": false,
       "source": null,
-      "staleHours": 16.1,
+      "staleHours": 16.5,
       "errors": [
         "5paisa: no table https://www.5paisa.com/share-market-today/52-week-high",
         "nse: HTTP 403 https://www.nseindia.com/api/live-analysis-data-52weekhighstock"
@@ -101,7 +101,7 @@
     "week52_low": {
       "ok": false,
       "source": null,
-      "staleHours": 16.1,
+      "staleHours": 16.5,
       "errors": [
         "5paisa: no table https://www.5paisa.com/share-market-today/52-week-low",
         "nse: HTTP 403 https://www.nseindia.com/api/live-analysis-data-52weeklowstock"
@@ -111,7 +111,7 @@
     "bulk_deals": {
       "ok": false,
       "source": null,
-      "staleHours": 16.1,
+      "staleHours": 16.5,
       "errors": [
         "trendlyne: HTTP 405 https://trendlyne.com/portfolio/bulk-block-deals/",
         "nse: HTTP 403 https://www.nseindia.com/api/snapshot-capital-market-largedeal"
@@ -122,31 +122,31 @@
       "ok": true,
       "source": "ipoji",
       "count": 4,
-      "updatedAt": "2026-12-04T03:05:44.142Z"
+      "updatedAt": "2026-12-04T03:30:34.753Z"
     },
     "indices": {
       "ok": true,
       "source": "yahoo",
       "count": 6,
-      "updatedAt": "2026-12-04T03:05:44.142Z"
+      "updatedAt": "2026-12-04T03:30:34.753Z"
     },
     "listing": {
       "ok": true,
       "source": "ipoji",
       "count": 33,
-      "updatedAt": "2026-12-04T03:05:44.142Z"
+      "updatedAt": "2026-12-04T03:30:34.753Z"
     },
     "news": {
       "ok": true,
       "source": "rss",
       "count": 60,
-      "updatedAt": "2026-12-04T03:05:44.142Z"
+      "updatedAt": "2026-12-04T03:30:34.753Z"
     },
     "calendar": {
       "ok": true,
       "source": "derived",
       "count": 21,
-      "updatedAt": "2026-12-04T03:05:44.142Z"
+      "updatedAt": "2026-12-04T03:30:34.753Z"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:30:33.688Z",
+  "updatedAt": "2026-12-05T13:00:52.939Z",
   "source": "nse",
   "count": 19,
   "items": [
@@ -76,20 +76,20 @@
       "volume": "8.38 L"
     },
     {
-      "name": "BSE",
-      "ltp": "4121.4",
-      "gainPct": "1.05 %",
-      "dayLow": "4034",
-      "dayHigh": "4128.9",
-      "volume": "29.63 L"
-    },
-    {
       "name": "ITC",
       "ltp": "302.15",
       "gainPct": "1.05 %",
       "dayLow": "297.9",
       "dayHigh": "305",
       "volume": "160.22 L"
+    },
+    {
+      "name": "BSE",
+      "ltp": "4121.4",
+      "gainPct": "1.05 %",
+      "dayLow": "4034",
+      "dayHigh": "4128.9",
+      "volume": "29.63 L"
     },
     {
       "name": "SBIN",

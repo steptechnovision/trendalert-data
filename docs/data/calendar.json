@@ -1,38 +1,8 @@
 {
-  "updatedAt": "2026-12-04T21:41:57.127Z",
+  "updatedAt": "2026-12-05T02:30:34.041Z",
   "source": "derived",
   "count": 21,
   "items": [
-    {
-      "name": "Monomark Engineering (India)",
-      "type": "Mainboard",
-      "open": "2026-12-02",
-      "close": "2026-12-04",
-      "allotment": "2026-12-07",
-      "listing": "2026-12-09",
-      "priceBand": "₹60-65",
-      "size": "",
-      "gmp": "",
-      "gain": "",
-      "registrar": "Check Status",
-      "listingGain": "",
-      "status": "open"
-    },
-    {
-      "name": "Swara Baby Products",
-      "type": "Mainboard",
-      "open": "2026-12-02",
-      "close": "2026-12-04",
-      "allotment": "2026-12-07",
-      "listing": "2026-12-09",
-      "priceBand": "₹105-111",
-      "size": "",
-      "gmp": "",
-      "gain": "",
-      "registrar": "Check Status",
-      "listingGain": "",
-      "status": "open"
-    },
     {
       "name": "Encube Ethicals",
       "type": "Mainboard",
@@ -315,6 +285,36 @@
       "gmp": "",
       "gain": "",
       "registrar": "",
+      "listingGain": "",
+      "status": "closed"
+    },
+    {
+      "name": "Monomark Engineering (India)",
+      "type": "Mainboard",
+      "open": "2026-12-02",
+      "close": "2026-12-04",
+      "allotment": "2026-12-07",
+      "listing": "2026-12-09",
+      "priceBand": "₹60-65",
+      "size": "",
+      "gmp": "",
+      "gain": "",
+      "registrar": "Check Status",
+      "listingGain": "",
+      "status": "closed"
+    },
+    {
+      "name": "Swara Baby Products",
+      "type": "Mainboard",
+      "open": "2026-12-02",
+      "close": "2026-12-04",
+      "allotment": "2026-12-07",
+      "listing": "2026-12-09",
+      "priceBand": "₹105-111",
+      "size": "",
+      "gmp": "",
+      "gain": "",
+      "registrar": "Check Status",
       "listingGain": "",
       "status": "closed"
     }

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T06:00:46.392Z",
+  "updatedAt": "2026-12-07T06:30:34.823Z",
   "source": "nse",
-  "count": 2,
+  "count": 3,
   "items": [
     {
       "title": "Mehta Hitech Industries Limited",
@@ -19,6 +19,15 @@
       "size": "4,62,08,526 shares",
       "priceBand": "₹211 to ₹222",
       "type": "Mainboard",
+      "url": ""
+    },
+    {
+      "title": "Aditya Creative Ornaments Limited",
+      "openDate": "09 Dec",
+      "closeDate": "11 Dec",
+      "size": "51,96,000 shares",
+      "priceBand": "₹101 to ₹106",
+      "type": "SME",
       "url": ""
     }
   ]

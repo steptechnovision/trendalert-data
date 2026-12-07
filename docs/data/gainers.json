@@ -1,167 +1,167 @@
 {
-  "updatedAt": "2026-12-07T05:30:37.470Z",
+  "updatedAt": "2026-12-07T06:00:46.392Z",
   "source": "nse",
   "count": 20,
   "items": [
     {
       "name": "TECHM",
-      "ltp": "950.3",
-      "gainPct": "3.98 %",
+      "ltp": "955.7",
+      "gainPct": "4.57 %",
       "dayLow": "917",
-      "dayHigh": "955.55",
-      "volume": "40.20 L"
-    },
-    {
-      "name": "INFY",
-      "ltp": "1212.9",
-      "gainPct": "3.55 %",
-      "dayLow": "1182.1",
-      "dayHigh": "1217.7",
-      "volume": "70.77 L"
+      "dayHigh": "957.7",
+      "volume": "49.47 L"
     },
     {
       "name": "TCS",
-      "ltp": "2632.1",
-      "gainPct": "3.38 %",
+      "ltp": "2644.6",
+      "gainPct": "3.87 %",
       "dayLow": "2555.5",
-      "dayHigh": "2633.9",
-      "volume": "23.94 L"
+      "dayHigh": "2649.2",
+      "volume": "28.22 L"
+    },
+    {
+      "name": "INFY",
+      "ltp": "1214.7",
+      "gainPct": "3.71 %",
+      "dayLow": "1182.1",
+      "dayHigh": "1217.7",
+      "volume": "78.46 L"
     },
     {
       "name": "HCLTECH",
-      "ltp": "1483",
-      "gainPct": "3.07 %",
+      "ltp": "1490.5",
+      "gainPct": "3.59 %",
       "dayLow": "1448",
-      "dayHigh": "1484.8",
-      "volume": "19.02 L"
-    },
-    {
-      "name": "DRREDDY",
-      "ltp": "1424",
-      "gainPct": "2.92 %",
-      "dayLow": "1392.1",
-      "dayHigh": "1441",
-      "volume": "18.34 L"
+      "dayHigh": "1493",
+      "volume": "23.23 L"
     },
     {
       "name": "JSWSTEEL",
-      "ltp": "1327.7",
-      "gainPct": "1.85 %",
+      "ltp": "1334.1",
+      "gainPct": "2.34 %",
       "dayLow": "1301.1",
-      "dayHigh": "1330.8",
-      "volume": "4.34 L"
+      "dayHigh": "1337.6",
+      "volume": "5.50 L"
+    },
+    {
+      "name": "DRREDDY",
+      "ltp": "1411.1",
+      "gainPct": "1.99 %",
+      "dayLow": "1392.1",
+      "dayHigh": "1441",
+      "volume": "22.61 L"
     },
     {
       "name": "BAJAJ-AUTO",
-      "ltp": "10210",
-      "gainPct": "1.83 %",
+      "ltp": "10220",
+      "gainPct": "1.92 %",
       "dayLow": "9986",
-      "dayHigh": "10222",
-      "volume": "1.61 L"
+      "dayHigh": "10261",
+      "volume": "2.14 L"
     },
     {
       "name": "SUNPHARMA",
-      "ltp": "1903.8",
-      "gainPct": "1.68 %",
+      "ltp": "1905.8",
+      "gainPct": "1.78 %",
       "dayLow": "1883.7",
-      "dayHigh": "1911.9",
-      "volume": "3.88 L"
-    },
-    {
-      "name": "CIPLA",
-      "ltp": "1492.4",
-      "gainPct": "1.52 %",
-      "dayLow": "1468",
-      "dayHigh": "1508.2",
-      "volume": "12.16 L"
+      "dayHigh": "1914",
+      "volume": "8.54 L"
     },
     {
       "name": "ETERNAL",
-      "ltp": "376.65",
-      "gainPct": "1.4 %",
+      "ltp": "377.3",
+      "gainPct": "1.57 %",
       "dayLow": "371.45",
       "dayHigh": "379.25",
-      "volume": "39.69 L"
-    },
-    {
-      "name": "EICHERMOT",
-      "ltp": "8192.5",
-      "gainPct": "1.14 %",
-      "dayLow": "8040",
-      "dayHigh": "8220",
-      "volume": "1.49 L"
-    },
-    {
-      "name": "TITAN",
-      "ltp": "4624.5",
-      "gainPct": "1.08 %",
-      "dayLow": "4555.3",
-      "dayHigh": "4684",
-      "volume": "3.37 L"
+      "volume": "45.24 L"
     },
     {
       "name": "HINDALCO",
-      "ltp": "916.65",
-      "gainPct": "1.01 %",
+      "ltp": "919.15",
+      "gainPct": "1.28 %",
       "dayLow": "905.3",
       "dayHigh": "922",
-      "volume": "8.72 L"
-    },
-    {
-      "name": "ONGC",
-      "ltp": "223.74",
-      "gainPct": "0.72 %",
-      "dayLow": "221.51",
-      "dayHigh": "223.78",
-      "volume": "18.69 L"
-    },
-    {
-      "name": "GRASIM",
-      "ltp": "3047",
-      "gainPct": "0.69 %",
-      "dayLow": "3006.2",
-      "dayHigh": "3078.2",
-      "volume": "3.11 L"
-    },
-    {
-      "name": "HDFCLIFE",
-      "ltp": "579.5",
-      "gainPct": "0.63 %",
-      "dayLow": "574.5",
-      "dayHigh": "583.9",
-      "volume": "3.13 L"
-    },
-    {
-      "name": "COALINDIA",
-      "ltp": "389.85",
-      "gainPct": "0.61 %",
-      "dayLow": "388.15",
-      "dayHigh": "390.5",
-      "volume": "10.81 L"
-    },
-    {
-      "name": "POWERGRID",
-      "ltp": "262.95",
-      "gainPct": "0.54 %",
-      "dayLow": "261.1",
-      "dayHigh": "263.65",
       "volume": "10.79 L"
     },
     {
-      "name": "ULTRACEMCO",
-      "ltp": "11932",
-      "gainPct": "0.53 %",
-      "dayLow": "11876",
-      "dayHigh": "11998",
-      "volume": "27.78 K"
+      "name": "ONGC",
+      "ltp": "224.7",
+      "gainPct": "1.16 %",
+      "dayLow": "221.51",
+      "dayHigh": "225.84",
+      "volume": "32.98 L"
     },
     {
-      "name": "NESTLEIND",
-      "ltp": "1300.6",
-      "gainPct": "0.49 %",
-      "dayLow": "1294.3",
-      "dayHigh": "1314.3",
-      "volume": "2.89 L"
+      "name": "CIPLA",
+      "ltp": "1486.6",
+      "gainPct": "1.13 %",
+      "dayLow": "1468",
+      "dayHigh": "1508.2",
+      "volume": "13.30 L"
+    },
+    {
+      "name": "TITAN",
+      "ltp": "4625.5",
+      "gainPct": "1.1 %",
+      "dayLow": "4555.3",
+      "dayHigh": "4684",
+      "volume": "3.73 L"
+    },
+    {
+      "name": "HDFCLIFE",
+      "ltp": "581.5",
+      "gainPct": "0.97 %",
+      "dayLow": "574.5",
+      "dayHigh": "583.95",
+      "volume": "3.75 L"
+    },
+    {
+      "name": "COALINDIA",
+      "ltp": "391.1",
+      "gainPct": "0.93 %",
+      "dayLow": "388.15",
+      "dayHigh": "391.75",
+      "volume": "32.97 L"
+    },
+    {
+      "name": "EICHERMOT",
+      "ltp": "8174.5",
+      "gainPct": "0.92 %",
+      "dayLow": "8040",
+      "dayHigh": "8220",
+      "volume": "1.69 L"
+    },
+    {
+      "name": "MARUTI",
+      "ltp": "13604",
+      "gainPct": "0.61 %",
+      "dayLow": "13464",
+      "dayHigh": "13698",
+      "volume": "1.05 L"
+    },
+    {
+      "name": "POWERGRID",
+      "ltp": "263.05",
+      "gainPct": "0.57 %",
+      "dayLow": "261.1",
+      "dayHigh": "263.7",
+      "volume": "12.48 L"
+    },
+    {
+      "name": "NTPC",
+      "ltp": "323.8",
+      "gainPct": "0.56 %",
+      "dayLow": "319.95",
+      "dayHigh": "324.45",
+      "volume": "33.62 L"
+    },
+    {
+      "name": "GRASIM",
+      "ltp": "3042.3",
+      "gainPct": "0.54 %",
+      "dayLow": "3006.2",
+      "dayHigh": "3078.2",
+      "volume": "3.69 L"
     }
   ]
 }

@@ -1,314 +1,8 @@
 {
-  "updatedAt": "2026-12-08T11:00:43.710Z",
+  "updatedAt": "2026-12-08T12:30:41.161Z",
   "source": "nse",
   "count": 80,
   "items": [
-    {
-      "symbol": "SAKSOFT",
-      "name": "Saksoft Limited",
-      "clientName": "ALPHAGREP SECURITIES PRIVATE LIMITED",
-      "buySell": "SELL",
-      "qty": "1208470",
-      "price": "154.15",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "SAKSOFT",
-      "name": "Saksoft Limited",
-      "clientName": "GRT STRATEGIC VENTURES LLP",
-      "buySell": "SELL",
-      "qty": "697250",
-      "price": "155.33",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "SAKSOFT",
-      "name": "Saksoft Limited",
-      "clientName": "IRAGE BROKING SERVICES LLP",
-      "buySell": "SELL",
-      "qty": "1087075",
-      "price": "154.15",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "SAKSOFT",
-      "name": "Saksoft Limited",
-      "clientName": "QE SECURITIES LLP",
-      "buySell": "SELL",
-      "qty": "4206392",
-      "price": "155.39",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "SALSTEEL",
-      "name": "S.A.L. Steel Limited",
-      "clientName": "VORA FINANCIAL SERVICES PVT LTD",
-      "buySell": "SELL",
-      "qty": "656415",
-      "price": "95.41",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "SHALPAINTS",
-      "name": "Shalimar Paints Ltd",
-      "clientName": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
-      "buySell": "SELL",
-      "qty": "680000",
-      "price": "123.07",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "SHALPAINTS",
-      "name": "Shalimar Paints Ltd",
-      "clientName": "HRTI PRIVATE LIMITED",
-      "buySell": "SELL",
-      "qty": "753552",
-      "price": "123.77",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "SHALPAINTS",
-      "name": "Shalimar Paints Ltd",
-      "clientName": "MUKESHBHAI SHANKARLAL DANTANIYA",
-      "buySell": "SELL",
-      "qty": "680000",
-      "price": "123.03",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "SHALPAINTS",
-      "name": "Shalimar Paints Ltd",
-      "clientName": "MATALIA STOCK BROKING PRIVATE LIMITED",
-      "buySell": "SELL",
-      "qty": "765116",
-      "price": "124.78",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "SHALPAINTS",
-      "name": "Shalimar Paints Ltd",
-      "clientName": "FIELDKRAFT TRADING PRIVATE LIMITED",
-      "buySell": "SELL",
-      "qty": "1440298",
-      "price": "123.12",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "SHALPAINTS",
-      "name": "Shalimar Paints Ltd",
-      "clientName": "HJS SECURITIES PRIVATE LIMITED",
-      "buySell": "SELL",
-      "qty": "714843",
-      "price": "123.04",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "SHALPAINTS",
-      "name": "Shalimar Paints Ltd",
-      "clientName": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
-      "buySell": "SELL",
-      "qty": "680000",
-      "price": "123.03",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "SHALPAINTS",
-      "name": "Shalimar Paints Ltd",
-      "clientName": "ACME CAPITAL MARKET LIMITED",
-      "buySell": "SELL",
-      "qty": "680000",
-      "price": "122.88",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "SHUKRAMED",
-      "name": "Shukra Medtech Limited",
-      "clientName": "QE SECURITIES LLP",
-      "buySell": "SELL",
-      "qty": "2840137",
-      "price": "93.8",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "SULA",
-      "name": "Sula Vineyards Limited",
-      "clientName": "MICROCURVES TRADING PRIVATE LIMITED",
-      "buySell": "SELL",
-      "qty": "877525",
-      "price": "146.26",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "SULA",
-      "name": "Sula Vineyards Limited",
-      "clientName": "QE SECURITIES LLP",
-      "buySell": "SELL",
-      "qty": "724174",
-      "price": "145.26",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "SULA",
-      "name": "Sula Vineyards Limited",
-      "clientName": "ALGOCORE TRADING LLP",
-      "buySell": "SELL",
-      "qty": "607455",
-      "price": "146.56",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "SUNREST",
-      "name": "Sunrest Lifescience Ltd",
-      "clientName": "SHARDABEN DALSUKHRAM THAKKAR",
-      "buySell": "SELL",
-      "qty": "43200",
-      "price": "71.6",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "SYNCOMF",
-      "name": "Syncom Formu (I) Ltd",
-      "clientName": "HRTI PRIVATE LIMITED",
-      "buySell": "SELL",
-      "qty": "6650074",
-      "price": "30.04",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "SYNCOMF",
-      "name": "Syncom Formu (I) Ltd",
-      "clientName": "QE SECURITIES LLP",
-      "buySell": "SELL",
-      "qty": "5553148",
-      "price": "29.95",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "TAC",
-      "name": "TAC Infosec Limited",
-      "clientName": "CHARANJIT SINGH",
-      "buySell": "SELL",
-      "qty": "110400",
-      "price": "246.28",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "TATAELXSI",
-      "name": "Tata Elxsi Limited",
-      "clientName": "GRAVITON RESEARCH CAPITAL LLP",
-      "buySell": "SELL",
-      "qty": "456482",
-      "price": "4072.45",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "VASCONEQ",
-      "name": "Vascon Engineers Ltd",
-      "clientName": "MICROCURVES TRADING PRIVATE LIMITED",
-      "buySell": "SELL",
-      "qty": "7727654",
-      "price": "34.5",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "VASCONEQ",
-      "name": "Vascon Engineers Ltd",
-      "clientName": "IMC INDIA SECURITIES PRIVATE LIMITED",
-      "buySell": "SELL",
-      "qty": "1467004",
-      "price": "33.92",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "VASCONEQ",
-      "name": "Vascon Engineers Ltd",
-      "clientName": "J4S FINANCIAL SOLUTIONS LLP",
-      "buySell": "SELL",
-      "qty": "1309877",
-      "price": "34.55",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "VASCONEQ",
-      "name": "Vascon Engineers Ltd",
-      "clientName": "CLT RESEARCH TECH PRIVATE LTD",
-      "buySell": "SELL",
-      "qty": "1455695",
-      "price": "34.35",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "VASCONEQ",
-      "name": "Vascon Engineers Ltd",
-      "clientName": "NK SECURITIES RESEARCH PRIVATE LIMITED",
-      "buySell": "SELL",
-      "qty": "3960042",
-      "price": "34.43",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "VASCONEQ",
-      "name": "Vascon Engineers Ltd",
-      "clientName": "SHARE INDIA SECURITIES LIMITED",
-      "buySell": "SELL",
-      "qty": "1344363",
-      "price": "34.25",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "VASCONEQ",
-      "name": "Vascon Engineers Ltd",
-      "clientName": "IRAGE BROKING SERVICES LLP",
-      "buySell": "SELL",
-      "qty": "1821710",
-      "price": "34.47",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "VASCONEQ",
-      "name": "Vascon Engineers Ltd",
-      "clientName": "ALGOCORE TRADING LLP",
-      "buySell": "SELL",
-      "qty": "4626881",
-      "price": "34.48",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "VISAMAN",
-      "name": "Visaman Global Sales Ltd",
-      "clientName": "KRISHA VISHAL TALREJA",
-      "buySell": "SELL",
-      "qty": "150000",
-      "price": "20.2",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "WATRANA",
-      "name": "Watrana Rentals Limited",
-      "clientName": "ASSATRA CAPITAL VENTURES PRIVATE LIMITED",
-      "buySell": "SELL",
-      "qty": "165600",
-      "price": "252.35",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "APCOTEXIND",
-      "name": "Apcotex Industries Ltd.",
-      "clientName": "MICROCURVES TRADING PRIVATE LIMITED",
-      "buySell": "BUY",
-      "qty": "315501",
-      "price": "529.56",
-      "date": "07-Dec-2026"
-    },
-    {
-      "symbol": "APEX",
-      "name": "Apex Frozen Foods Limited",
-      "clientName": "ALGOCORE TRADING LLP",
-      "buySell": "BUY",
-      "qty": "174460",
-      "price": "336.62",
-      "date": "07-Dec-2026"
-    },
     {
       "symbol": "APEX",
       "name": "Apex Frozen Foods Limited",
@@ -721,6 +415,312 @@
       "buySell": "BUY",
       "qty": "1789847",
       "price": "154.57",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "SAKSOFT",
+      "name": "Saksoft Limited",
+      "clientName": "J4S FINANCIAL SOLUTIONS LLP",
+      "buySell": "BUY",
+      "qty": "781828",
+      "price": "154.42",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "SAKSOFT",
+      "name": "Saksoft Limited",
+      "clientName": "CLT RESEARCH TECH PRIVATE LTD",
+      "buySell": "BUY",
+      "qty": "2583555",
+      "price": "155.24",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "SAKSOFT",
+      "name": "Saksoft Limited",
+      "clientName": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+      "buySell": "BUY",
+      "qty": "1536095",
+      "price": "155.35",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "SAKSOFT",
+      "name": "Saksoft Limited",
+      "clientName": "J4S FINANCIAL SOLUTIONS LLP",
+      "buySell": "BUY",
+      "qty": "1287599",
+      "price": "154.7",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "SALSTEEL",
+      "name": "S.A.L. Steel Limited",
+      "clientName": "VORA FINANCIAL SERVICES PVT LTD",
+      "buySell": "BUY",
+      "qty": "730824",
+      "price": "96.24",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
+      "clientName": "MATALIA STOCK BROKING PRIVATE LIMITED",
+      "buySell": "BUY",
+      "qty": "765116",
+      "price": "124.66",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
+      "clientName": "ACME CAPITAL MARKET LIMITED",
+      "buySell": "BUY",
+      "qty": "680000",
+      "price": "122.93",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
+      "clientName": "HJS SECURITIES PRIVATE LIMITED",
+      "buySell": "BUY",
+      "qty": "714643",
+      "price": "123.01",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
+      "clientName": "FIELDKRAFT TRADING PRIVATE LIMITED",
+      "buySell": "BUY",
+      "qty": "1440298",
+      "price": "122.69",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
+      "clientName": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
+      "buySell": "BUY",
+      "qty": "680000",
+      "price": "123.02",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
+      "clientName": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
+      "buySell": "BUY",
+      "qty": "680000",
+      "price": "122.95",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
+      "clientName": "HRTI PRIVATE LIMITED",
+      "buySell": "BUY",
+      "qty": "948824",
+      "price": "123.8",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
+      "clientName": "MUKESHBHAI SHANKARLAL DANTANIYA",
+      "buySell": "BUY",
+      "qty": "680000",
+      "price": "123.04",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "SHUKRAMED",
+      "name": "Shukra Medtech Limited",
+      "clientName": "QE SECURITIES LLP",
+      "buySell": "BUY",
+      "qty": "2781163",
+      "price": "93.37",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "SULA",
+      "name": "Sula Vineyards Limited",
+      "clientName": "MICROCURVES TRADING PRIVATE LIMITED",
+      "buySell": "BUY",
+      "qty": "877525",
+      "price": "146.14",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "SULA",
+      "name": "Sula Vineyards Limited",
+      "clientName": "QE SECURITIES LLP",
+      "buySell": "BUY",
+      "qty": "737654",
+      "price": "144.15",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "SULA",
+      "name": "Sula Vineyards Limited",
+      "clientName": "ALGOCORE TRADING LLP",
+      "buySell": "BUY",
+      "qty": "607455",
+      "price": "146.44",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "SYNCOMF",
+      "name": "Syncom Formu (I) Ltd",
+      "clientName": "QE SECURITIES LLP",
+      "buySell": "BUY",
+      "qty": "5535199",
+      "price": "30.12",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "SYNCOMF",
+      "name": "Syncom Formu (I) Ltd",
+      "clientName": "HRTI PRIVATE LIMITED",
+      "buySell": "BUY",
+      "qty": "6224034",
+      "price": "30.12",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "TATAELXSI",
+      "name": "Tata Elxsi Limited",
+      "clientName": "GRAVITON RESEARCH CAPITAL LLP",
+      "buySell": "BUY",
+      "qty": "459994",
+      "price": "4066.97",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "VASCONEQ",
+      "name": "Vascon Engineers Ltd",
+      "clientName": "J4S FINANCIAL SOLUTIONS LLP",
+      "buySell": "BUY",
+      "qty": "1309877",
+      "price": "34.46",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "VASCONEQ",
+      "name": "Vascon Engineers Ltd",
+      "clientName": "SHARE INDIA SECURITIES LIMITED",
+      "buySell": "BUY",
+      "qty": "1344363",
+      "price": "34.18",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "VASCONEQ",
+      "name": "Vascon Engineers Ltd",
+      "clientName": "CLT RESEARCH TECH PRIVATE LTD",
+      "buySell": "BUY",
+      "qty": "1455695",
+      "price": "34.32",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "VASCONEQ",
+      "name": "Vascon Engineers Ltd",
+      "clientName": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+      "buySell": "BUY",
+      "qty": "3960042",
+      "price": "34.41",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "VASCONEQ",
+      "name": "Vascon Engineers Ltd",
+      "clientName": "ALGOCORE TRADING LLP",
+      "buySell": "BUY",
+      "qty": "4626881",
+      "price": "34.46",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "VASCONEQ",
+      "name": "Vascon Engineers Ltd",
+      "clientName": "IRAGE BROKING SERVICES LLP",
+      "buySell": "BUY",
+      "qty": "1697390",
+      "price": "34.47",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "VASCONEQ",
+      "name": "Vascon Engineers Ltd",
+      "clientName": "MICROCURVES TRADING PRIVATE LIMITED",
+      "buySell": "BUY",
+      "qty": "7727654",
+      "price": "34.45",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "VASCONEQ",
+      "name": "Vascon Engineers Ltd",
+      "clientName": "IMC INDIA SECURITIES PRIVATE LIMITED",
+      "buySell": "BUY",
+      "qty": "2016286",
+      "price": "34.09",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "VISAMAN",
+      "name": "Visaman Global Sales Ltd",
+      "clientName": "VISHAL ASHOK TALREJA",
+      "buySell": "BUY",
+      "qty": "150000",
+      "price": "20.2",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "WATRANA",
+      "name": "Watrana Rentals Limited",
+      "clientName": "SANJEEVKUMAR TAPARIA",
+      "buySell": "BUY",
+      "qty": "100800",
+      "price": "252.35",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "WATRANA",
+      "name": "Watrana Rentals Limited",
+      "clientName": "ASHUTOSH TAPARIA",
+      "buySell": "BUY",
+      "qty": "100800",
+      "price": "252.35",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "APCOTEXIND",
+      "name": "Apcotex Industries Ltd.",
+      "clientName": "MICROCURVES TRADING PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "315501",
+      "price": "530.23",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "APEX",
+      "name": "Apex Frozen Foods Limited",
+      "clientName": "MICROCURVES TRADING PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "223707",
+      "price": "336.62",
+      "date": "07-Dec-2026"
+    },
+    {
+      "symbol": "APEX",
+      "name": "Apex Frozen Foods Limited",
+      "clientName": "JUNOMONETA FINSOL PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "223534",
+      "price": "335.92",
       "date": "07-Dec-2026"
     }
   ]

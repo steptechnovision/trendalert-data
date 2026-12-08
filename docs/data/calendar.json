@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T11:00:43.710Z",
+  "updatedAt": "2026-12-08T12:30:41.161Z",
   "source": "derived",
-  "count": 27,
+  "count": 28,
   "items": [
     {
       "name": "Integris Medtech",
@@ -15,6 +15,21 @@
       "gmp": "",
       "gain": "",
       "registrar": "Check Status",
+      "listingGain": "",
+      "status": "open"
+    },
+    {
+      "name": "Shree Balajee Tapes Packaging",
+      "type": "NSE SME",
+      "open": "2026-12-04",
+      "close": "2026-12-08",
+      "allotment": "2026-12-10",
+      "listing": "2026-12-11",
+      "priceBand": "₹114",
+      "size": "",
+      "gmp": "",
+      "gain": "",
+      "registrar": "",
       "listingGain": "",
       "status": "open"
     },
@@ -45,21 +60,6 @@
       "gmp": "",
       "gain": "",
       "registrar": "Check Status",
-      "listingGain": "",
-      "status": "open"
-    },
-    {
-      "name": "Shree Balajee Tapes Packaging",
-      "type": "NSE SME",
-      "open": "2026-12-04",
-      "close": "2026-12-08",
-      "allotment": "2026-12-10",
-      "listing": "2026-12-11",
-      "priceBand": "₹114",
-      "size": "",
-      "gmp": "",
-      "gain": "",
-      "registrar": "",
       "listingGain": "",
       "status": "open"
     },
@@ -266,7 +266,7 @@
       "allotment": "2026-12-15",
       "listing": "2026-12-16",
       "priceBand": "₹101-106",
-      "size": "51,96,000 shares",
+      "size": "46,04,400 shares",
       "gmp": "",
       "gain": "",
       "registrar": "",
@@ -289,6 +289,21 @@
       "status": "upcoming"
     },
     {
+      "name": "Adani Enterprises Limited",
+      "type": "Mainboard",
+      "open": "2026-12-09",
+      "close": "2026-12-22",
+      "allotment": "2026-12-24",
+      "listing": "2026-12-25",
+      "priceBand": "₹1000",
+      "size": "50,00,000 shares",
+      "gmp": "",
+      "gain": "",
+      "registrar": "",
+      "listingGain": "",
+      "status": "upcoming"
+    },
+    {
       "name": "Fibe",
       "type": "Mainboard",
       "open": "2026-12-10",
@@ -304,14 +319,14 @@
       "status": "upcoming"
     },
     {
-      "name": "Lalbaba Engineering",
+      "name": "Lalbaba Engineering Limited",
       "type": "Mainboard",
       "open": "2026-12-10",
       "close": "2026-12-14",
       "allotment": "2026-12-16",
       "listing": "2026-12-17",
       "priceBand": "₹400-422",
-      "size": "",
+      "size": "2,41,75,000 shares",
       "gmp": "",
       "gain": "",
       "registrar": "",

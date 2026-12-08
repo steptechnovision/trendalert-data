@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T11:00:43.710Z",
+  "updatedAt": "2026-12-08T12:30:41.161Z",
   "source": "nse",
-  "count": 5,
+  "count": 7,
   "items": [
     {
       "title": "InCred Holdings Limited",
@@ -25,9 +25,18 @@
       "title": "Aditya Creative Ornaments Limited",
       "openDate": "09 Dec",
       "closeDate": "11 Dec",
-      "size": "51,96,000 shares",
+      "size": "46,04,400 shares",
       "priceBand": "₹101 to ₹106",
       "type": "SME",
+      "url": ""
+    },
+    {
+      "title": "Adani Enterprises Limited",
+      "openDate": "09 Dec",
+      "closeDate": "22 Dec",
+      "size": "50,00,000 shares",
+      "priceBand": "₹1000",
+      "type": "Mainboard",
       "url": ""
     },
     {
@@ -36,6 +45,15 @@
       "closeDate": "14 Dec",
       "size": "8,14,84,189 shares",
       "priceBand": "₹170 to ₹179",
+      "type": "Mainboard",
+      "url": ""
+    },
+    {
+      "title": "Lalbaba Engineering Limited",
+      "openDate": "10 Dec",
+      "closeDate": "14 Dec",
+      "size": "2,41,75,000 shares",
+      "priceBand": "₹400 to ₹422",
       "type": "Mainboard",
       "url": ""
     },

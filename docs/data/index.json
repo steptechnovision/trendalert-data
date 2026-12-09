@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T08:30:47.620Z",
+  "updatedAt": "2026-12-09T09:00:49.376Z",
   "feeds": [
     "gmp",
     "upcoming_mainboard",
@@ -24,30 +24,30 @@
       "ok": true,
       "source": "ipoji",
       "count": 22,
-      "updatedAt": "2026-12-09T08:30:47.620Z"
+      "updatedAt": "2026-12-09T09:00:49.376Z"
     },
     "upcoming_mainboard": {
       "ok": true,
-      "source": "nse",
-      "count": 3,
-      "updatedAt": "2026-12-09T08:30:47.620Z"
+      "source": "ipoji",
+      "count": 9,
+      "updatedAt": "2026-12-09T09:00:49.376Z"
     },
     "upcoming_sme": {
       "ok": true,
       "source": "ipoji",
       "count": 7,
-      "updatedAt": "2026-12-09T08:30:47.620Z"
+      "updatedAt": "2026-12-09T09:00:49.376Z"
     },
     "ipo_reviews": {
       "ok": true,
       "source": "ipowatch",
       "count": 10,
-      "updatedAt": "2026-12-09T08:30:47.620Z"
+      "updatedAt": "2026-12-09T09:00:49.376Z"
     },
     "stocks_today": {
       "ok": false,
       "source": null,
-      "staleHours": 163.5,
+      "staleHours": 164,
       "errors": [
         "5paisa: no table https://www.5paisa.com/share-market-today/stocks-to-buy-or-sell-today"
       ],
@@ -56,7 +56,7 @@
     "penny": {
       "ok": false,
       "source": null,
-      "staleHours": 163.5,
+      "staleHours": 164,
       "errors": [
         "5paisa: no table https://www.5paisa.com/share-market-today/penny-stocks"
       ],
@@ -66,67 +66,87 @@
       "ok": true,
       "source": "5paisa",
       "count": 20,
-      "updatedAt": "2026-12-09T08:30:47.620Z"
+      "updatedAt": "2026-12-09T09:00:49.376Z"
     },
     "gainers": {
-      "ok": true,
-      "source": "nse",
-      "count": 17,
-      "updatedAt": "2026-12-09T08:30:47.620Z"
+      "ok": false,
+      "source": null,
+      "staleHours": 0.5,
+      "errors": [
+        "5paisa: no table https://www.5paisa.com/share-market-today/top-gainers",
+        "nse: HTTP 403 https://www.nseindia.com/api/live-analysis-variations?index=gainers"
+      ],
+      "updatedAt": null
     },
     "losers": {
-      "ok": true,
-      "source": "nse",
-      "count": 20,
-      "updatedAt": "2026-12-09T08:30:47.620Z"
+      "ok": false,
+      "source": null,
+      "staleHours": 0.5,
+      "errors": [
+        "5paisa: no table https://www.5paisa.com/share-market-today/top-losers",
+        "nse: HTTP 403 https://www.nseindia.com/api/live-analysis-variations?index=loosers"
+      ],
+      "updatedAt": null
     },
     "week52_high": {
-      "ok": true,
-      "source": "nse",
-      "count": 60,
-      "updatedAt": "2026-12-09T08:30:47.620Z"
+      "ok": false,
+      "source": null,
+      "staleHours": 0.5,
+      "errors": [
+        "5paisa: no table https://www.5paisa.com/share-market-today/52-week-high",
+        "nse: HTTP 403 https://www.nseindia.com/api/live-analysis-data-52weekhighstock"
+      ],
+      "updatedAt": null
     },
     "week52_low": {
-      "ok": true,
-      "source": "nse",
-      "count": 60,
-      "updatedAt": "2026-12-09T08:30:47.620Z"
+      "ok": false,
+      "source": null,
+      "staleHours": 0.5,
+      "errors": [
+        "5paisa: no table https://www.5paisa.com/share-market-today/52-week-low",
+        "nse: HTTP 403 https://www.nseindia.com/api/live-analysis-data-52weeklowstock"
+      ],
+      "updatedAt": null
     },
     "bulk_deals": {
-      "ok": true,
-      "source": "nse",
-      "count": 80,
-      "updatedAt": "2026-12-09T08:30:47.620Z"
+      "ok": false,
+      "source": null,
+      "staleHours": 0.5,
+      "errors": [
+        "trendlyne: HTTP 405 https://trendlyne.com/portfolio/bulk-block-deals/",
+        "nse: HTTP 403 https://www.nseindia.com/api/snapshot-capital-market-largedeal"
+      ],
+      "updatedAt": null
     },
     "subscription": {
       "ok": true,
       "source": "ipoji",
       "count": 11,
-      "updatedAt": "2026-12-09T08:30:47.620Z"
+      "updatedAt": "2026-12-09T09:00:49.376Z"
     },
     "indices": {
       "ok": true,
       "source": "yahoo",
       "count": 6,
-      "updatedAt": "2026-12-09T08:30:47.620Z"
+      "updatedAt": "2026-12-09T09:00:49.376Z"
     },
     "listing": {
       "ok": true,
       "source": "ipoji",
       "count": 33,
-      "updatedAt": "2026-12-09T08:30:47.620Z"
+      "updatedAt": "2026-12-09T09:00:49.376Z"
     },
     "news": {
       "ok": true,
       "source": "rss",
       "count": 60,
-      "updatedAt": "2026-12-09T08:30:47.620Z"
+      "updatedAt": "2026-12-09T09:00:49.376Z"
     },
     "calendar": {
       "ok": true,
       "source": "derived",
-      "count": 25,
-      "updatedAt": "2026-12-09T08:30:47.620Z"
+      "count": 24,
+      "updatedAt": "2026-12-09T09:00:49.376Z"
     }
   }
 }

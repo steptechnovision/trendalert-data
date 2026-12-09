@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:00:45.035Z",
+  "updatedAt": "2026-12-09T00:04:49.035Z",
   "source": "nse",
   "count": 60,
   "items": [
@@ -35,6 +35,15 @@
       "week52": "200",
       "ltp": "210",
       "gainPct": "5 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "Anya Polytech & Fertilizers Limited",
+      "week52": "13.7",
+      "ltp": "13.7",
+      "gainPct": "-3.1802120141342756 %",
       "dayLow": "",
       "dayHigh": "",
       "volume": ""
@@ -152,6 +161,15 @@
       "week52": "23.8",
       "ltp": "24.4",
       "gainPct": "-0.40816326530612246 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "Deccan Transcon Leasing Limited",
+      "week52": "13.6",
+      "ltp": "14.75",
+      "gainPct": "3.1468531468531467 %",
       "dayLow": "",
       "dayHigh": "",
       "volume": ""
@@ -310,6 +328,24 @@
       "volume": ""
     },
     {
+      "name": "Invesco Mutual Fund - Invesco India BSE Top 10 Banks ETF",
+      "week52": "191.69",
+      "ltp": "191.69",
+      "gainPct": "0.7568988173455979 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "Jay Bee Laminations Limited",
+      "week52": "64",
+      "ltp": "65",
+      "gainPct": "-4.411764705882353 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
       "name": "Jay Bee Laminations Limited",
       "week52": "64",
       "ltp": "65",
@@ -382,6 +418,15 @@
       "volume": ""
     },
     {
+      "name": "Osel Devices Limited",
+      "week52": "272",
+      "ltp": "282",
+      "gainPct": "-3.109431369180553 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
       "name": "Oswal Agro Mills Limited",
       "week52": "29.01",
       "ltp": "29.39",
@@ -427,10 +472,28 @@
       "volume": ""
     },
     {
+      "name": "Precision Metaliks Limited",
+      "week52": "5.75",
+      "ltp": "5.75",
+      "gainPct": "-4.166666666666667 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
       "name": "Rallis India Limited",
       "week52": "179.51",
       "ltp": "180.5",
       "gainPct": "-0.5290422131599251 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "Rbm Infracon Limited",
+      "week52": "116",
+      "ltp": "134",
+      "gainPct": "6.096595407759303 %",
       "dayLow": "",
       "dayHigh": "",
       "volume": ""
@@ -472,73 +535,10 @@
       "volume": ""
     },
     {
-      "name": "Scoda Tubes Limited",
-      "week52": "86.5",
-      "ltp": "87.6",
-      "gainPct": "-0.1481819218055397 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "SECUREKLOUD TECHNOLOGIES LIMITED",
-      "week52": "9.6",
-      "ltp": "9.7",
-      "gainPct": "-2.7081243731193583 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "SEPC Limited",
-      "week52": "4.22",
-      "ltp": "4.24",
-      "gainPct": "-1.3953488372093024 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Shree Siddhivinayak Greentech Industries Limited",
-      "week52": "109.25",
-      "ltp": "109.25",
-      "gainPct": "-4.958677685950414 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Shubhshree Biofuels Energy Limited",
-      "week52": "250.1",
-      "ltp": "250.1",
-      "gainPct": "-5.622641509433962 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Sonu Infratech Limited",
-      "week52": "26.7",
-      "ltp": "26.7",
-      "gainPct": "-4.642857142857143 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "SPP Polymer Limited",
-      "week52": "10.05",
-      "ltp": "10.05",
-      "gainPct": "-2.4271844660194173 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "SRG Housing Finance Limited",
-      "week52": "96",
-      "ltp": "98",
-      "gainPct": "-1.0300949303171076 %",
+      "name": "Sar Televenture Limited",
+      "week52": "53.45",
+      "ltp": "54",
+      "gainPct": "-5.511811023622047 %",
       "dayLow": "",
       "dayHigh": "",
       "volume": ""

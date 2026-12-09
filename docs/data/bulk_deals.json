@@ -1,8 +1,332 @@
 {
-  "updatedAt": "2026-12-09T08:00:55.650Z",
+  "updatedAt": "2026-12-09T08:30:47.620Z",
   "source": "nse",
   "count": 80,
   "items": [
+    {
+      "symbol": "QUICKHEAL",
+      "name": "Quick Heal Tech Ltd",
+      "clientName": "MARWADI SHARES AND FINANCE LTD.",
+      "buySell": "SELL",
+      "qty": "414385",
+      "price": "184.19",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "QUICKHEAL",
+      "name": "Quick Heal Tech Ltd",
+      "clientName": "ALPHAGREP SECURITIES PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "452564",
+      "price": "183.07",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "QUICKHEAL",
+      "name": "Quick Heal Tech Ltd",
+      "clientName": "JUNOMONETA FINSOL PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "873653",
+      "price": "184.47",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "QUICKHEAL",
+      "name": "Quick Heal Tech Ltd",
+      "clientName": "IRAGE BROKING SERVICES LLP",
+      "buySell": "SELL",
+      "qty": "377027",
+      "price": "184.66",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "QUICKHEAL",
+      "name": "Quick Heal Tech Ltd",
+      "clientName": "QE SECURITIES LLP",
+      "buySell": "SELL",
+      "qty": "938755",
+      "price": "182.74",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "QUICKHEAL",
+      "name": "Quick Heal Tech Ltd",
+      "clientName": "J4S FINANCIAL SOLUTIONS LLP",
+      "buySell": "SELL",
+      "qty": "386083",
+      "price": "184.1",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "QUICKHEAL",
+      "name": "Quick Heal Tech Ltd",
+      "clientName": "J4S FINANCIAL SOLUTIONS LLP",
+      "buySell": "SELL",
+      "qty": "858266",
+      "price": "184.13",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "QUICKHEAL",
+      "name": "Quick Heal Tech Ltd",
+      "clientName": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "639430",
+      "price": "185.98",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "QUICKHEAL",
+      "name": "Quick Heal Tech Ltd",
+      "clientName": "HRTI PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "650832",
+      "price": "182.48",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "QUICKHEAL",
+      "name": "Quick Heal Tech Ltd",
+      "clientName": "ALGOCORE TRADING LLP",
+      "buySell": "SELL",
+      "qty": "1214510",
+      "price": "184.46",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
+      "clientName": "ACME CAPITAL MARKET LIMITED",
+      "buySell": "SELL",
+      "qty": "680000",
+      "price": "125.35",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
+      "clientName": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "680000",
+      "price": "125.43",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
+      "clientName": "HJS SECURITIES PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "733094",
+      "price": "125.41",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
+      "clientName": "FIELDKRAFT TRADING PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "1586051",
+      "price": "126.17",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
+      "clientName": "MATALIA STOCK BROKING PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "851034",
+      "price": "125.9",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
+      "clientName": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "685000",
+      "price": "125.35",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
+      "clientName": "MUKESHBHAI SHANKARLAL DANTANIYA",
+      "buySell": "SELL",
+      "qty": "680000",
+      "price": "125.33",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
+      "clientName": "QE SECURITIES LLP",
+      "buySell": "SELL",
+      "qty": "921953",
+      "price": "127.53",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
+      "clientName": "HRTI PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "850347",
+      "price": "128.21",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "SHILPAMED",
+      "name": "Shilpa Medicare Ltd",
+      "clientName": "VISHNUKANTH CHATURBHUJ BHUTADA",
+      "buySell": "SELL",
+      "qty": "977909",
+      "price": "896",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "SHILPAMED",
+      "name": "Shilpa Medicare Ltd",
+      "clientName": "DHARMAVATI BHUTADA",
+      "buySell": "SELL",
+      "qty": "977909",
+      "price": "896",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "SOLARWORLD",
+      "name": "Solarworld Energy Sol Ltd",
+      "clientName": "ALGOCORE TRADING LLP",
+      "buySell": "SELL",
+      "qty": "757532",
+      "price": "122.04",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "SOLARWORLD",
+      "name": "Solarworld Energy Sol Ltd",
+      "clientName": "JUNOMONETA FINSOL PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "812866",
+      "price": "121.86",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "SOLARWORLD",
+      "name": "Solarworld Energy Sol Ltd",
+      "clientName": "MICROCURVES TRADING PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "769490",
+      "price": "122.15",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "SOLARWORLD",
+      "name": "Solarworld Energy Sol Ltd",
+      "clientName": "J4S FINANCIAL SOLUTIONS LLP",
+      "buySell": "SELL",
+      "qty": "907393",
+      "price": "121.9",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "SUNSHINE",
+      "name": "Sunshine Pictures Limited",
+      "clientName": "ARIHANT CAPITAL MARKETS LIMITED",
+      "buySell": "SELL",
+      "qty": "260654",
+      "price": "607.55",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "TAC",
+      "name": "TAC Infosec Limited",
+      "clientName": "NEO APEX SHARE BROKING SERVICES LLP",
+      "buySell": "SELL",
+      "qty": "231200",
+      "price": "235.22",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "TECILCHEM",
+      "name": "TECIL Chem And Hydro Powe",
+      "clientName": "CANARA BANK",
+      "buySell": "SELL",
+      "qty": "95578",
+      "price": "7.51",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "TPLPLASTEH",
+      "name": "TPL Plastech Limited",
+      "clientName": "J4S FINANCIAL SOLUTIONS LLP",
+      "buySell": "SELL",
+      "qty": "487462",
+      "price": "89.5",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "VIKRAMSOLR",
+      "name": "Vikram Solar Limited",
+      "clientName": "MICROCURVES TRADING PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "2634926",
+      "price": "164.64",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "VIKRAMSOLR",
+      "name": "Vikram Solar Limited",
+      "clientName": "HRTI PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "2179177",
+      "price": "162.27",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "VIKRAMSOLR",
+      "name": "Vikram Solar Limited",
+      "clientName": "ALGOCORE TRADING LLP",
+      "buySell": "SELL",
+      "qty": "2120591",
+      "price": "162.71",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "VIKRAMSOLR",
+      "name": "Vikram Solar Limited",
+      "clientName": "QE SECURITIES LLP",
+      "buySell": "SELL",
+      "qty": "3273282",
+      "price": "161.97",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "PCJEWELLER",
+      "name": "PC Jeweller Ltd",
+      "clientName": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "73926859",
+      "price": "15.82",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "QUICKHEAL",
+      "name": "Quick Heal Tech Ltd",
+      "clientName": "DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "369969",
+      "price": "186.91",
+      "date": "08-Dec-2026"
+    },
+    {
+      "symbol": "QUICKHEAL",
+      "name": "Quick Heal Tech Ltd",
+      "clientName": "MICROCURVES TRADING PRIVATE LIMITED",
+      "buySell": "SELL",
+      "qty": "1480754",
+      "price": "184.98",
+      "date": "08-Dec-2026"
+    },
     {
       "symbol": "ACCORD",
       "name": "Accord Synergy Limited",
@@ -397,330 +721,6 @@
       "buySell": "BUY",
       "qty": "558574",
       "price": "26.64",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "PCJEWELLER",
-      "name": "PC Jeweller Ltd",
-      "clientName": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
-      "buySell": "BUY",
-      "qty": "73827441",
-      "price": "15.8",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "QUICKHEAL",
-      "name": "Quick Heal Tech Ltd",
-      "clientName": "HRTI PRIVATE LIMITED",
-      "buySell": "BUY",
-      "qty": "655661",
-      "price": "182.68",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "QUICKHEAL",
-      "name": "Quick Heal Tech Ltd",
-      "clientName": "DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
-      "buySell": "BUY",
-      "qty": "371768",
-      "price": "187.22",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "QUICKHEAL",
-      "name": "Quick Heal Tech Ltd",
-      "clientName": "ALGOCORE TRADING LLP",
-      "buySell": "BUY",
-      "qty": "1214510",
-      "price": "184.34",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "QUICKHEAL",
-      "name": "Quick Heal Tech Ltd",
-      "clientName": "MARWADI SHARES AND FINANCE LTD.",
-      "buySell": "BUY",
-      "qty": "414385",
-      "price": "184.43",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "QUICKHEAL",
-      "name": "Quick Heal Tech Ltd",
-      "clientName": "MICROCURVES TRADING PRIVATE LIMITED",
-      "buySell": "BUY",
-      "qty": "1480754",
-      "price": "184.92",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "QUICKHEAL",
-      "name": "Quick Heal Tech Ltd",
-      "clientName": "JUNOMONETA FINSOL PRIVATE LIMITED",
-      "buySell": "BUY",
-      "qty": "875558",
-      "price": "184.47",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "QUICKHEAL",
-      "name": "Quick Heal Tech Ltd",
-      "clientName": "J4S FINANCIAL SOLUTIONS LLP",
-      "buySell": "BUY",
-      "qty": "386083",
-      "price": "183.98",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "QUICKHEAL",
-      "name": "Quick Heal Tech Ltd",
-      "clientName": "NK SECURITIES RESEARCH PRIVATE LIMITED",
-      "buySell": "BUY",
-      "qty": "638918",
-      "price": "185.85",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "QUICKHEAL",
-      "name": "Quick Heal Tech Ltd",
-      "clientName": "ALPHAGREP SECURITIES PRIVATE LIMITED",
-      "buySell": "BUY",
-      "qty": "452727",
-      "price": "182.86",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "QUICKHEAL",
-      "name": "Quick Heal Tech Ltd",
-      "clientName": "IRAGE BROKING SERVICES LLP",
-      "buySell": "BUY",
-      "qty": "333101",
-      "price": "185.44",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "QUICKHEAL",
-      "name": "Quick Heal Tech Ltd",
-      "clientName": "QE SECURITIES LLP",
-      "buySell": "BUY",
-      "qty": "934996",
-      "price": "183.66",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "QUICKHEAL",
-      "name": "Quick Heal Tech Ltd",
-      "clientName": "J4S FINANCIAL SOLUTIONS LLP",
-      "buySell": "BUY",
-      "qty": "858266",
-      "price": "183.95",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "SHALPAINTS",
-      "name": "Shalimar Paints Ltd",
-      "clientName": "HJS SECURITIES PRIVATE LIMITED",
-      "buySell": "BUY",
-      "qty": "734594",
-      "price": "125.46",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "SHALPAINTS",
-      "name": "Shalimar Paints Ltd",
-      "clientName": "FIELDKRAFT TRADING PRIVATE LIMITED",
-      "buySell": "BUY",
-      "qty": "1586051",
-      "price": "126.88",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "SHALPAINTS",
-      "name": "Shalimar Paints Ltd",
-      "clientName": "MATALIA STOCK BROKING PRIVATE LIMITED",
-      "buySell": "BUY",
-      "qty": "851034",
-      "price": "125.72",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "SHALPAINTS",
-      "name": "Shalimar Paints Ltd",
-      "clientName": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
-      "buySell": "BUY",
-      "qty": "685000",
-      "price": "125.37",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "SHALPAINTS",
-      "name": "Shalimar Paints Ltd",
-      "clientName": "MUKESHBHAI SHANKARLAL DANTANIYA",
-      "buySell": "BUY",
-      "qty": "680000",
-      "price": "125.36",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "SHALPAINTS",
-      "name": "Shalimar Paints Ltd",
-      "clientName": "QE SECURITIES LLP",
-      "buySell": "BUY",
-      "qty": "895252",
-      "price": "127.65",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "SHALPAINTS",
-      "name": "Shalimar Paints Ltd",
-      "clientName": "HRTI PRIVATE LIMITED",
-      "buySell": "BUY",
-      "qty": "923206",
-      "price": "127.45",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "SHALPAINTS",
-      "name": "Shalimar Paints Ltd",
-      "clientName": "ACME CAPITAL MARKET LIMITED",
-      "buySell": "BUY",
-      "qty": "680000",
-      "price": "125.43",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "SHALPAINTS",
-      "name": "Shalimar Paints Ltd",
-      "clientName": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
-      "buySell": "BUY",
-      "qty": "680000",
-      "price": "125.28",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "SHILPAMED",
-      "name": "Shilpa Medicare Ltd",
-      "clientName": "HDFC MUTUAL FUND",
-      "buySell": "BUY",
-      "qty": "1675818",
-      "price": "896",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "SOLARWORLD",
-      "name": "Solarworld Energy Sol Ltd",
-      "clientName": "MICROCURVES TRADING PRIVATE LIMITED",
-      "buySell": "BUY",
-      "qty": "769490",
-      "price": "122.08",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "SOLARWORLD",
-      "name": "Solarworld Energy Sol Ltd",
-      "clientName": "JUNOMONETA FINSOL PRIVATE LIMITED",
-      "buySell": "BUY",
-      "qty": "808802",
-      "price": "121.82",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "SOLARWORLD",
-      "name": "Solarworld Energy Sol Ltd",
-      "clientName": "J4S FINANCIAL SOLUTIONS LLP",
-      "buySell": "BUY",
-      "qty": "907393",
-      "price": "121.76",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "SOLARWORLD",
-      "name": "Solarworld Energy Sol Ltd",
-      "clientName": "ALGOCORE TRADING LLP",
-      "buySell": "BUY",
-      "qty": "757532",
-      "price": "122.02",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "SUNSHINE",
-      "name": "Sunshine Pictures Limited",
-      "clientName": "ARIHANT CAPITAL MARKETS LIMITED",
-      "buySell": "BUY",
-      "qty": "256718",
-      "price": "602.02",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "TAC",
-      "name": "TAC Infosec Limited",
-      "clientName": "NEO APEX SHARE BROKING SERVICES LLP",
-      "buySell": "BUY",
-      "qty": "231200",
-      "price": "236.23",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "TAC",
-      "name": "TAC Infosec Limited",
-      "clientName": "VENUS INVESTMENTS VCC - VENUS STELLAR FUND",
-      "buySell": "BUY",
-      "qty": "205600",
-      "price": "234.45",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "TPLPLASTEH",
-      "name": "TPL Plastech Limited",
-      "clientName": "J4S FINANCIAL SOLUTIONS LLP",
-      "buySell": "BUY",
-      "qty": "487462",
-      "price": "89.51",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "VIKRAMSOLR",
-      "name": "Vikram Solar Limited",
-      "clientName": "MICROCURVES TRADING PRIVATE LIMITED",
-      "buySell": "BUY",
-      "qty": "2634926",
-      "price": "164.59",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "VIKRAMSOLR",
-      "name": "Vikram Solar Limited",
-      "clientName": "HRTI PRIVATE LIMITED",
-      "buySell": "BUY",
-      "qty": "2580326",
-      "price": "162.85",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "VIKRAMSOLR",
-      "name": "Vikram Solar Limited",
-      "clientName": "QE SECURITIES LLP",
-      "buySell": "BUY",
-      "qty": "3124190",
-      "price": "161.65",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "VIKRAMSOLR",
-      "name": "Vikram Solar Limited",
-      "clientName": "ALGOCORE TRADING LLP",
-      "buySell": "BUY",
-      "qty": "2120591",
-      "price": "162.47",
-      "date": "08-Dec-2026"
-    },
-    {
-      "symbol": "ADANIPOWER",
-      "name": "Adani Power Limited",
-      "clientName": "GQG PARTNERS EMERGING MARKETS EQUITY FUND",
-      "buySell": "SELL",
-      "qty": "116539501",
-      "price": "181.12",
       "date": "08-Dec-2026"
     }
   ]

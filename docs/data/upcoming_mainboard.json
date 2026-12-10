@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T13:00:55.296Z",
+  "updatedAt": "2026-12-10T14:30:36.849Z",
   "source": "nse",
-  "count": 2,
+  "count": 3,
   "items": [
     {
       "title": "Atomberg Technologies Limited",
@@ -19,6 +19,15 @@
       "size": "2,79,17,42,423 shares",
       "priceBand": "₹12 to ₹13",
       "type": "Mainboard",
+      "url": ""
+    },
+    {
+      "title": "Dasra Healthcare Limited",
+      "openDate": "15 Dec",
+      "closeDate": "17 Dec",
+      "size": "37,50,000 shares",
+      "priceBand": "₹184 to ₹194",
+      "type": "SME",
       "url": ""
     }
   ]

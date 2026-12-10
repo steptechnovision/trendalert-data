@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T12:30:48.613Z",
+  "updatedAt": "2026-12-10T13:00:55.296Z",
   "source": "nse",
   "count": 20,
   "items": [
@@ -108,20 +108,20 @@
       "volume": "81.45 L"
     },
     {
-      "name": "TRENT",
-      "ltp": "3245.7",
-      "gainPct": "-1.5 %",
-      "dayLow": "3211.7",
-      "dayHigh": "3293.7",
-      "volume": "7.79 L"
-    },
-    {
       "name": "TECHM",
       "ltp": "947.8",
       "gainPct": "-1.5 %",
       "dayLow": "942.3",
       "dayHigh": "961.7",
       "volume": "61.24 L"
+    },
+    {
+      "name": "TRENT",
+      "ltp": "3245.7",
+      "gainPct": "-1.5 %",
+      "dayLow": "3211.7",
+      "dayHigh": "3293.7",
+      "volume": "7.79 L"
     },
     {
       "name": "MAXHEALTH",

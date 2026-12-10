@@ -1,544 +1,247 @@
 {
-  "updatedAt": "2026-12-10T03:30:39.788Z",
+  "updatedAt": "2026-12-10T04:00:53.792Z",
   "source": "nse",
-  "count": 60,
+  "count": 27,
   "items": [
     {
-      "name": "Aavas Financiers Limited",
-      "week52": "1045.1",
-      "ltp": "1059.1",
-      "gainPct": "0.7994670219853431 %",
+      "name": "Ansal Buildwell Limited",
+      "week52": "66",
+      "ltp": "66",
+      "gainPct": "-13.838120104438643 %",
       "dayLow": "",
       "dayHigh": "",
       "volume": ""
     },
     {
-      "name": "ABH Healthcare Limited",
+      "name": "Bigbloc Construction Limited",
       "week52": "30.5",
-      "ltp": "31.15",
-      "gainPct": "0.322061191626409 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Aeron Composite Limited",
-      "week52": "65.05",
-      "ltp": "69",
-      "gainPct": "-3.4965034965034967 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Aeron Composite Limited",
-      "week52": "65.05",
-      "ltp": "69",
-      "gainPct": "-3.4965034965034967 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Agni Green Power Limited",
-      "week52": "12.45",
-      "ltp": "12.5",
-      "gainPct": "-4.580152671755725 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Agni Green Power Limited",
-      "week52": "12.45",
-      "ltp": "12.5",
-      "gainPct": "-4.580152671755725 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Airpro Technology India Limited",
-      "week52": "88.95",
-      "ltp": "96.45",
-      "gainPct": "3.0448717948717947 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "All E Technologies Limited",
-      "week52": "103",
-      "ltp": "110",
-      "gainPct": "4.31484115694642 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "All E Technologies Limited",
-      "week52": "103",
-      "ltp": "110",
-      "gainPct": "4.31484115694642 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "ALUWIND INFRA-TECH LIMITED",
-      "week52": "39.5",
-      "ltp": "40.2",
-      "gainPct": "0.12453300124533001 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "ALUWIND INFRA-TECH LIMITED",
-      "week52": "39.5",
-      "ltp": "40.2",
-      "gainPct": "0.12453300124533001 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Amarjothi Spinning Mills Limited",
-      "week52": "136.3",
-      "ltp": "141.2",
-      "gainPct": "-4.581700229760778 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Anya Polytech & Fertilizers Limited",
-      "week52": "13.65",
-      "ltp": "13.65",
-      "gainPct": "-0.7272727272727273 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Anya Polytech & Fertilizers Limited",
-      "week52": "13.65",
-      "ltp": "13.65",
-      "gainPct": "-0.7272727272727273 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Asian Granito India Limited",
-      "week52": "38.57",
-      "ltp": "38.96",
-      "gainPct": "-1.6409997475385003 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Astron Paper & Board Mill Limited",
-      "week52": "2.32",
-      "ltp": "2.33",
-      "gainPct": "-4.508196721311475 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Brand Concepts Limited",
-      "week52": "106.51",
-      "ltp": "108.13",
-      "gainPct": "-4.478798586572438 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Belding India Limited",
-      "week52": "707.65",
-      "ltp": "732.45",
-      "gainPct": "-2.8967254408060454 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Bhagiradha Chemicals & Industries Limited",
-      "week52": "165.2",
-      "ltp": "169",
-      "gainPct": "-0.8565059251437287 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Blue Chip India Limited",
-      "week52": "1.38",
-      "ltp": "1.38",
-      "gainPct": "-1.4285714285714286 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Brahmaputra Infrastructure Limited",
-      "week52": "126.52",
-      "ltp": "128.9",
-      "gainPct": "-7.159320080668396 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Burnpur Cement Limited",
-      "week52": "9.72",
-      "ltp": "10",
-      "gainPct": "-0.29910269192422734 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Consolidated Construction Consortium Limited",
-      "week52": "9.61",
-      "ltp": "9.65",
-      "gainPct": "-2.8197381671701915 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Chamunda Electrical Limited",
-      "week52": "35",
-      "ltp": "35.05",
-      "gainPct": "-5.27027027027027 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "D.B.Corp Limited",
-      "week52": "139.4",
-      "ltp": "140.75",
-      "gainPct": "-0.07809172227743859 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Deccan Transcon Leasing Limited",
-      "week52": "13.35",
-      "ltp": "13.65",
-      "gainPct": "-4.2105263157894735 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Deccan Transcon Leasing Limited",
-      "week52": "13.35",
-      "ltp": "13.65",
-      "gainPct": "-4.2105263157894735 %",
+      "ltp": "30.8",
+      "gainPct": "-0.7731958762886598 %",
       "dayLow": "",
       "dayHigh": "",
       "volume": ""
     },
     {
       "name": "DHARAN INFRA-EPC LIMITED",
-      "week52": "0.1",
+      "week52": "0.09",
       "ltp": "0.1",
-      "gainPct": "-9.090909090909092 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Energy Mission Machineries (India) Limited",
-      "week52": "91",
-      "ltp": "96",
-      "gainPct": "-0.6211180124223602 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Energy Mission Machineries (India) Limited",
-      "week52": "91",
-      "ltp": "96",
-      "gainPct": "-0.6211180124223602 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Entertainment Network (India) Limited",
-      "week52": "70.86",
-      "ltp": "71.51",
-      "gainPct": "-3.9876476906552094 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Enser Communications Limited",
-      "week52": "7.3",
-      "ltp": "8.25",
-      "gainPct": "10 %",
+      "gainPct": " %",
       "dayLow": "",
       "dayHigh": "",
       "volume": ""
     },
     {
       "name": "Fusion CX Limited",
-      "week52": "255.15",
-      "ltp": "255.65",
-      "gainPct": "-3.5283018867924527 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Godavari Biorefineries Limited",
-      "week52": "180.18",
-      "ltp": "182",
-      "gainPct": "-1.387082791504118 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "GRM Overseas Limited",
-      "week52": "69.35",
-      "ltp": "73.7",
-      "gainPct": "-0.5129589632829373 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "GSM Foils Limited",
-      "week52": "38.7",
-      "ltp": "41.35",
-      "gainPct": "4.816223067173637 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "GSM Foils Limited",
-      "week52": "38.7",
-      "ltp": "41.35",
-      "gainPct": "4.816223067173637 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Heranba Industries Limited",
-      "week52": "136.41",
-      "ltp": "139",
-      "gainPct": "-1.6903599971709455 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Hinduja Global Solutions Limited",
-      "week52": "324.6",
-      "ltp": "326",
-      "gainPct": "-0.6097560975609756 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "The Hi-Tech Gears Limited",
-      "week52": "440.3",
-      "ltp": "469.5",
-      "gainPct": "3.940668585344255 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "HVAX Technologies Limited",
-      "week52": "563.05",
-      "ltp": "585.1",
-      "gainPct": "-5.629032258064516 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "HVAX Technologies Limited",
-      "week52": "563.05",
-      "ltp": "585.1",
-      "gainPct": "-5.629032258064516 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Indian Emulsifiers Limited-RE",
-      "week52": "1.75",
-      "ltp": "1.75",
-      "gainPct": "-2.7777777777777777 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Indian Metals & Ferro Alloys Limited",
-      "week52": "974.5",
-      "ltp": "985.3",
-      "gainPct": "-1.3071568087344119 %",
+      "week52": "248.05",
+      "ltp": "274.5",
+      "gainPct": "6.996686805690898 %",
       "dayLow": "",
       "dayHigh": "",
       "volume": ""
     },
     {
       "name": "The India Cements Limited",
-      "week52": "286.1",
-      "ltp": "287.5",
-      "gainPct": "-0.5878284923928078 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Innovana Thinklabs Limited",
-      "week52": "250",
-      "ltp": "256.5",
-      "gainPct": "-3.3169996230682246 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Intense Technologies Limited",
-      "week52": "39.51",
-      "ltp": "47.48",
-      "gainPct": "9.983785035904564 %",
+      "week52": "284.85",
+      "ltp": "288.1",
+      "gainPct": "0.2959094865100087 %",
       "dayLow": "",
       "dayHigh": "",
       "volume": ""
     },
     {
       "name": "Italian Edibles Limited",
-      "week52": "14.05",
-      "ltp": "14.05",
-      "gainPct": "-4.745762711864407 %",
+      "week52": "13.35",
+      "ltp": "13.35",
+      "gainPct": "-4.98220640569395 %",
       "dayLow": "",
       "dayHigh": "",
       "volume": ""
     },
     {
-      "name": "Jay Bee Laminations Limited",
-      "week52": "59",
-      "ltp": "59",
-      "gainPct": "-9.020817270624518 %",
+      "name": "J.K.Shah Commerce Education Limited",
+      "week52": "165.2",
+      "ltp": "170.5",
+      "gainPct": "0.6493506493506493 %",
       "dayLow": "",
       "dayHigh": "",
       "volume": ""
     },
     {
-      "name": "Jay Bee Laminations Limited",
-      "week52": "59",
-      "ltp": "59",
-      "gainPct": "-9.020817270624518 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Jeyyam Global Foods Limited",
-      "week52": "18.6",
-      "ltp": "18.8",
-      "gainPct": "-1.8276762402088773 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Jeyyam Global Foods Limited",
-      "week52": "18.6",
-      "ltp": "18.8",
-      "gainPct": "-1.8276762402088773 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Kirloskar Ferrous Industries Limited",
-      "week52": "373.5",
-      "ltp": "375",
-      "gainPct": "-1.1987880384666052 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Kewal Kiran Clothing Limited",
-      "week52": "398.3",
-      "ltp": "399",
-      "gainPct": "-1.6029593094944512 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Lancer Container Lines Limited",
-      "week52": "9",
-      "ltp": "10.25",
-      "gainPct": "-2.7514231499051234 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Lakshmi Finance & Industrial Corporation Limited",
-      "week52": "97",
-      "ltp": "97.25",
-      "gainPct": "-5.029296875 %",
+      "name": "Mirae Asset Mutual Fund - Mirae Asset Hang Seng TECH ETF",
+      "week52": "19.98",
+      "ltp": "20.58",
+      "gainPct": "0.3902439024390244 %",
       "dayLow": "",
       "dayHigh": "",
       "volume": ""
     },
     {
       "name": "Medi Assist Healthcare Services Limited",
-      "week52": "259.1",
-      "ltp": "263.6",
-      "gainPct": "-1.1438214888430527 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Medico Remedies Limited",
-      "week52": "17.11",
-      "ltp": "17.21",
-      "gainPct": "-1.43184421534937 %",
-      "dayLow": "",
-      "dayHigh": "",
-      "volume": ""
-    },
-    {
-      "name": "Motilal Oswal Mutual Fund Motilal Oswal Nifty 10yr Benchmark G-Sec ETF",
-      "week52": "9.3",
-      "ltp": "10.03",
-      "gainPct": "0.4004004004004004 %",
+      "week52": "248.45",
+      "ltp": "251.75",
+      "gainPct": "-4.0221120853983985 %",
       "dayLow": "",
       "dayHigh": "",
       "volume": ""
     },
     {
       "name": "Monomark Engineering (India) Limited",
-      "week52": "76.9",
-      "ltp": "80.85",
-      "gainPct": "5 %",
+      "week52": "76.81",
+      "ltp": "78.6",
+      "gainPct": "-2.782931354359926 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "Narmada Agrobase Limited",
+      "week52": "9.4",
+      "ltp": "10.11",
+      "gainPct": "-3.897338403041825 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "Navneet Education Limited",
+      "week52": "115.5",
+      "ltp": "116.82",
+      "gainPct": "-0.025673940949935817 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "Nila Spaces Limited",
+      "week52": "7.26",
+      "ltp": "8.32",
+      "gainPct": "-1.6548463356973995 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "Pashupati Cotspin Limited",
+      "week52": "22.99",
+      "ltp": "22.99",
+      "gainPct": "-4.9607275733774285 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "Precision Metaliks Limited",
+      "week52": "5.35",
+      "ltp": "5.35",
+      "gainPct": "-4.464285714285714 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "Punjab Chemicals & Crop Protection Limited",
+      "week52": "826.05",
+      "ltp": "840.95",
+      "gainPct": "1.1121798725501983 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "Q-Line Biotech Limited",
+      "week52": "375",
+      "ltp": "379.9",
+      "gainPct": "0.3831417624521073 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "Rallis India Limited",
+      "week52": "178.12",
+      "ltp": "179.5",
+      "gainPct": "0.03901242824499805 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "Sanwaria Consumer Limited",
+      "week52": "0.18",
+      "ltp": "0.19",
+      "gainPct": "5.555555555555555 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "SEPC Limited",
+      "week52": "3.97",
+      "ltp": "4.03",
+      "gainPct": "-5.39906103286385 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "SRG Housing Finance Limited",
+      "week52": "91",
+      "ltp": "92.2",
+      "gainPct": "-0.03252737720915103 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "Swara Baby Products Limited",
+      "week52": "102.05",
+      "ltp": "102.75",
+      "gainPct": "-4.213666449147012 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "Swastik Pipe Limited",
+      "week52": "12.35",
+      "ltp": "12.35",
+      "gainPct": "-4.633204633204633 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "Teerth Gopicon Limited",
+      "week52": "8.85",
+      "ltp": "8.85",
+      "gainPct": "-1.6666666666666667 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "TruAlt Bioenergy Limited",
+      "week52": "277",
+      "ltp": "285.75",
+      "gainPct": "-1.0903426791277258 %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "Vikas EcoTech Limited",
+      "week52": "0.94",
+      "ltp": "0.94",
+      "gainPct": " %",
+      "dayLow": "",
+      "dayHigh": "",
+      "volume": ""
+    },
+    {
+      "name": "Zenith Exports Limited",
+      "week52": "154.99",
+      "ltp": "155",
+      "gainPct": "-3.125 %",
       "dayLow": "",
       "dayHigh": "",
       "volume": ""

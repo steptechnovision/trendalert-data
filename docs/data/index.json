@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:30:38.412Z",
+  "updatedAt": "2026-12-11T05:00:46.631Z",
   "feeds": [
     "gmp",
     "upcoming_mainboard",
@@ -24,30 +24,30 @@
       "ok": true,
       "source": "ipoji",
       "count": 22,
-      "updatedAt": "2026-12-11T04:30:38.412Z"
+      "updatedAt": "2026-12-11T05:00:46.631Z"
     },
     "upcoming_mainboard": {
       "ok": true,
       "source": "nse",
       "count": 1,
-      "updatedAt": "2026-12-11T04:30:38.412Z"
+      "updatedAt": "2026-12-11T05:00:46.631Z"
     },
     "upcoming_sme": {
       "ok": true,
       "source": "ipoji",
       "count": 6,
-      "updatedAt": "2026-12-11T04:30:38.412Z"
+      "updatedAt": "2026-12-11T05:00:46.631Z"
     },
     "ipo_reviews": {
       "ok": true,
       "source": "ipowatch",
       "count": 10,
-      "updatedAt": "2026-12-11T04:30:38.412Z"
+      "updatedAt": "2026-12-11T05:00:46.631Z"
     },
     "stocks_today": {
       "ok": false,
       "source": null,
-      "staleHours": 207.5,
+      "staleHours": 208,
       "errors": [
         "5paisa: no table https://www.5paisa.com/share-market-today/stocks-to-buy-or-sell-today"
       ],
@@ -56,7 +56,7 @@
     "penny": {
       "ok": false,
       "source": null,
-      "staleHours": 207.5,
+      "staleHours": 208,
       "errors": [
         "5paisa: no table https://www.5paisa.com/share-market-today/penny-stocks"
       ],
@@ -66,67 +66,67 @@
       "ok": true,
       "source": "5paisa",
       "count": 20,
-      "updatedAt": "2026-12-11T04:30:38.412Z"
+      "updatedAt": "2026-12-11T05:00:46.631Z"
     },
     "gainers": {
       "ok": true,
       "source": "nse",
-      "count": 20,
-      "updatedAt": "2026-12-11T04:30:38.412Z"
+      "count": 18,
+      "updatedAt": "2026-12-11T05:00:46.631Z"
     },
     "losers": {
       "ok": true,
       "source": "nse",
       "count": 20,
-      "updatedAt": "2026-12-11T04:30:38.412Z"
+      "updatedAt": "2026-12-11T05:00:46.631Z"
     },
     "week52_high": {
       "ok": true,
       "source": "nse",
-      "count": 49,
-      "updatedAt": "2026-12-11T04:30:38.412Z"
+      "count": 51,
+      "updatedAt": "2026-12-11T05:00:46.631Z"
     },
     "week52_low": {
       "ok": true,
       "source": "nse",
       "count": 60,
-      "updatedAt": "2026-12-11T04:30:38.412Z"
+      "updatedAt": "2026-12-11T05:00:46.631Z"
     },
     "bulk_deals": {
       "ok": true,
       "source": "nse",
       "count": 80,
-      "updatedAt": "2026-12-11T04:30:38.412Z"
+      "updatedAt": "2026-12-11T05:00:46.631Z"
     },
     "subscription": {
       "ok": true,
       "source": "ipoji",
-      "count": 6,
-      "updatedAt": "2026-12-11T04:30:38.412Z"
+      "count": 9,
+      "updatedAt": "2026-12-11T05:00:46.631Z"
     },
     "indices": {
       "ok": true,
       "source": "yahoo",
       "count": 6,
-      "updatedAt": "2026-12-11T04:30:38.412Z"
+      "updatedAt": "2026-12-11T05:00:46.631Z"
     },
     "listing": {
       "ok": true,
       "source": "ipoji",
       "count": 32,
-      "updatedAt": "2026-12-11T04:30:38.412Z"
+      "updatedAt": "2026-12-11T05:00:46.631Z"
     },
     "news": {
       "ok": true,
       "source": "rss",
       "count": 60,
-      "updatedAt": "2026-12-11T04:30:38.412Z"
+      "updatedAt": "2026-12-11T05:00:46.631Z"
     },
     "calendar": {
       "ok": true,
       "source": "derived",
       "count": 25,
-      "updatedAt": "2026-12-11T04:30:38.412Z"
+      "updatedAt": "2026-12-11T05:00:46.631Z"
     }
   }
 }

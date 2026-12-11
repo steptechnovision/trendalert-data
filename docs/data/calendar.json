@@ -1,38 +1,8 @@
 {
-  "updatedAt": "2026-12-11T11:00:46.763Z",
+  "updatedAt": "2026-12-11T12:30:52.030Z",
   "source": "derived",
   "count": 25,
   "items": [
-    {
-      "name": "InCred Holdings",
-      "type": "Mainboard",
-      "open": "2026-12-09",
-      "close": "2026-12-11",
-      "allotment": "2026-12-14",
-      "listing": "2026-12-16",
-      "priceBand": "₹123-130",
-      "size": "",
-      "gmp": "",
-      "gain": "",
-      "registrar": "Check Status",
-      "listingGain": "",
-      "status": "open"
-    },
-    {
-      "name": "Veritas Finance",
-      "type": "Mainboard",
-      "open": "2026-12-09",
-      "close": "2026-12-11",
-      "allotment": "2026-12-14",
-      "listing": "2026-12-16",
-      "priceBand": "₹333-351",
-      "size": "",
-      "gmp": "",
-      "gain": "",
-      "registrar": "Check Status",
-      "listingGain": "",
-      "status": "open"
-    },
     {
       "name": "Aditya Creative Ornaments",
       "type": "NSE SME",
@@ -49,6 +19,21 @@
       "status": "open"
     },
     {
+      "name": "InCred Holdings",
+      "type": "Mainboard",
+      "open": "2026-12-09",
+      "close": "2026-12-11",
+      "allotment": "2026-12-14",
+      "listing": "2026-12-16",
+      "priceBand": "₹123-130",
+      "size": "",
+      "gmp": "",
+      "gain": "",
+      "registrar": "Check Status",
+      "listingGain": "",
+      "status": "open"
+    },
+    {
       "name": "Sobo Films Holdings",
       "type": "BSE SME",
       "open": "2026-12-09",
@@ -60,6 +45,21 @@
       "gmp": "",
       "gain": "",
       "registrar": "",
+      "listingGain": "",
+      "status": "open"
+    },
+    {
+      "name": "Veritas Finance",
+      "type": "Mainboard",
+      "open": "2026-12-09",
+      "close": "2026-12-11",
+      "allotment": "2026-12-14",
+      "listing": "2026-12-16",
+      "priceBand": "₹333-351",
+      "size": "",
+      "gmp": "",
+      "gain": "",
+      "registrar": "Check Status",
       "listingGain": "",
       "status": "open"
     },

@@ -6,9 +6,11 @@
   "description": "Scrapes IPO/stock sources once and publishes cached JSON for the app (GitHub Actions, free).",
   "scripts": {
     "scrape": "node scrape.js",
-    "check-health": "node check-health.js"
+    "check-health": "node check-health.js",
+    "v2": "node v2.js"
   },
   "dependencies": {
-    "cheerio": "^1.0.0"
+    "cheerio": "^1.0.0",
+    "pdfjs-dist": "^4.10.38"
   }
 }

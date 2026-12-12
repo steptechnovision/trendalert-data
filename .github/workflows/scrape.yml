@@ -24,6 +24,7 @@ on:
     branches: [main]
     paths:
       - 'scrape.js'
+      - 'v2.js'
       - 'package.json'
       - '.github/workflows/scrape.yml'
 
@@ -95,6 +96,40 @@ jobs:
 
           echo "::error::could not push data after 3 attempts"
           exit 1
+
+      # 2.0 feeds (docs/data/v2): official SEBI filings only, see v2.js.
+      # Runs AFTER the current app's data is committed and live, with its own
+      # time limit, so SEBI's slow downloads can never delay or break those
+      # feeds. A failure here only leaves the previous v2 files in place.
+      - name: Build 2.0 feeds (SEBI filings)
+        continue-on-error: true
+        timeout-minutes: 15
+        env:
+          V2_BUDGET_MS: '660000'
+        run: npm run v2
+
+      - name: Commit 2.0 feeds
+        continue-on-error: true
+        run: |
+          set -u
+          git add docs/data/v2
+          if git diff --quiet --cached; then
+            echo "No 2.0 data changes."
+            exit 0
+          fi
+          git commit -m "data(v2): update $(date -u +%FT%TZ)"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              echo "Pushed on attempt $attempt."
+              exit 0
+            fi
+            git fetch origin main || true
+            if ! git rebase -X theirs origin/main; then
+              git rebase --abort || true
+            fi
+            sleep $((attempt * 5))
+          done
+          echo "::warning::could not push 2.0 data after 3 attempts"
 
       # Runs last, on purpose: the data is already committed and live by now,
       # so a broken feed turns the build red without ever blocking the healthy

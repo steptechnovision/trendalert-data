@@ -392,5 +392,29 @@
    "close": "",
    "anchor": ""
   }
+ },
+ "https://www.sebi.gov.in/filings/public-issues/nov-2026/foodlink-fandb-holdings-india-limited-rhp_105865.html": {
+  "ok": true,
+  "at": "2026-12-13T02:31:22.317Z",
+  "tries": 1,
+  "cover": {
+   "anchor": "2026-11-25",
+   "open": "2026-11-26",
+   "close": "2026-11-30",
+   "registrar": "MUFG Intime India Private Limited",
+   "leadManagers": [
+    "Equirus Capital Limited",
+    "JM Financial Limited"
+   ],
+   "freshIssue": "",
+   "offerType": "Offer for sale",
+   "faceValue": "",
+   "exchanges": "NSE, BSE",
+   "sections": {
+    "Offer Structure": 442,
+    "Basis for Offer Price": 175,
+    "Risk Factors": 22
+   }
+  }
  }
 }

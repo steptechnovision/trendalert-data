@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-12T18:37:58.821Z",
+  "updatedAt": "2026-12-13T01:40:20.108Z",
   "source": "SEBI public filings",
-  "count": 8,
+  "count": 16,
   "items": [
     {
       "name": "Social Worth Technologies Limited",
@@ -64,6 +64,21 @@
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html"
     },
     {
+      "name": "Mehta Hitech Industries Limited",
+      "type": "Mainboard",
+      "anchor": "2026-12-07",
+      "open": "2026-12-08",
+      "close": "2026-12-10",
+      "allotment": "2026-12-11",
+      "refund": "2026-12-14",
+      "listing": "2026-12-15",
+      "registrar": "Kfin Technologies Limited",
+      "status": "allotment",
+      "filed": "2026-12-01",
+      "source": "RHP filed with SEBI",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html"
+    },
+    {
       "name": "Sillverton Industries Limited",
       "type": "Mainboard",
       "anchor": "2026-12-15",
@@ -122,6 +137,111 @@
       "filed": "2026-12-11",
       "source": "RHP filed with SEBI",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/veritas-finance-limited-rhp_106210.html"
+    },
+    {
+      "name": "Matangi Rubber Limited",
+      "type": "Mainboard",
+      "anchor": "2026-11-30",
+      "open": "2026-12-01",
+      "close": "2026-12-03",
+      "allotment": "2026-12-04",
+      "refund": "2026-12-07",
+      "listing": "2026-12-08",
+      "registrar": "Contact Person Email and Telephone Bigshare Services Private Limited",
+      "status": "listed",
+      "filed": "2026-11-20",
+      "source": "RHP filed with SEBI",
+      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/matangi-rubber-limited-rhp_105931.html"
+    },
+    {
+      "name": "Monomark Engineering (India) Limited",
+      "type": "Mainboard",
+      "anchor": "2026-12-01",
+      "open": "2026-12-02",
+      "close": "2026-12-04",
+      "allotment": "2026-12-07",
+      "refund": "2026-12-08",
+      "listing": "2026-12-09",
+      "registrar": "Bigshare Services Private Limited",
+      "status": "listed",
+      "filed": "2026-11-23",
+      "source": "RHP filed with SEBI",
+      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/monomark-engineering-india-limited-rhp_105932.html"
+    },
+    {
+      "name": "Swara Baby Products Limited",
+      "type": "Mainboard",
+      "anchor": "2026-12-01",
+      "open": "2026-12-02",
+      "close": "2026-12-04",
+      "allotment": "2026-12-07",
+      "refund": "2026-12-08",
+      "listing": "2026-12-09",
+      "registrar": "MUFG Intime India Private Limited",
+      "status": "listed",
+      "filed": "2026-11-29",
+      "source": "RHP filed with SEBI",
+      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/swara-baby-products-limited-rhp_103317.html"
+    },
+    {
+      "name": "Encube Ethicals Limited",
+      "type": "Mainboard",
+      "anchor": "2026-12-02",
+      "open": "2026-12-03",
+      "close": "2026-12-07",
+      "allotment": "2026-12-08",
+      "refund": "2026-12-09",
+      "listing": "2026-12-10",
+      "registrar": "MUFG Intime India Private Limited",
+      "status": "listed",
+      "filed": "2026-11-28",
+      "source": "RHP filed with SEBI",
+      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html"
+    },
+    {
+      "name": "Integris Medtech Limited",
+      "type": "Mainboard",
+      "anchor": "2026-12-03",
+      "open": "2026-12-04",
+      "close": "2026-12-08",
+      "allotment": "2026-12-09",
+      "refund": "2026-12-10",
+      "listing": "2026-12-11",
+      "registrar": "KFin Technologies Limited",
+      "status": "listed",
+      "filed": "2026-11-28",
+      "source": "RHP filed with SEBI",
+      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/integris-medtech-limited-rhp_98912.html"
+    },
+    {
+      "name": "TMC Transformers (India) Limited",
+      "type": "Mainboard",
+      "anchor": "2026-12-03",
+      "open": "2026-12-04",
+      "close": "2026-12-08",
+      "allotment": "2026-12-09",
+      "refund": "2026-12-10",
+      "listing": "2026-12-11",
+      "registrar": "MUFG Intime India Private Limited",
+      "status": "listed",
+      "filed": "2026-11-30",
+      "source": "RHP filed with SEBI",
+      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/tmc-transformers-india-limited-rhp_103902.html"
+    },
+    {
+      "name": "Travelstack Tech Limited",
+      "type": "Mainboard",
+      "anchor": "2026-12-03",
+      "open": "2026-12-04",
+      "close": "2026-12-08",
+      "allotment": "2026-12-09",
+      "refund": "2026-12-10",
+      "listing": "2026-12-11",
+      "registrar": "MUFG Intime India Private Limited",
+      "status": "listed",
+      "filed": "2026-11-30",
+      "source": "RHP filed with SEBI",
+      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html"
     }
   ]
 }

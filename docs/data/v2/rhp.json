@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T07:02:08.057Z",
+  "updatedAt": "2026-12-14T07:31:25.672Z",
   "source": "SEBI public filings",
-  "count": 16,
+  "count": 17,
   "items": [
     {
       "ipo": "Matangi Rubber Limited",
@@ -948,6 +948,68 @@
         "Offer Structure": 502,
         "Basis for Offer Price": 132,
         "Risk Factors": 22
+      }
+    },
+    {
+      "ipo": "Hotel Polo Towers Limited",
+      "docs": [
+        {
+          "title": "Red Herring Prospectus (RHP)",
+          "kind": "rhp",
+          "source": "SEBI",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/hotel-polo-towers-limited-rhp_106258.html",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Abridged prospectus",
+          "kind": "abridged",
+          "source": "SEBI",
+          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Hotel%20Polo%20Towers%20Limited-p_p.pdf",
+          "date": "2026-12-14"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Bid / offer opens",
+          "value": "2026-12-17",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Bid / offer closes",
+          "value": "2026-12-21",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Anchor investor bidding",
+          "value": "2026-12-16",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Offer type",
+          "value": "Offer for sale",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Face value",
+          "value": "₹2 per share",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Proposed listing",
+          "value": "NSE, BSE",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Registrar to the offer",
+          "value": "MUFG Intime India Private Limited",
+          "ref": "RHP cover page"
+        }
+      ],
+      "sections": {
+        "Offer Structure": 516,
+        "Basis for Offer Price": 156,
+        "Risk Factors": 19,
+        "Our Business": 230
       }
     }
   ]

@@ -425,5 +425,30 @@
    "close": "",
    "anchor": ""
   }
+ },
+ "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Hotel%20Polo%20Towers%20Limited-p_p.pdf": {
+  "ok": true,
+  "at": "2026-12-14T07:31:25.299Z",
+  "tries": 1,
+  "cover": {
+   "anchor": "2026-12-16",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "registrar": "MUFG Intime India Private Limited",
+   "leadManagers": [
+    "Equirus Capital Limited",
+    "Equirus Capital Private Limited"
+   ],
+   "freshIssue": "",
+   "offerType": "Offer for sale",
+   "faceValue": "₹2",
+   "exchanges": "NSE, BSE",
+   "sections": {
+    "Offer Structure": 516,
+    "Basis for Offer Price": 156,
+    "Risk Factors": 19,
+    "Our Business": 230
+   }
+  }
  }
 }

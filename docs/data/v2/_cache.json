@@ -450,5 +450,52 @@
     "Our Business": 230
    }
   }
+ },
+ "https://www.sebi.gov.in/filings/public-issues/dec-2026/carlsberg-india-limited-rhp_106262.html": {
+  "ok": true,
+  "at": "2026-12-14T11:01:45.482Z",
+  "tries": 1,
+  "cover": {
+   "anchor": "2026-12-16",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "registrar": "MUFG Intime India Private Limited",
+   "leadManagers": [
+    "Kotak Mahindra Capital Company Limited",
+    "Citigroup Global Markets India Private Limited",
+    "J.P. Morgan India Private Limited"
+   ],
+   "freshIssue": "",
+   "offerType": "Offer for sale",
+   "faceValue": "₹1",
+   "exchanges": "NSE, BSE",
+   "sections": {
+    "Offer Structure": 463,
+    "Risk Factors": 22
+   }
+  }
+ },
+ "https://www.sebi.gov.in/filings/public-issues/dec-2026/ujin-pharma-limited-rhp_106261.html": {
+  "ok": true,
+  "at": "2026-12-14T11:02:02.533Z",
+  "tries": 1,
+  "cover": {
+   "anchor": "2026-12-16",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "registrar": "KFin Technologies Limited",
+   "leadManagers": [
+    "SMC Capitals Limited",
+    "Brokers Private Limited"
+   ],
+   "freshIssue": "",
+   "offerType": "Offer for sale",
+   "faceValue": "₹10",
+   "exchanges": "NSE, BSE",
+   "sections": {
+    "Offer Structure": 548,
+    "Risk Factors": 28
+   }
+  }
  }
 }

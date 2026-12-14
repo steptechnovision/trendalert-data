@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-14T10:32:18.134Z",
+  "updatedAt": "2026-12-14T11:02:02.833Z",
   "source": "SEBI public filings",
-  "count": 26,
+  "count": 27,
   "items": [
+    {
+      "name": "Carlsberg India Limited",
+      "filed": "2026-12-14",
+      "board": "Mainboard",
+      "status": "approved",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/carlsberg-india-limited-rhp_106262.html",
+      "open": "2026-12-17"
+    },
     {
       "name": "Hotel Polo Towers Limited",
       "filed": "2026-12-14",
@@ -18,6 +26,14 @@
       "status": "approved",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sillverton-industries-limited-rhp_106247.html",
       "open": "2026-12-16"
+    },
+    {
+      "name": "Ujin Pharma Limited",
+      "filed": "2026-12-11",
+      "board": "Mainboard",
+      "status": "approved",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/ujin-pharma-limited-rhp_106261.html",
+      "open": "2026-12-17"
     },
     {
       "name": "APPL Containers Limited",
@@ -168,13 +184,6 @@
       "board": "Mainboard",
       "status": "review",
       "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/south-eastern-coalfields-limited-drhp_105620.html"
-    },
-    {
-      "name": "Carlsberg India Limited",
-      "filed": "2026-10-29",
-      "board": "Mainboard",
-      "status": "review",
-      "url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/carlsberg-india-limited-udrhp-1_105485.html"
     },
     {
       "name": "GAMP Services Limited",

@@ -1,9 +1,11 @@
 {
  "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Sillverton%20Industries%20Limited-p_p.pdf": {
   "ok": true,
-  "at": "2026-12-12T18:34:47.506Z",
+  "v": 2,
+  "at": "2026-12-15T10:09:40.448Z",
   "tries": 1,
   "cover": {
+   "site": "sillvertonindustries.com",
    "anchor": "2026-12-15",
    "open": "2026-12-16",
    "close": "2026-12-18",
@@ -24,9 +26,11 @@
  },
  "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf": {
   "ok": true,
-  "at": "2026-12-12T18:35:01.567Z",
+  "v": 2,
+  "at": "2026-12-15T10:09:42.494Z",
   "tries": 1,
   "cover": {
+   "site": "applcontainers.com",
    "anchor": "2026-12-16",
    "open": "2026-12-17",
    "close": "2026-12-21",
@@ -47,9 +51,11 @@
  },
  "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-rhp_106218.html": {
   "ok": true,
-  "at": "2026-12-12T18:35:17.217Z",
+  "v": 2,
+  "at": "2026-12-15T10:09:57.036Z",
   "tries": 1,
   "cover": {
+   "site": "svatantramicrofin.com",
    "anchor": "2026-12-15",
    "open": "2026-12-16",
    "close": "2026-12-18",
@@ -62,7 +68,7 @@
     "SBI Capital Markets Limited"
    ],
    "freshIssue": "",
-   "offerType": "Offer for sale",
+   "offerType": "",
    "faceValue": "₹10",
    "exchanges": "NSE, BSE",
    "sections": {
@@ -74,9 +80,11 @@
  },
  "https://www.sebi.gov.in/filings/public-issues/dec-2026/veritas-finance-limited-rhp_106210.html": {
   "ok": true,
-  "at": "2026-12-12T18:36:38.896Z",
+  "v": 2,
+  "at": "2026-12-15T10:10:22.038Z",
   "tries": 1,
   "cover": {
+   "site": "veritasfin.in",
    "anchor": "2026-12-08",
    "open": "2026-12-09",
    "close": "2026-12-11",
@@ -88,7 +96,7 @@
     "SBI Capital Markets Limited"
    ],
    "freshIssue": "",
-   "offerType": "Offer for sale",
+   "offerType": "",
    "faceValue": "₹10",
    "exchanges": "NSE, BSE",
    "sections": {
@@ -100,9 +108,11 @@
  },
  "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/SOCIAL%20WORTH%20TECHNOLOGIES%20LIMITED-p_p.pdf": {
   "ok": true,
-  "at": "2026-12-12T18:36:47.859Z",
+  "v": 2,
+  "at": "2026-12-15T10:11:36.441Z",
   "tries": 1,
   "cover": {
+   "site": "fibe.in",
    "anchor": "2026-12-09",
    "open": "2026-12-10",
    "close": "2026-12-14",
@@ -112,8 +122,8 @@
     "DAM Capital Advisors Limited",
     "JM Financial Limited"
    ],
-   "freshIssue": "",
-   "offerType": "Offer for sale",
+   "freshIssue": "₹750 crore",
+   "offerType": "Fresh issue + offer for sale",
    "faceValue": "₹5",
    "exchanges": "NSE, BSE",
    "sections": {
@@ -125,9 +135,11 @@
  },
  "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Atomberg%20Technologies%20Limited-p_p.pdf": {
   "ok": true,
-  "at": "2026-12-12T18:36:56.043Z",
+  "v": 2,
+  "at": "2026-12-15T10:12:37.066Z",
   "tries": 1,
   "cover": {
+   "site": "atomberg.com",
    "anchor": "2026-12-10",
    "open": "2026-12-11",
    "close": "2026-12-15",
@@ -135,8 +147,8 @@
    "leadManagers": [
     "ICICI Securities Limited"
    ],
-   "freshIssue": "",
-   "offerType": "Offer for sale",
+   "freshIssue": "₹425 crore",
+   "offerType": "Fresh issue + offer for sale",
    "faceValue": "₹10",
    "exchanges": "NSE, BSE",
    "sections": {
@@ -148,9 +160,11 @@
  },
  "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html": {
   "ok": true,
-  "at": "2026-12-12T18:37:08.281Z",
+  "v": 2,
+  "at": "2026-12-15T10:14:16.968Z",
   "tries": 1,
   "cover": {
+   "site": "prismlife.com",
    "anchor": "2026-12-10",
    "open": "2026-12-11",
    "close": "2026-12-15",
@@ -174,9 +188,11 @@
  },
  "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html": {
   "ok": true,
-  "at": "2026-12-12T18:37:48.873Z",
+  "v": 2,
+  "at": "2026-12-15T10:18:38.115Z",
   "tries": 1,
   "cover": {
+   "site": "gvfpl.com",
    "anchor": "2026-12-04",
    "open": "2026-12-07",
    "close": "2026-12-09",
@@ -187,7 +203,7 @@
     "Nirbhay Capital Services Private Limited"
    ],
    "freshIssue": "",
-   "offerType": "Offer for sale",
+   "offerType": "Fresh issue + offer for sale",
    "faceValue": "₹10",
    "exchanges": "NSE, BSE",
    "sections": {
@@ -208,9 +224,11 @@
  },
  "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html": {
   "ok": true,
-  "at": "2026-12-13T01:39:08.472Z",
+  "v": 2,
+  "at": "2026-12-15T10:20:04.640Z",
   "tries": 1,
   "cover": {
+   "site": "mehtaindia.com",
    "anchor": "2026-12-07",
    "open": "2026-12-08",
    "close": "2026-12-10",
@@ -228,9 +246,11 @@
  },
  "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/TMC%20TRANSFORMERS%20(INDIA)%20LIMITED-p_p.pdf": {
   "ok": true,
-  "at": "2026-12-13T01:39:12.498Z",
+  "v": 2,
+  "at": "2026-12-15T10:20:07.552Z",
   "tries": 1,
   "cover": {
+   "site": "tmc-india.com",
    "anchor": "2026-12-03",
    "open": "2026-12-04",
    "close": "2026-12-08",
@@ -251,9 +271,11 @@
  },
  "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Travelstack%20Tech%20Limited-p_p.pdf": {
   "ok": true,
-  "at": "2026-12-13T01:39:16.614Z",
+  "v": 2,
+  "at": "2026-12-15T10:20:10.784Z",
   "tries": 1,
   "cover": {
+   "site": "travelplusapp.com",
    "anchor": "2026-12-03",
    "open": "2026-12-04",
    "close": "2026-12-08",
@@ -262,8 +284,8 @@
     "IIFL Capital Services Limited",
     "Nuvama Wealth Management Limited"
    ],
-   "freshIssue": "",
-   "offerType": "Offer for sale",
+   "freshIssue": "₹200 crore",
+   "offerType": "Fresh issue + offer for sale",
    "faceValue": "",
    "exchanges": "NSE, BSE",
    "sections": {
@@ -274,9 +296,11 @@
  },
  "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Swara%20Baby%20Products%20Limited-p_p.pdf": {
   "ok": true,
-  "at": "2026-12-13T01:39:20.892Z",
+  "v": 2,
+  "at": "2026-12-15T10:20:14.986Z",
   "tries": 1,
   "cover": {
+   "site": "swarababy.com",
    "anchor": "2026-12-01",
    "open": "2026-12-02",
    "close": "2026-12-04",
@@ -286,7 +310,7 @@
     "Avendus Capital Private Limited"
    ],
    "freshIssue": "",
-   "offerType": "Offer for sale",
+   "offerType": "",
    "faceValue": "₹2",
    "exchanges": "NSE, BSE",
    "sections": {
@@ -298,9 +322,11 @@
  },
  "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html": {
   "ok": true,
-  "at": "2026-12-13T01:39:32.182Z",
+  "v": 2,
+  "at": "2026-12-15T10:20:19.805Z",
   "tries": 1,
   "cover": {
+   "site": "encubeethicals.com",
    "anchor": "2026-12-02",
    "open": "2026-12-03",
    "close": "2026-12-07",
@@ -319,16 +345,18 @@
  },
  "https://www.sebi.gov.in/filings/public-issues/nov-2026/integris-medtech-limited-rhp_98912.html": {
   "ok": true,
-  "at": "2026-12-13T01:39:41.683Z",
+  "v": 2,
+  "at": "2026-12-15T10:21:18.160Z",
   "tries": 1,
   "cover": {
+   "site": "integrismedtech.com",
    "anchor": "2026-12-03",
    "open": "2026-12-04",
    "close": "2026-12-08",
    "registrar": "KFin Technologies Limited",
    "leadManagers": [],
-   "freshIssue": "",
-   "offerType": "Offer for sale",
+   "freshIssue": "₹600 crore",
+   "offerType": "Fresh issue + offer for sale",
    "faceValue": "",
    "exchanges": "NSE, BSE",
    "sections": {
@@ -340,9 +368,11 @@
  },
  "https://www.sebi.gov.in/filings/public-issues/nov-2026/monomark-engineering-india-limited-rhp_105932.html": {
   "ok": true,
-  "at": "2026-12-13T01:39:48.785Z",
+  "v": 2,
+  "at": "2026-12-15T10:21:40.948Z",
   "tries": 1,
   "cover": {
+   "site": "monomark.co.in",
    "anchor": "2026-12-01",
    "open": "2026-12-02",
    "close": "2026-12-04",
@@ -351,7 +381,7 @@
     "Holani Consultants Private Limited"
    ],
    "freshIssue": "",
-   "offerType": "Offer for sale",
+   "offerType": "",
    "faceValue": "₹10",
    "exchanges": "NSE, BSE",
    "sections": {
@@ -363,9 +393,11 @@
  },
  "https://www.sebi.gov.in/filings/public-issues/nov-2026/matangi-rubber-limited-rhp_105931.html": {
   "ok": true,
-  "at": "2026-12-13T01:40:14.420Z",
+  "v": 2,
+  "at": "2026-12-15T10:22:01.872Z",
   "tries": 1,
   "cover": {
+   "site": "matangirubber.com",
    "anchor": "2026-11-30",
    "open": "2026-12-01",
    "close": "2026-12-03",
@@ -374,7 +406,7 @@
     "Sarthi Capital Advisors Private Limited"
    ],
    "freshIssue": "",
-   "offerType": "Offer for sale",
+   "offerType": "",
    "faceValue": "₹10",
    "exchanges": "NSE, BSE",
    "sections": {
@@ -395,9 +427,11 @@
  },
  "https://www.sebi.gov.in/filings/public-issues/nov-2026/foodlink-fandb-holdings-india-limited-rhp_105865.html": {
   "ok": true,
-  "at": "2026-12-13T02:31:22.317Z",
+  "v": 2,
+  "at": "2026-12-15T10:22:08.349Z",
   "tries": 1,
   "cover": {
+   "site": "foodlink.global",
    "anchor": "2026-11-25",
    "open": "2026-11-26",
    "close": "2026-11-30",
@@ -407,7 +441,7 @@
     "JM Financial Limited"
    ],
    "freshIssue": "",
-   "offerType": "Offer for sale",
+   "offerType": "",
    "faceValue": "",
    "exchanges": "NSE, BSE",
    "sections": {
@@ -428,9 +462,11 @@
  },
  "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Hotel%20Polo%20Towers%20Limited-p_p.pdf": {
   "ok": true,
-  "at": "2026-12-14T07:31:25.299Z",
+  "v": 2,
+  "at": "2026-12-15T10:08:49.986Z",
   "tries": 1,
   "cover": {
+   "site": "polohotelsandresorts.com",
    "anchor": "2026-12-16",
    "open": "2026-12-17",
    "close": "2026-12-21",
@@ -440,7 +476,7 @@
     "Equirus Capital Private Limited"
    ],
    "freshIssue": "",
-   "offerType": "Offer for sale",
+   "offerType": "",
    "faceValue": "₹2",
    "exchanges": "NSE, BSE",
    "sections": {
@@ -453,9 +489,11 @@
  },
  "https://www.sebi.gov.in/filings/public-issues/dec-2026/carlsberg-india-limited-rhp_106262.html": {
   "ok": true,
-  "at": "2026-12-14T11:01:45.482Z",
+  "v": 2,
+  "at": "2026-12-15T10:08:47.603Z",
   "tries": 1,
   "cover": {
+   "site": "",
    "anchor": "2026-12-16",
    "open": "2026-12-17",
    "close": "2026-12-21",
@@ -477,9 +515,11 @@
  },
  "https://www.sebi.gov.in/filings/public-issues/dec-2026/ujin-pharma-limited-rhp_106261.html": {
   "ok": true,
-  "at": "2026-12-14T11:02:02.533Z",
+  "v": 2,
+  "at": "2026-12-15T10:09:38.093Z",
   "tries": 1,
   "cover": {
+   "site": "ujinpharma.com",
    "anchor": "2026-12-16",
    "open": "2026-12-17",
    "close": "2026-12-21",
@@ -489,7 +529,7 @@
     "Brokers Private Limited"
    ],
    "freshIssue": "",
-   "offerType": "Offer for sale",
+   "offerType": "Fresh issue + offer for sale",
    "faceValue": "₹10",
    "exchanges": "NSE, BSE",
    "sections": {

@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-15T10:01:39.183Z",
+  "updatedAt": "2026-12-15T10:22:08.812Z",
   "source": "SEBI public filings",
   "count": 19,
   "items": [
     {
-      "ipo": "Matangi Rubber Limited",
+      "ipo": "Matangi Rubber",
       "docs": [
         {
           "title": "Red Herring Prospectus (RHP)",
@@ -23,6 +23,16 @@
       ],
       "facts": [
         {
+          "label": "Company",
+          "value": "Matangi Rubber Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.matangirubber.com",
+          "ref": "RHP cover page"
+        },
+        {
           "label": "Bid / offer opens",
           "value": "2026-12-01",
           "ref": "RHP cover page"
@@ -35,11 +45,6 @@
         {
           "label": "Anchor investor bidding",
           "value": "2026-11-30",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Offer type",
-          "value": "Offer for sale",
           "ref": "RHP cover page"
         },
         {
@@ -65,7 +70,7 @@
       }
     },
     {
-      "ipo": "Monomark Engineering (India) Limited",
+      "ipo": "Monomark Engineering (India)",
       "docs": [
         {
           "title": "Red Herring Prospectus (RHP)",
@@ -84,6 +89,16 @@
       ],
       "facts": [
         {
+          "label": "Company",
+          "value": "Monomark Engineering (India) Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.monomark.co.in",
+          "ref": "RHP cover page"
+        },
+        {
           "label": "Bid / offer opens",
           "value": "2026-12-02",
           "ref": "RHP cover page"
@@ -96,11 +111,6 @@
         {
           "label": "Anchor investor bidding",
           "value": "2026-12-01",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Offer type",
-          "value": "Offer for sale",
           "ref": "RHP cover page"
         },
         {
@@ -126,7 +136,7 @@
       }
     },
     {
-      "ipo": "Encube Ethicals Limited",
+      "ipo": "Encube Ethicals",
       "docs": [
         {
           "title": "Red Herring Prospectus (RHP)",
@@ -144,6 +154,16 @@
         }
       ],
       "facts": [
+        {
+          "label": "Company",
+          "value": "Encube Ethicals Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.encubeethicals.com",
+          "ref": "RHP cover page"
+        },
         {
           "label": "Bid / offer opens",
           "value": "2026-12-03",
@@ -187,7 +207,7 @@
       }
     },
     {
-      "ipo": "Integris Medtech Limited",
+      "ipo": "Integris Medtech",
       "docs": [
         {
           "title": "Red Herring Prospectus (RHP)",
@@ -206,6 +226,16 @@
       ],
       "facts": [
         {
+          "label": "Company",
+          "value": "Integris Medtech Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.integrismedtech.com",
+          "ref": "RHP cover page"
+        },
+        {
           "label": "Bid / offer opens",
           "value": "2026-12-04",
           "ref": "RHP cover page"
@@ -222,7 +252,12 @@
         },
         {
           "label": "Offer type",
-          "value": "Offer for sale",
+          "value": "Fresh issue + offer for sale",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Fresh issue",
+          "value": "Up to ₹600 crore",
           "ref": "RHP cover page"
         },
         {
@@ -243,7 +278,7 @@
       }
     },
     {
-      "ipo": "Swara Baby Products Limited",
+      "ipo": "Swara Baby Products",
       "docs": [
         {
           "title": "Red Herring Prospectus (RHP)",
@@ -276,6 +311,16 @@
       ],
       "facts": [
         {
+          "label": "Company",
+          "value": "Swara Baby Products Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.swarababy.com",
+          "ref": "RHP cover page"
+        },
+        {
           "label": "Bid / offer opens",
           "value": "2026-12-02",
           "ref": "RHP cover page"
@@ -288,11 +333,6 @@
         {
           "label": "Anchor investor bidding",
           "value": "2026-12-01",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Offer type",
-          "value": "Offer for sale",
           "ref": "RHP cover page"
         },
         {
@@ -318,7 +358,7 @@
       }
     },
     {
-      "ipo": "TMC Transformers (India) Limited",
+      "ipo": "TMC Transformers (India)",
       "docs": [
         {
           "title": "Red Herring Prospectus (RHP)",
@@ -343,6 +383,16 @@
         }
       ],
       "facts": [
+        {
+          "label": "Company",
+          "value": "TMC Transformers (India) Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.tmc-india.com",
+          "ref": "RHP cover page"
+        },
         {
           "label": "Bid / offer opens",
           "value": "2026-12-04",
@@ -380,7 +430,7 @@
       }
     },
     {
-      "ipo": "Travelstack Tech Limited",
+      "ipo": "Travelstack Tech",
       "docs": [
         {
           "title": "Red Herring Prospectus (RHP)",
@@ -399,6 +449,16 @@
       ],
       "facts": [
         {
+          "label": "Company",
+          "value": "Travelstack Tech Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.travelplusapp.com",
+          "ref": "RHP cover page"
+        },
+        {
           "label": "Bid / offer opens",
           "value": "2026-12-04",
           "ref": "RHP cover page"
@@ -415,7 +475,12 @@
         },
         {
           "label": "Offer type",
-          "value": "Offer for sale",
+          "value": "Fresh issue + offer for sale",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Fresh issue",
+          "value": "Up to ₹200 crore",
           "ref": "RHP cover page"
         },
         {
@@ -435,7 +500,7 @@
       }
     },
     {
-      "ipo": "Mehta Hitech Industries Limited",
+      "ipo": "Mehta Hitech Industries",
       "docs": [
         {
           "title": "Red Herring Prospectus (RHP)",
@@ -446,6 +511,16 @@
         }
       ],
       "facts": [
+        {
+          "label": "Company",
+          "value": "Mehta Hitech Industries Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.mehtaindia.com",
+          "ref": "RHP cover page"
+        },
         {
           "label": "Bid / offer opens",
           "value": "2026-12-08",
@@ -483,7 +558,7 @@
       }
     },
     {
-      "ipo": "Gujarat Victory Forgings Limited",
+      "ipo": "Gujarat Victory Forgings",
       "docs": [
         {
           "title": "Red Herring Prospectus (RHP)",
@@ -502,6 +577,16 @@
       ],
       "facts": [
         {
+          "label": "Company",
+          "value": "Gujarat Victory Forgings Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.gvfpl.com",
+          "ref": "RHP cover page"
+        },
+        {
           "label": "Bid / offer opens",
           "value": "2026-12-07",
           "ref": "RHP cover page"
@@ -518,7 +603,7 @@
         },
         {
           "label": "Offer type",
-          "value": "Offer for sale",
+          "value": "Fresh issue + offer for sale",
           "ref": "RHP cover page"
         },
         {
@@ -544,7 +629,7 @@
       }
     },
     {
-      "ipo": "Oravel Stays Limited",
+      "ipo": "Oravel Stays",
       "docs": [
         {
           "title": "Red Herring Prospectus (RHP)",
@@ -555,6 +640,16 @@
         }
       ],
       "facts": [
+        {
+          "label": "Company",
+          "value": "Oravel Stays Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.prismlife.com",
+          "ref": "RHP cover page"
+        },
         {
           "label": "Bid / offer opens",
           "value": "2026-12-11",
@@ -587,7 +682,7 @@
       }
     },
     {
-      "ipo": "Atomberg Technologies Limited",
+      "ipo": "Atomberg Technologies",
       "docs": [
         {
           "title": "Red Herring Prospectus (RHP)",
@@ -613,6 +708,16 @@
       ],
       "facts": [
         {
+          "label": "Company",
+          "value": "Atomberg Technologies Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.atomberg.com",
+          "ref": "RHP cover page"
+        },
+        {
           "label": "Bid / offer opens",
           "value": "2026-12-11",
           "ref": "RHP cover page"
@@ -629,7 +734,12 @@
         },
         {
           "label": "Offer type",
-          "value": "Offer for sale",
+          "value": "Fresh issue + offer for sale",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Fresh issue",
+          "value": "Up to ₹425 crore",
           "ref": "RHP cover page"
         },
         {
@@ -655,7 +765,7 @@
       }
     },
     {
-      "ipo": "Social Worth Technologies Limited",
+      "ipo": "Social Worth Technologies",
       "docs": [
         {
           "title": "Red Herring Prospectus (RHP)",
@@ -681,6 +791,16 @@
       ],
       "facts": [
         {
+          "label": "Company",
+          "value": "Social Worth Technologies Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.fibe.in",
+          "ref": "RHP cover page"
+        },
+        {
           "label": "Bid / offer opens",
           "value": "2026-12-10",
           "ref": "RHP cover page"
@@ -697,7 +817,12 @@
         },
         {
           "label": "Offer type",
-          "value": "Offer for sale",
+          "value": "Fresh issue + offer for sale",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Fresh issue",
+          "value": "Up to ₹750 crore",
           "ref": "RHP cover page"
         },
         {
@@ -723,7 +848,7 @@
       }
     },
     {
-      "ipo": "Ujin Pharma Limited",
+      "ipo": "Ujin Pharma",
       "docs": [
         {
           "title": "Red Herring Prospectus (RHP)",
@@ -734,6 +859,16 @@
         }
       ],
       "facts": [
+        {
+          "label": "Company",
+          "value": "Ujin Pharma Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.ujinpharma.com",
+          "ref": "RHP cover page"
+        },
         {
           "label": "Bid / offer opens",
           "value": "2026-12-17",
@@ -751,7 +886,7 @@
         },
         {
           "label": "Offer type",
-          "value": "Offer for sale",
+          "value": "Fresh issue + offer for sale",
           "ref": "RHP cover page"
         },
         {
@@ -776,7 +911,7 @@
       }
     },
     {
-      "ipo": "Sillverton Industries Limited",
+      "ipo": "Sillverton Industries",
       "docs": [
         {
           "title": "Red Herring Prospectus (RHP)",
@@ -794,6 +929,16 @@
         }
       ],
       "facts": [
+        {
+          "label": "Company",
+          "value": "Sillverton Industries Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.sillvertonindustries.com",
+          "ref": "RHP cover page"
+        },
         {
           "label": "Bid / offer opens",
           "value": "2026-12-16",
@@ -842,7 +987,7 @@
       }
     },
     {
-      "ipo": "APPL Containers Limited",
+      "ipo": "APPL Containers",
       "docs": [
         {
           "title": "Red Herring Prospectus (RHP)",
@@ -860,6 +1005,16 @@
         }
       ],
       "facts": [
+        {
+          "label": "Company",
+          "value": "APPL Containers Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.applcontainers.com",
+          "ref": "RHP cover page"
+        },
         {
           "label": "Bid / offer opens",
           "value": "2026-12-17",
@@ -903,7 +1058,7 @@
       }
     },
     {
-      "ipo": "Svatantra Microfin Limited",
+      "ipo": "Svatantra Microfin",
       "docs": [
         {
           "title": "Red Herring Prospectus (RHP)",
@@ -914,6 +1069,16 @@
         }
       ],
       "facts": [
+        {
+          "label": "Company",
+          "value": "Svatantra Microfin Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.svatantramicrofin.com",
+          "ref": "RHP cover page"
+        },
         {
           "label": "Bid / offer opens",
           "value": "2026-12-16",
@@ -927,11 +1092,6 @@
         {
           "label": "Anchor investor bidding",
           "value": "2026-12-15",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Offer type",
-          "value": "Offer for sale",
           "ref": "RHP cover page"
         },
         {
@@ -957,7 +1117,7 @@
       }
     },
     {
-      "ipo": "Veritas Finance Limited",
+      "ipo": "Veritas Finance",
       "docs": [
         {
           "title": "Red Herring Prospectus (RHP)",
@@ -968,6 +1128,16 @@
         }
       ],
       "facts": [
+        {
+          "label": "Company",
+          "value": "Veritas Finance Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.veritasfin.in",
+          "ref": "RHP cover page"
+        },
         {
           "label": "Bid / offer opens",
           "value": "2026-12-09",
@@ -981,11 +1151,6 @@
         {
           "label": "Anchor investor bidding",
           "value": "2026-12-08",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Offer type",
-          "value": "Offer for sale",
           "ref": "RHP cover page"
         },
         {
@@ -1011,7 +1176,7 @@
       }
     },
     {
-      "ipo": "Carlsberg India Limited",
+      "ipo": "Carlsberg India",
       "docs": [
         {
           "title": "Red Herring Prospectus (RHP)",
@@ -1029,6 +1194,11 @@
         }
       ],
       "facts": [
+        {
+          "label": "Company",
+          "value": "Carlsberg India Limited",
+          "ref": "RHP cover page"
+        },
         {
           "label": "Bid / offer opens",
           "value": "2026-12-17",
@@ -1071,7 +1241,7 @@
       }
     },
     {
-      "ipo": "Hotel Polo Towers Limited",
+      "ipo": "Hotel Polo Towers",
       "docs": [
         {
           "title": "Red Herring Prospectus (RHP)",
@@ -1090,6 +1260,16 @@
       ],
       "facts": [
         {
+          "label": "Company",
+          "value": "Hotel Polo Towers Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.polohotelsandresorts.com",
+          "ref": "RHP cover page"
+        },
+        {
           "label": "Bid / offer opens",
           "value": "2026-12-17",
           "ref": "RHP cover page"
@@ -1102,11 +1282,6 @@
         {
           "label": "Anchor investor bidding",
           "value": "2026-12-16",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Offer type",
-          "value": "Offer for sale",
           "ref": "RHP cover page"
         },
         {

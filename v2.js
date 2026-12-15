@@ -37,6 +37,7 @@ const RSS = `${SEBI}/sebirss.xml`;
 const BUDGET_MS = Number(process.env.V2_BUDGET_MS || 12 * 60 * 1000);
 const MAX_PDFS = Number(process.env.V2_MAX_PDFS || 8);
 const MAX_TRIES = 3; // per document, across runs
+const COVER_V = 2; // bump when parseCover reads something new → documents are read again
 const t0 = Date.now();
 const timeLeft = () => BUDGET_MS - (Date.now() - t0);
 
@@ -175,6 +176,10 @@ function tidyName(n) {
     .replace(/\b(Tmc|Bls|Sfc|Hgs|Nlc|Gamp|Appl|Liqvd|Srit|Llp)\b/g, (w) => w.toUpperCase());
 }
 
+/// Display name without the legal suffix ("Sillverton Industries"). The full
+/// legal name is the first line of the Facts tab.
+const shortName = (n) => norm(n).replace(/[\s,]+(limited|ltd)\.?$/i, '') || n;
+
 /// Same company across lists: "Monomark Engineering (India) Limited" ≈
 /// "Monomark Engineering (India) Ltd.".
 const keyOf = (n) =>
@@ -256,7 +261,9 @@ function firstEntity(block) {
     acc = norm(`${acc} ${line}`);
     const m = acc.match(/^(.{3,90}?\b(?:Limited|Ltd\.?|LLP))(?=\W|$)/i);
     if (m) {
-      const name = norm(m[1].replace(/\s*\((formerly|earlier)[^)]*\)?\s*$/i, '').replace(/^registrar(\s+to\s+the\s+(offer|issue))?\s+/i, ''));
+      const name = norm(m[1].replace(/\s*\((formerly|earlier)[^)]*\)?\s*$/i, '').replace(/^registrar(\s+to\s+the\s+(offer|issue))?\s+/i, '')
+        // Column headings on the same line ("… Email and Telephone Bigshare …").
+        .replace(/^.*\b(?:telephone|e-?mail|website|logo)\s+/i, ''));
       return tidyName(name);
     }
     if (acc.length > 120) acc = '';
@@ -292,16 +299,36 @@ export function parseCover(raw) {
   const registrar = firstEntity(after(text, /REGISTRAR TO THE (OFFER|ISSUE)/i, /BID\s*\/\s*(OFFER|ISSUE)|STATUTORY|^\s*$/im));
   const brlm = entities(after(text, /BOOK RUNNING LEAD MANAGER/i, /REGISTRAR TO THE (OFFER|ISSUE)/i));
 
-  const fresh = flat.match(/Fresh issue of up to[\s\S]{0,160}?aggregating up to ₹\s*([\d,]+(?:\.\d+)?)\s*(million|crore|lakh)/i);
+  // "Details of the offer to the public" table. The type cell says it in
+  // words; anything we can't read for certain is left out, never guessed.
+  const offer = (flat.match(/DETAILS OF THE (?:OFFER|ISSUE) TO (?:THE )?PUBLIC([\s\S]{0,1600})/i)?.[1] || '')
+    .split(/The (?:Offer|Issue) is being made/i)[0];
+  const none = '(?:not applicable|n\\.?\\s?a\\.?|nil)(?=\\W|$)';
+  let offerType = '';
+  let cells = '';
+  const both = offer.match(/Fresh\s+Issue\s+and\s+(?:an?\s+)?Offer\s+for\s+Sale/i);
+  if (both) {
+    offerType = 'Fresh issue + offer for sale';
+    cells = offer.slice(both.index + both[0].length);
+  } else {
+    const ofs = offer.match(new RegExp(`Offer\\s+for\\s+Sale\\s+${none}`, 'i'));
+    const only = offer.match(/Fresh\s+Issue\s+(?:(?:Fresh\s+)?Issue\s+of\s+)?up\s*to\b/i);
+    if (ofs) offerType = 'Offer for sale';
+    else if (only && new RegExp(none, 'i').test(offer.slice(only.index))) {
+      offerType = 'Fresh issue';
+      cells = offer.slice(only.index);
+    }
+  }
+  // The first amount after the type cell is the fresh issue's column. Words
+  // can be split by the narrow column ("aggregatin g up to").
+  const amt = cells.match(/aggregat\s*i\s*n\s*g\s+up\s*to\s+₹\s*(\[[^\]]*\]|[\d,]+(?:\.\d+)?)\s*(million|crore|lakh)/i);
   let freshIssue = '';
-  if (fresh) {
-    const v = Number(fresh[1].replace(/,/g, ''));
-    const cr = fresh[2].toLowerCase() === 'million' ? v / 10 : fresh[2].toLowerCase() === 'lakh' ? v / 100 : v;
+  if (amt && /\d/.test(amt[1])) {
+    const v = Number(amt[1].replace(/,/g, ''));
+    const unit = amt[2].toLowerCase();
+    const cr = unit === 'million' ? v / 10 : unit === 'lakh' ? v / 100 : v;
     if (cr > 0) freshIssue = `₹${cr.toLocaleString('en-IN', { maximumFractionDigits: 2 })} crore`;
   }
-  const hasFresh = /Fresh issue of up to/i.test(flat);
-  const hasOfs = /SELLING SHAREHOLDER/i.test(flat);
-  const offerType = hasFresh && hasOfs ? 'Fresh issue + offer for sale' : hasFresh ? 'Fresh issue' : hasOfs ? 'Offer for sale' : '';
   const fv = flat.match(/face value of ₹\s*(\d+(?:\.\d+)?)/i);
   const exchanges = /National Stock Exchange/i.test(flat) && /BSE Limited/i.test(flat)
     ? 'NSE, BSE'
@@ -316,7 +343,18 @@ export function parseCover(raw) {
     }
   }
 
+  // The company's own website, printed above the promoters' line. It carries
+  // the brand people know ("fibe.in" for Social Worth Technologies).
+  const top = text.split(/DETAILS OF THE (?:OFFER|ISSUE)/i)[0];
+  const siteRe = /www\s*\.\s*((?:[a-z0-9-]+\.)+[a-z]{2,})/i;
+  const tl = top.split('\n');
+  const wi = tl.findIndex((l) => /www\s*\./i.test(l));
+  // A long address can wrap onto the next line.
+  const sm = wi < 0 ? null : tl[wi].match(siteRe) || `${tl[wi]}${tl[wi + 1] || ''}`.match(siteRe);
+  const site = sm ? sm[1].toLowerCase() : '';
+
   return {
+    site,
     anchor, open, close, registrar, leadManagers: brlm, freshIssue, offerType,
     faceValue: fv ? `₹${fv[1]}` : '', exchanges, sections,
   };
@@ -395,7 +433,7 @@ export async function runV2() {
   for (const co of todo) {
     const src = co.rhp.abridged || co.rhp.url;
     const c = cache[src];
-    if (c?.ok || (c && c.tries >= MAX_TRIES)) continue;
+    if (c?.v === COVER_V && (c.ok || c.tries >= MAX_TRIES)) continue;
     if (parsed >= MAX_PDFS || timeLeft() < 90e3) break;
     parsed++;
     const t1 = Date.now();
@@ -404,11 +442,13 @@ export async function runV2() {
       const { pages } = await pdfPages(pdf, co.rhp.abridged ? [1, 2, 3] : [1, 2]);
       const cover = parseCover(pages.join('\n'));
       const ok = coverOk(cover, co.rhp.date);
-      cache[src] = { ok, at: new Date().toISOString(), tries: (c?.tries || 0) + 1, cover };
+      const tries = c?.v === COVER_V ? c.tries + 1 : 1;
+      // Never replace a good older reading with an unclear new one.
+      cache[src] = ok || !c?.ok ? { ok, v: COVER_V, at: new Date().toISOString(), tries, cover } : { ...c, v: COVER_V, tries };
       const secs = Math.round((Date.now() - t1) / 1000);
       log(`${ok ? 'parsed' : 'unclear'} in ${secs}s${co.rhp.abridged ? '' : ' (full RHP)'}: ${co.company} → ${cover.open || '?'}…${cover.close || '?'} · ${cover.registrar || 'no registrar'}`);
     } catch (e) {
-      cache[src] = { ok: false, at: new Date().toISOString(), tries: (c?.tries || 0) + 1, error: e.message };
+      if (!c?.ok) cache[src] = { ok: false, v: COVER_V, at: new Date().toISOString(), tries: c?.v === COVER_V ? c.tries + 1 : 1, error: e.message };
       log(`failed: ${co.company}: ${e.message}`);
     }
   }
@@ -456,7 +496,8 @@ export async function runV2() {
 
     const cv = base.cover;
     calendar.push({
-      name: co.company,
+      name: shortName(co.company),
+      site: cv.site || '',
       type: 'Mainboard',
       anchor, open, close, allotment, refund, listing,
       registrar: cv.registrar,
@@ -474,6 +515,7 @@ export async function runV2() {
       ...drhpRows.filter((d) => keyOf(d.company) === co.key && d.kind === 'drhp').map((d) => ({ title: 'Draft offer document (DRHP)', kind: 'drhp', source: 'SEBI', url: d.url, date: d.date })),
     ];
     const facts = [
+      ['Company', co.company], ['Website', cv.site ? `www.${cv.site}` : ''],
       ['Bid / offer opens', open], ['Bid / offer closes', close], ['Anchor investor bidding', anchor],
       ['Offer type', cv.offerType], ['Fresh issue', cv.freshIssue ? `Up to ${cv.freshIssue}` : ''],
       ['Face value', cv.faceValue ? `${cv.faceValue} per share` : ''], ['Proposed listing', cv.exchanges],
@@ -481,7 +523,7 @@ export async function runV2() {
       // aren't read reliably: left out (owner rule: automatic or removed).
       ['Registrar to the offer', cv.registrar],
     ].filter(([, v]) => v).map(([label, value]) => ({ label, value, ref: 'RHP cover page' }));
-    rhpFeed.push({ ipo: co.company, docs, facts, sections: cv.sections });
+    rhpFeed.push({ ipo: shortName(co.company), docs, facts, sections: cv.sections });
   }
   const rank = { open: 0, allotment: 1, listing: 2, upcoming: 3, closed: 4, listed: 5 };
   calendar.sort((a, b) => (rank[a.status] - rank[b.status]) || a.open.localeCompare(b.open));
@@ -492,7 +534,7 @@ export async function runV2() {
   for (const d of [...drhpRows].sort((a, b) => a.date.localeCompare(b.date))) {
     if (d.kind === 'notice' || d.kind === 'other') continue;
     const k = keyOf(d.company);
-    pipe.set(k, { name: d.company, filed: d.date, board: 'Mainboard', status: 'review', url: d.url });
+    pipe.set(k, { name: shortName(d.company), filed: d.date, board: 'Mainboard', status: 'review', url: d.url });
   }
   for (const co of byCo.values()) {
     if (!co.rhp) continue;
@@ -503,19 +545,26 @@ export async function runV2() {
       pipe.delete(co.key);
       continue;
     }
-    pipe.set(co.key, { name: co.company, filed: co.rhp.date, board: 'Mainboard', status: 'approved', url: co.rhp.url, open: cal?.open || '' });
+    pipe.set(co.key, { name: shortName(co.company), filed: co.rhp.date, board: 'Mainboard', status: 'approved', url: co.rhp.url, open: cal?.open || '' });
   }
   const pipeline = [...pipe.values()].sort((a, b) => b.filed.localeCompare(a.filed));
 
   // ---- Updates: SEBI press releases + filings, newest first (30 days).
   const updates = [];
+  // SEBI's RSS only carries its newest 25 items (mostly orders), so a press
+  // release can drop out within hours: the ones we have seen stay for 30 days.
+  const press = new Map();
+  for (const u of (await readJson('updates.json', { items: [] })).items || []) {
+    if (u.kind === 'press' && daysBetween(u.at, today) <= 30) press.set(u.url, u);
+  }
   try {
     for (const p of await pressReleases()) {
-      updates.push({ title: p.title, kind: 'press', source: 'SEBI press release', at: p.date, url: p.link, ipo: '' });
+      press.set(p.link, { title: p.title, kind: 'press', source: 'SEBI press release', at: p.date, url: p.link, ipo: '' });
     }
   } catch (e) {
     log(`press releases: ${e.message}`);
   }
+  updates.push(...press.values());
   const say = {
     rhp: (n) => `${n} filed its Red Herring Prospectus`,
     drhp: (n) => `${n} filed a draft offer document with SEBI`,
@@ -525,7 +574,7 @@ export async function runV2() {
   };
   for (const r of [...rhpRows, ...drhpRows, ...prosRows]) {
     if (!say[r.kind] || daysBetween(r.date, today) > 30) continue;
-    updates.push({ title: say[r.kind](r.company), kind: r.kind, source: 'SEBI filings', at: r.date, url: r.url, ipo: r.company });
+    updates.push({ title: say[r.kind](shortName(r.company)), kind: r.kind, source: 'SEBI filings', at: r.date, url: r.url, ipo: shortName(r.company) });
   }
   updates.sort((a, b) => b.at.localeCompare(a.at));
 
@@ -539,7 +588,7 @@ export async function runV2() {
   else log('calendar: nothing parsed yet — keeping the previous file');
   await writeFeed('rhp', rhpFeed, src);
   await writeFeed('pipeline', pipeline, src);
-  await writeFeed('updates', updates.slice(0, 60), 'SEBI (press releases RSS + public filings)');
+  await writeFeed('updates', updates.slice(0, 60), 'SEBI press releases and public filings');
   log(`done in ${Math.round((Date.now() - t0) / 1000)}s, ${parsed} new PDFs read`);
 }
 

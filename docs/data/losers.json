@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:06:29.194Z",
+  "updatedAt": "2026-12-15T12:30:39.286Z",
   "source": "nse",
   "count": 20,
   "items": [
@@ -148,20 +148,20 @@
       "volume": "71.14 L"
     },
     {
-      "name": "NTPC",
-      "ltp": "318",
-      "gainPct": "-0.31 %",
-      "dayLow": "317.05",
-      "dayHigh": "320.5",
-      "volume": "75.62 L"
-    },
-    {
       "name": "HINDUNILVR",
       "ltp": "2180",
       "gainPct": "-0.22 %",
       "dayLow": "2170.2",
       "dayHigh": "2201.9",
       "volume": "14.57 L"
+    },
+    {
+      "name": "SHRIRAMFIN",
+      "ltp": "897",
+      "gainPct": "-0.11 %",
+      "dayLow": "890",
+      "dayHigh": "910",
+      "volume": "65.70 L"
     }
   ]
 }

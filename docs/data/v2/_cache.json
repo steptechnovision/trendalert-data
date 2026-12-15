@@ -537,5 +537,31 @@
     "Risk Factors": 28
    }
   }
+ },
+ "https://www.sebi.gov.in/filings/public-issues/dec-2026/anjali-labtech-limited-rhp_106285.html": {
+  "ok": true,
+  "v": 2,
+  "at": "2026-12-15T11:01:39.138Z",
+  "tries": 1,
+  "cover": {
+   "site": "anjalilabtech.com",
+   "anchor": "2026-12-17",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "registrar": "MUFG Intime India Private Limited",
+   "leadManagers": [
+    "IIFL Capital Services Limited",
+    "Axis Capital Limited"
+   ],
+   "freshIssue": "₹925 crore",
+   "offerType": "Fresh issue + offer for sale",
+   "faceValue": "₹5",
+   "exchanges": "NSE, BSE",
+   "sections": {
+    "Offer Structure": 482,
+    "Basis for Offer Price": 150,
+    "Risk Factors": 22
+   }
+  }
  }
 }

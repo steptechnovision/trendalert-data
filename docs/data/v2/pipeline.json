@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-15T10:31:27.269Z",
+  "updatedAt": "2026-12-15T11:01:39.411Z",
   "source": "SEBI public filings",
-  "count": 27,
+  "count": 28,
   "items": [
+    {
+      "name": "Anjali LabTech",
+      "filed": "2026-12-15",
+      "board": "Mainboard",
+      "status": "approved",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/anjali-labtech-limited-rhp_106285.html",
+      "open": "2026-12-18"
+    },
     {
       "name": "Carlsberg India",
       "filed": "2026-12-14",
@@ -18,6 +26,13 @@
       "status": "approved",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/hotel-polo-towers-limited-rhp_106258.html",
       "open": "2026-12-17"
+    },
+    {
+      "name": "Neolite Zkw Lightings",
+      "filed": "2026-12-12",
+      "board": "Mainboard",
+      "status": "review",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/neolite-zkw-lightings-limited-corrigendum-to-drhp_106288.html"
     },
     {
       "name": "Sillverton Industries",
@@ -191,13 +206,6 @@
       "board": "Mainboard",
       "status": "review",
       "url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/gamp-services-limited-drhp_105424.html"
-    },
-    {
-      "name": "Hunger Pangs",
-      "filed": "2026-10-21",
-      "board": "Mainboard",
-      "status": "review",
-      "url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/hunger-pangs-limited-drhp_105347.html"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T10:31:27.268Z",
+  "updatedAt": "2026-12-15T11:01:39.411Z",
   "source": "SEBI public filings",
-  "count": 19,
+  "count": 20,
   "items": [
     {
       "ipo": "Matangi Rubber",
@@ -1305,6 +1305,75 @@
         "Basis for Offer Price": 156,
         "Risk Factors": 19,
         "Our Business": 230
+      }
+    },
+    {
+      "ipo": "Anjali LabTech",
+      "docs": [
+        {
+          "title": "Red Herring Prospectus (RHP)",
+          "kind": "rhp",
+          "source": "SEBI",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/anjali-labtech-limited-rhp_106285.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Company",
+          "value": "Anjali LabTech Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.anjalilabtech.com",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Bid / offer opens",
+          "value": "2026-12-18",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Bid / offer closes",
+          "value": "2026-12-22",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Anchor investor bidding",
+          "value": "2026-12-17",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Offer type",
+          "value": "Fresh issue + offer for sale",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Fresh issue",
+          "value": "Up to ₹925 crore",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Face value",
+          "value": "₹5 per share",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Proposed listing",
+          "value": "NSE, BSE",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Registrar to the offer",
+          "value": "MUFG Intime India Private Limited",
+          "ref": "RHP cover page"
+        }
+      ],
+      "sections": {
+        "Offer Structure": 482,
+        "Basis for Offer Price": 150,
+        "Risk Factors": 22
       }
     }
   ]

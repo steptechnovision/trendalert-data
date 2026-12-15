@@ -247,6 +247,14 @@ function after(text, header, stopRe) {
   return j < 0 ? rest.slice(0, 1500) : rest.slice(0, j + 20);
 }
 
+/// A company name without the column headings some covers print on its line
+/// ("Contact Person Email and Telephone Bigshare Services Private Limited").
+export function entityName(raw) {
+  return norm(String(raw || '').replace(/\s*\((formerly|earlier)[^)]*\)?\s*$/i, '')
+    .replace(/^registrar(\s+to\s+the\s+(offer|issue))?\s+/i, '')
+    .replace(/^.*\b(?:telephone|e-?mail|website|logo)\s+/i, ''));
+}
+
 /// The first company name under a cover-page header. Names often wrap over
 /// two lines ("Bigshare Services Private" / "Limited"), so lines are joined
 /// until the legal suffix; the contact column is ignored.
@@ -261,10 +269,7 @@ function firstEntity(block) {
     acc = norm(`${acc} ${line}`);
     const m = acc.match(/^(.{3,90}?\b(?:Limited|Ltd\.?|LLP))(?=\W|$)/i);
     if (m) {
-      const name = norm(m[1].replace(/\s*\((formerly|earlier)[^)]*\)?\s*$/i, '').replace(/^registrar(\s+to\s+the\s+(offer|issue))?\s+/i, '')
-        // Column headings on the same line ("… Email and Telephone Bigshare …").
-        .replace(/^.*\b(?:telephone|e-?mail|website|logo)\s+/i, ''));
-      return tidyName(name);
+      return tidyName(entityName(m[1]));
     }
     if (acc.length > 120) acc = '';
   }
@@ -500,7 +505,7 @@ export async function runV2() {
       site: cv.site || '',
       type: 'Mainboard',
       anchor, open, close, allotment, refund, listing,
-      registrar: cv.registrar,
+      registrar: entityName(cv.registrar), // covers cached before a parser fix too
       status,
       filed: co.rhp.date,
       source: 'RHP filed with SEBI',
@@ -521,7 +526,7 @@ export async function runV2() {
       ['Face value', cv.faceValue ? `${cv.faceValue} per share` : ''], ['Proposed listing', cv.exchanges],
       // Lead-manager names wrap unpredictably on the cover table, so they
       // aren't read reliably: left out (owner rule: automatic or removed).
-      ['Registrar to the offer', cv.registrar],
+      ['Registrar to the offer', entityName(cv.registrar)],
     ].filter(([, v]) => v).map(([label, value]) => ({ label, value, ref: 'RHP cover page' }));
     rhpFeed.push({ ipo: shortName(co.company), docs, facts, sections: cv.sections });
   }

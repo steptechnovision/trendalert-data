@@ -2,7 +2,7 @@
 // Facts shown in the app come from here, so a layout we can't read for certain
 // must give an empty value, never a guess.
 import assert from 'node:assert/strict';
-import { parseCover } from './v2.js';
+import { entityName, parseCover } from './v2.js';
 
 const period = `REGISTRAR TO THE OFFER
 NAME OF THE REGISTRAR AND LOGO CONTACT PERSON EMAIL AND TELEPHONE
@@ -113,4 +113,8 @@ for (const [name, cover, want] of cases) {
 // Column headings printed on the registrar's own line (Matangi Rubber).
 const odd = parseCover(`${cases[0][1]}\n${period.replace('MUFG Intime India Private\nLimited', 'REGISTRAR CONTACT PERSON EMAIL AND TELEPHONE\nBIGSHARE SERVICES PRIVATE LIMITED')}`);
 assert.equal(odd.registrar, 'Bigshare Services Private Limited');
+// The same name from a cover cached before that fix.
+assert.equal(entityName('Contact Person Email and Telephone Bigshare Services Private Limited'), 'Bigshare Services Private Limited');
+assert.equal(entityName('KFin Technologies Limited'), 'KFin Technologies Limited');
+assert.equal(entityName(''), '');
 console.log(`${cases.length + 1} cover layouts OK`);

@@ -1,167 +1,167 @@
 {
-  "updatedAt": "2026-12-15T04:30:36.817Z",
+  "updatedAt": "2026-12-15T05:00:58.218Z",
   "source": "nse",
   "count": 20,
   "items": [
     {
       "name": "INFY",
-      "ltp": "1170.5",
-      "gainPct": "-1.57 %",
+      "ltp": "1170.4",
+      "gainPct": "-1.58 %",
       "dayLow": "1164.5",
       "dayHigh": "1184.5",
-      "volume": "22.03 L"
+      "volume": "25.17 L"
     },
     {
       "name": "POWERGRID",
-      "ltp": "264.6",
-      "gainPct": "-1.36 %",
-      "dayLow": "264.6",
+      "ltp": "264.8",
+      "gainPct": "-1.29 %",
+      "dayLow": "264.05",
       "dayHigh": "268.75",
-      "volume": "12.77 L"
-    },
-    {
-      "name": "M&M",
-      "ltp": "3480.8",
-      "gainPct": "-1.25 %",
-      "dayLow": "3472",
-      "dayHigh": "3529.6",
-      "volume": "3.53 L"
-    },
-    {
-      "name": "BEL",
-      "ltp": "419.5",
-      "gainPct": "-1.15 %",
-      "dayLow": "418.7",
-      "dayHigh": "425.2",
-      "volume": "16.65 L"
-    },
-    {
-      "name": "MAXHEALTH",
-      "ltp": "1083",
-      "gainPct": "-1.03 %",
-      "dayLow": "1081.6",
-      "dayHigh": "1109.8",
-      "volume": "3.24 L"
-    },
-    {
-      "name": "KOTAKBANK",
-      "ltp": "517.1",
-      "gainPct": "-1.01 %",
-      "dayLow": "516.65",
-      "dayHigh": "525",
-      "volume": "30.52 L"
-    },
-    {
-      "name": "HINDALCO",
-      "ltp": "915.65",
-      "gainPct": "-0.98 %",
-      "dayLow": "911.25",
-      "dayHigh": "922",
-      "volume": "7.94 L"
-    },
-    {
-      "name": "BSE",
-      "ltp": "4078.8",
-      "gainPct": "-0.98 %",
-      "dayLow": "4072",
-      "dayHigh": "4163.2",
-      "volume": "7.13 L"
+      "volume": "21.77 L"
     },
     {
       "name": "ICICIBANK",
-      "ltp": "1663.5",
-      "gainPct": "-0.89 %",
-      "dayLow": "1659.8",
+      "ltp": "1658.5",
+      "gainPct": "-1.19 %",
+      "dayLow": "1658.1",
       "dayHigh": "1683",
-      "volume": "22.64 L"
+      "volume": "31.49 L"
+    },
+    {
+      "name": "KOTAKBANK",
+      "ltp": "516.8",
+      "gainPct": "-1.07 %",
+      "dayLow": "516.05",
+      "dayHigh": "525",
+      "volume": "34.26 L"
+    },
+    {
+      "name": "BSE",
+      "ltp": "4078",
+      "gainPct": "-1 %",
+      "dayLow": "4072",
+      "dayHigh": "4163.2",
+      "volume": "9.05 L"
+    },
+    {
+      "name": "M&M",
+      "ltp": "3491.1",
+      "gainPct": "-0.96 %",
+      "dayLow": "3472",
+      "dayHigh": "3529.6",
+      "volume": "4.91 L"
     },
     {
       "name": "TMPV",
-      "ltp": "260.7",
-      "gainPct": "-0.8 %",
-      "dayLow": "260.35",
-      "dayHigh": "265.35",
-      "volume": "14.31 L"
-    },
-    {
-      "name": "JSWSTEEL",
-      "ltp": "1298.7",
-      "gainPct": "-0.8 %",
-      "dayLow": "1295.1",
-      "dayHigh": "1315.7",
-      "volume": "2.11 L"
-    },
-    {
-      "name": "ONGC",
-      "ltp": "218.23",
-      "gainPct": "-0.8 %",
-      "dayLow": "218.12",
-      "dayHigh": "219.75",
-      "volume": "11.75 L"
-    },
-    {
-      "name": "HCLTECH",
-      "ltp": "1509.5",
+      "ltp": "260.8",
       "gainPct": "-0.76 %",
-      "dayLow": "1505.9",
-      "dayHigh": "1547.5",
-      "volume": "5.87 L"
+      "dayLow": "259.8",
+      "dayHigh": "265.35",
+      "volume": "19.43 L"
+    },
+    {
+      "name": "RELIANCE",
+      "ltp": "1274.4",
+      "gainPct": "-0.72 %",
+      "dayLow": "1274",
+      "dayHigh": "1289.9",
+      "volume": "25.60 L"
+    },
+    {
+      "name": "BEL",
+      "ltp": "421.4",
+      "gainPct": "-0.71 %",
+      "dayLow": "418.7",
+      "dayHigh": "425.2",
+      "volume": "20.67 L"
+    },
+    {
+      "name": "BAJFINANCE",
+      "ltp": "1095.8",
+      "gainPct": "-0.7 %",
+      "dayLow": "1093.5",
+      "dayHigh": "1110.9",
+      "volume": "7.20 L"
     },
     {
       "name": "ASIANPAINT",
-      "ltp": "2609",
-      "gainPct": "-0.75 %",
-      "dayLow": "2605",
+      "ltp": "2610.6",
+      "gainPct": "-0.69 %",
+      "dayLow": "2603.9",
       "dayHigh": "2635.6",
-      "volume": "67.50 K"
+      "volume": "96.31 K"
+    },
+    {
+      "name": "TRENT",
+      "ltp": "3142.1",
+      "gainPct": "-0.69 %",
+      "dayLow": "3140.5",
+      "dayHigh": "3205.5",
+      "volume": "1.40 L"
     },
     {
       "name": "ADANIPORTS",
       "ltp": "1850.1",
       "gainPct": "-0.67 %",
-      "dayLow": "1848.2",
+      "dayLow": "1847.4",
       "dayHigh": "1879.6",
-      "volume": "3.31 L"
+      "volume": "4.25 L"
+    },
+    {
+      "name": "ONGC",
+      "ltp": "218.63",
+      "gainPct": "-0.62 %",
+      "dayLow": "218.12",
+      "dayHigh": "219.75",
+      "volume": "14.71 L"
+    },
+    {
+      "name": "HINDALCO",
+      "ltp": "918.95",
+      "gainPct": "-0.62 %",
+      "dayLow": "911.25",
+      "dayHigh": "922",
+      "volume": "10.37 L"
+    },
+    {
+      "name": "JIOFIN",
+      "ltp": "211.27",
+      "gainPct": "-0.57 %",
+      "dayLow": "211.03",
+      "dayHigh": "214.5",
+      "volume": "17.19 L"
+    },
+    {
+      "name": "HCLTECH",
+      "ltp": "1513",
+      "gainPct": "-0.53 %",
+      "dayLow": "1505.9",
+      "dayHigh": "1547.5",
+      "volume": "6.98 L"
     },
     {
       "name": "SHRIRAMFIN",
-      "ltp": "892.45",
-      "gainPct": "-0.62 %",
+      "ltp": "893.5",
+      "gainPct": "-0.5 %",
       "dayLow": "890",
       "dayHigh": "910",
-      "volume": "16.53 L"
+      "volume": "19.61 L"
     },
     {
-      "name": "TRENT",
-      "ltp": "3147.8",
-      "gainPct": "-0.51 %",
-      "dayLow": "3145.1",
-      "dayHigh": "3205.5",
-      "volume": "92.03 K"
+      "name": "SBIN",
+      "ltp": "1121.9",
+      "gainPct": "-0.46 %",
+      "dayLow": "1121.2",
+      "dayHigh": "1128.9",
+      "volume": "19.74 L"
     },
     {
-      "name": "COALINDIA",
-      "ltp": "385.8",
-      "gainPct": "-0.5 %",
-      "dayLow": "384.75",
-      "dayHigh": "389",
-      "volume": "6.38 L"
-    },
-    {
-      "name": "NTPC",
-      "ltp": "317.55",
-      "gainPct": "-0.45 %",
-      "dayLow": "317.05",
-      "dayHigh": "320.45",
-      "volume": "6.21 L"
-    },
-    {
-      "name": "CIPLA",
-      "ltp": "1501.8",
-      "gainPct": "-0.44 %",
-      "dayLow": "1498.9",
-      "dayHigh": "1523",
-      "volume": "1.15 L"
+      "name": "MAXHEALTH",
+      "ltp": "1089.9",
+      "gainPct": "-0.4 %",
+      "dayLow": "1081.6",
+      "dayHigh": "1109.8",
+      "volume": "4.09 L"
     }
   ]
 }

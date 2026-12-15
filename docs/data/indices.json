@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-15T07:00:51.300Z",
+  "updatedAt": "2026-12-15T07:30:38.716Z",
   "source": "yahoo",
   "count": 6,
   "items": [
     {
       "name": "NIFTY 50",
-      "last": "25,924.20",
-      "change": "-7.30",
-      "percentChange": "-0.03%"
+      "last": "25,939.05",
+      "change": "+7.55",
+      "percentChange": "+0.03%"
     },
     {
       "name": "NIFTY BANK",
-      "last": "64,114.20",
-      "change": "-277.45",
-      "percentChange": "-0.43%"
+      "last": "64,177.00",
+      "change": "-214.65",
+      "percentChange": "-0.33%"
     },
     {
       "name": "NIFTY NEXT 50",
-      "last": "73,419.15",
-      "change": "+52.80",
-      "percentChange": "+0.07%"
+      "last": "73,406.85",
+      "change": "+40.50",
+      "percentChange": "+0.06%"
     },
     {
       "name": "NIFTY MIDCAP 100",
-      "last": "62,244.95",
-      "change": "-101.80",
-      "percentChange": "-0.16%"
+      "last": "62,291.55",
+      "change": "-55.20",
+      "percentChange": "-0.09%"
     },
     {
       "name": "NIFTY IT",
-      "last": "34,175.20",
-      "change": "+237.70",
-      "percentChange": "+0.70%"
+      "last": "34,216.20",
+      "change": "+278.70",
+      "percentChange": "+0.82%"
     },
     {
       "name": "INDIA VIX",
-      "last": "14.57",
-      "change": "-0.40",
-      "percentChange": "-2.67%"
+      "last": "14.49",
+      "change": "-0.49",
+      "percentChange": "-3.24%"
     }
   ]
 }

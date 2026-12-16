@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T07:30:48.847Z",
+  "updatedAt": "2026-12-16T08:00:46.421Z",
   "source": "nse",
-  "count": 4,
+  "count": 5,
   "items": [
     {
       "title": "APPL Containers Limited",
@@ -36,6 +36,15 @@
       "closeDate": "21 Dec",
       "size": "1,91,51,400 shares",
       "priceBand": "₹145 to ₹153",
+      "type": "Mainboard",
+      "url": ""
+    },
+    {
+      "title": "NDR InvIT Trust",
+      "openDate": "18 Dec",
+      "closeDate": "22 Dec",
+      "size": "5,20,83,289 shares",
+      "priceBand": "₹144 to ₹145",
       "type": "Mainboard",
       "url": ""
     }

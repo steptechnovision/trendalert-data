@@ -1,87 +1,103 @@
 {
-  "updatedAt": "2026-12-16T10:00:50.643Z",
+  "updatedAt": "2026-12-16T10:30:42.540Z",
   "source": "nse",
-  "count": 12,
+  "count": 13,
   "items": [
     {
-      "name": "NESTLEIND",
-      "ltp": "1313.7",
-      "gainPct": "1.93 %",
-      "dayLow": "1280",
-      "dayHigh": "1323.5",
-      "volume": "17.07 L"
+      "name": "SUNPHARMA",
+      "ltp": "2084.3",
+      "gainPct": "2.04 %",
+      "dayLow": "2021.3",
+      "dayHigh": "2084.3",
+      "volume": "47.22 L"
     },
     {
-      "name": "SUNPHARMA",
-      "ltp": "2076.5",
-      "gainPct": "1.66 %",
-      "dayLow": "2021.3",
-      "dayHigh": "2083.7",
-      "volume": "46.33 L"
+      "name": "NESTLEIND",
+      "ltp": "1315",
+      "gainPct": "2.03 %",
+      "dayLow": "1280",
+      "dayHigh": "1323.5",
+      "volume": "17.44 L"
     },
     {
       "name": "TATASTEEL",
-      "ltp": "161.9",
-      "gainPct": "1.19 %",
+      "ltp": "162.26",
+      "gainPct": "1.41 %",
       "dayLow": "159.75",
       "dayHigh": "163.3",
-      "volume": "237.62 L"
+      "volume": "249.00 L"
     },
     {
       "name": "MAXHEALTH",
-      "ltp": "1108",
-      "gainPct": "1.06 %",
+      "ltp": "1106.5",
+      "gainPct": "0.92 %",
       "dayLow": "1091.1",
       "dayHigh": "1129.5",
-      "volume": "24.18 L"
-    },
-    {
-      "name": "TATACONSUM",
-      "ltp": "1151",
-      "gainPct": "0.58 %",
-      "dayLow": "1142.5",
-      "dayHigh": "1157",
-      "volume": "6.04 L"
+      "volume": "24.63 L"
     },
     {
       "name": "JSWSTEEL",
-      "ltp": "1309.8",
-      "gainPct": "0.56 %",
+      "ltp": "1312.5",
+      "gainPct": "0.77 %",
       "dayLow": "1298",
       "dayHigh": "1328",
-      "volume": "20.37 L"
+      "volume": "21.13 L"
+    },
+    {
+      "name": "TATACONSUM",
+      "ltp": "1152.9",
+      "gainPct": "0.74 %",
+      "dayLow": "1142.5",
+      "dayHigh": "1157",
+      "volume": "6.39 L"
     },
     {
       "name": "LT",
-      "ltp": "4279.9",
-      "gainPct": "0.44 %",
+      "ltp": "4290",
+      "gainPct": "0.68 %",
       "dayLow": "4265",
       "dayHigh": "4357.9",
-      "volume": "38.23 L"
-    },
-    {
-      "name": "HDFCLIFE",
-      "ltp": "611.8",
-      "gainPct": "0.41 %",
-      "dayLow": "604",
-      "dayHigh": "614.15",
-      "volume": "18.68 L"
+      "volume": "38.56 L"
     },
     {
       "name": "HDFCBANK",
-      "ltp": "877.1",
-      "gainPct": "0.33 %",
+      "ltp": "879",
+      "gainPct": "0.55 %",
       "dayLow": "868.45",
       "dayHigh": "880.6",
-      "volume": "168.35 L"
+      "volume": "180.41 L"
+    },
+    {
+      "name": "HDFCLIFE",
+      "ltp": "612.65",
+      "gainPct": "0.55 %",
+      "dayLow": "604",
+      "dayHigh": "614.15",
+      "volume": "18.95 L"
+    },
+    {
+      "name": "POWERGRID",
+      "ltp": "264.15",
+      "gainPct": "0.25 %",
+      "dayLow": "261.8",
+      "dayHigh": "265.8",
+      "volume": "72.09 L"
     },
     {
       "name": "KOTAKBANK",
-      "ltp": "517.5",
-      "gainPct": "0.25 %",
+      "ltp": "517",
+      "gainPct": "0.15 %",
       "dayLow": "512.9",
       "dayHigh": "522.85",
-      "volume": "142.94 L"
+      "volume": "147.47 L"
+    },
+    {
+      "name": "INDIGO",
+      "ltp": "5800",
+      "gainPct": "0.12 %",
+      "dayLow": "5736",
+      "dayHigh": "5816",
+      "volume": "4.89 L"
     },
     {
       "name": "HINDALCO",
@@ -89,15 +105,7 @@
       "gainPct": "0.11 %",
       "dayLow": "922.75",
       "dayHigh": "934.55",
-      "volume": "51.58 L"
-    },
-    {
-      "name": "GRASIM",
-      "ltp": "3144.9",
-      "gainPct": "0.01 %",
-      "dayLow": "3130.2",
-      "dayHigh": "3165",
-      "volume": "4.44 L"
+      "volume": "53.19 L"
     }
   ]
 }

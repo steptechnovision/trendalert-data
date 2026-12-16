@@ -425,32 +425,6 @@
    "anchor": ""
   }
  },
- "https://www.sebi.gov.in/filings/public-issues/nov-2026/foodlink-fandb-holdings-india-limited-rhp_105865.html": {
-  "ok": true,
-  "v": 2,
-  "at": "2026-12-15T10:22:08.349Z",
-  "tries": 1,
-  "cover": {
-   "site": "foodlink.global",
-   "anchor": "2026-11-25",
-   "open": "2026-11-26",
-   "close": "2026-11-30",
-   "registrar": "MUFG Intime India Private Limited",
-   "leadManagers": [
-    "Equirus Capital Limited",
-    "JM Financial Limited"
-   ],
-   "freshIssue": "",
-   "offerType": "",
-   "faceValue": "",
-   "exchanges": "NSE, BSE",
-   "sections": {
-    "Offer Structure": 442,
-    "Basis for Offer Price": 175,
-    "Risk Factors": 22
-   }
-  }
- },
  "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-addendum-to-rhp_106257.html": {
   "ok": "",
   "at": "2026-12-14T04:31:19.775Z",
@@ -561,6 +535,55 @@
     "Offer Structure": 482,
     "Basis for Offer Price": 150,
     "Risk Factors": 22
+   }
+  }
+ },
+ "https://www.sebi.gov.in/filings/public-issues/dec-2026/krishna-buildspace-limited-rhp_106295.html": {
+  "ok": true,
+  "v": 2,
+  "at": "2026-12-16T07:01:50.701Z",
+  "tries": 1,
+  "cover": {
+   "site": "krishna.build",
+   "anchor": "2026-12-21",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "registrar": "MUFG Intime India Private Limited",
+   "leadManagers": [
+    "Mefcom Capital Markets Limited"
+   ],
+   "freshIssue": "",
+   "offerType": "Fresh issue + offer for sale",
+   "faceValue": "₹10",
+   "exchanges": "NSE, BSE",
+   "sections": {
+    "Offer Structure": 521,
+    "Basis for Offer Price": 154,
+    "Risk Factors": 26
+   }
+  }
+ },
+ "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html": {
+  "ok": true,
+  "v": 2,
+  "at": "2026-12-16T07:02:05.017Z",
+  "tries": 1,
+  "cover": {
+   "site": "supreetchemicals.com",
+   "anchor": "2026-12-21",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "registrar": "MUFG Intime India Private Limited",
+   "leadManagers": [
+    "IIFL Capital Services Limited"
+   ],
+   "freshIssue": "₹400 crore",
+   "offerType": "Fresh issue",
+   "faceValue": "₹2",
+   "exchanges": "NSE, BSE",
+   "sections": {
+    "Basis for Issue Price": 112,
+    "Risk Factors": 18
    }
   }
  }

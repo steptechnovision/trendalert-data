@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T06:31:25.648Z",
+  "updatedAt": "2026-12-16T07:02:05.320Z",
   "source": "SEBI public filings",
-  "count": 20,
+  "count": 22,
   "items": [
     {
       "ipo": "Matangi Rubber",
@@ -1374,6 +1374,138 @@
         "Offer Structure": 482,
         "Basis for Offer Price": 150,
         "Risk Factors": 22
+      }
+    },
+    {
+      "ipo": "Krishna Buildspace",
+      "docs": [
+        {
+          "title": "Red Herring Prospectus (RHP)",
+          "kind": "rhp",
+          "source": "SEBI",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/krishna-buildspace-limited-rhp_106295.html",
+          "date": "2026-12-16"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Company",
+          "value": "Krishna Buildspace Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.krishna.build",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Bid / offer opens",
+          "value": "2026-12-22",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Bid / offer closes",
+          "value": "2026-12-24",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Anchor investor bidding",
+          "value": "2026-12-21",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Offer type",
+          "value": "Fresh issue + offer for sale",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Face value",
+          "value": "₹10 per share",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Proposed listing",
+          "value": "NSE, BSE",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Registrar to the offer",
+          "value": "MUFG Intime India Private Limited",
+          "ref": "RHP cover page"
+        }
+      ],
+      "sections": {
+        "Offer Structure": 521,
+        "Basis for Offer Price": 154,
+        "Risk Factors": 26
+      }
+    },
+    {
+      "ipo": "Supreet Chemicals",
+      "docs": [
+        {
+          "title": "Red Herring Prospectus (RHP)",
+          "kind": "rhp",
+          "source": "SEBI",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html",
+          "date": "2026-12-16"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Company",
+          "value": "Supreet Chemicals Limited",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Website",
+          "value": "www.supreetchemicals.com",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Bid / offer opens",
+          "value": "2026-12-22",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Bid / offer closes",
+          "value": "2026-12-24",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Anchor investor bidding",
+          "value": "2026-12-21",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Offer type",
+          "value": "Fresh issue",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Fresh issue",
+          "value": "Up to ₹400 crore",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Face value",
+          "value": "₹2 per share",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Proposed listing",
+          "value": "NSE, BSE",
+          "ref": "RHP cover page"
+        },
+        {
+          "label": "Registrar to the offer",
+          "value": "MUFG Intime India Private Limited",
+          "ref": "RHP cover page"
+        }
+      ],
+      "sections": {
+        "Basis for Issue Price": 112,
+        "Risk Factors": 18
       }
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:01:34.158Z",
+  "updatedAt": "2026-12-17T19:28:44.814Z",
   "source": "SEBI public filings",
   "count": 20,
   "items": [
@@ -100,6 +100,22 @@
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/hotel-polo-towers-limited-rhp_106258.html"
     },
     {
+      "name": "Anjali LabTech",
+      "site": "anjalilabtech.com",
+      "type": "Mainboard",
+      "anchor": "2026-12-17",
+      "open": "2026-12-18",
+      "close": "2026-12-22",
+      "allotment": "2026-12-23",
+      "refund": "2026-12-24",
+      "listing": "2026-12-28",
+      "registrar": "MUFG Intime India Private Limited",
+      "status": "open",
+      "filed": "2026-12-15",
+      "source": "RHP filed with SEBI",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/anjali-labtech-limited-rhp_106285.html"
+    },
+    {
       "name": "Oravel Stays",
       "site": "prismlife.com",
       "type": "Mainboard",
@@ -110,7 +126,7 @@
       "refund": "2026-12-17",
       "listing": "2026-12-18",
       "registrar": "MUFG Intime India Private Limited",
-      "status": "allotment",
+      "status": "listing",
       "filed": "2026-12-06",
       "source": "RHP filed with SEBI",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html"
@@ -126,42 +142,10 @@
       "refund": "2026-12-17",
       "listing": "2026-12-18",
       "registrar": "MUFG Intime India Private Limited",
-      "status": "allotment",
+      "status": "listing",
       "filed": "2026-12-07",
       "source": "RHP filed with SEBI",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html"
-    },
-    {
-      "name": "Social Worth Technologies",
-      "site": "fibe.in",
-      "type": "Mainboard",
-      "anchor": "2026-12-09",
-      "open": "2026-12-10",
-      "close": "2026-12-14",
-      "allotment": "2026-12-15",
-      "refund": "2026-12-16",
-      "listing": "2026-12-17",
-      "registrar": "MUFG Intime India Private Limited",
-      "status": "listing",
-      "filed": "2026-12-08",
-      "source": "RHP filed with SEBI",
-      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/social-worth-technologies-limited-rhp_106126.html"
-    },
-    {
-      "name": "Anjali LabTech",
-      "site": "anjalilabtech.com",
-      "type": "Mainboard",
-      "anchor": "2026-12-17",
-      "open": "2026-12-18",
-      "close": "2026-12-22",
-      "allotment": "2026-12-23",
-      "refund": "2026-12-24",
-      "listing": "2026-12-28",
-      "registrar": "MUFG Intime India Private Limited",
-      "status": "upcoming",
-      "filed": "2026-12-15",
-      "source": "RHP filed with SEBI",
-      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/anjali-labtech-limited-rhp_106285.html"
     },
     {
       "name": "Krishna Buildspace",
@@ -322,6 +306,22 @@
       "filed": "2026-12-11",
       "source": "RHP filed with SEBI",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/veritas-finance-limited-rhp_106210.html"
+    },
+    {
+      "name": "Social Worth Technologies",
+      "site": "fibe.in",
+      "type": "Mainboard",
+      "anchor": "2026-12-09",
+      "open": "2026-12-10",
+      "close": "2026-12-14",
+      "allotment": "2026-12-15",
+      "refund": "2026-12-16",
+      "listing": "2026-12-17",
+      "registrar": "MUFG Intime India Private Limited",
+      "status": "listed",
+      "filed": "2026-12-08",
+      "source": "RHP filed with SEBI",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/social-worth-technologies-limited-rhp_106126.html"
     }
   ]
 }

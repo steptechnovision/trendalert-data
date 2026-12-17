@@ -21,8 +21,7 @@
 //   rhp.json       per IPO: official document links + cover-page facts.
 //   _cache.json    parsed abridged prospectuses (SEBI is slow; parse once).
 //
-// Runs after the main scrape (see scrape.yml) with a time budget, so it can
-// never delay or break the current app's feeds.
+// Runs in .github/workflows/scrape.yml with a time budget.
 
 import { load } from 'cheerio';
 import { writeFile, readFile, mkdir } from 'node:fs/promises';
@@ -597,7 +596,7 @@ export async function runV2() {
   log(`done in ${Math.round((Date.now() - t0) / 1000)}s, ${parsed} new PDFs read`);
 }
 
-// `node v2.js` runs it on its own (the workflow calls it after the main scrape).
+// `node v2.js` (what the workflow runs).
 if (import.meta.url === `file://${process.argv[1].replace(/\\/g, '/')}` || process.argv[1]?.endsWith('v2.js')) {
   runV2().catch((e) => {
     console.log(`::warning title=v2 feeds failed::${e.message}`);

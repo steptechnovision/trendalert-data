@@ -1,106 +1,66 @@
-# TrendAlert data backend (free, GitHub Actions)
+# IPO Allotment & Alerts: data backend (free, GitHub Actions)
 
-Scrapes IPO/stock sources **once** every 20 minutes and publishes parsed JSON to
-GitHub's CDN. The app reads these cached JSON files instead of every phone
-scraping the sites — so only this one GitHub job ever touches the sources.
+Builds the app's IPO data from **SEBI's public filings** and publishes it as
+JSON on GitHub Pages. The app only reads these files; phones never read SEBI's
+site for this data. Nothing is typed by hand.
 
-**Cost: $0 forever.** GitHub Actions is free & unlimited on public repos; GitHub
-Pages serves the JSON over a CDN for free.
+**Cost: $0.** GitHub Actions and Pages are free for public repos. Keep NO
+secrets here.
 
-## What it produces
+## Feeds (app 2.0 and later)
 
-`docs/data/*.json` — one file per feed, each shaped like:
+`docs/data/v2/*.json`, each shaped like:
 
 ```json
-{ "updatedAt": "2026-06-10T12:00:00Z", "count": 8, "items": [ { ...fields... } ] }
+{ "updatedAt": "2026-12-17T17:01:34Z", "source": "SEBI public filings", "count": 20, "items": [] }
 ```
 
-Feeds: `gmp`, `upcoming_mainboard`, `upcoming_sme`, `ipo_reviews`,
-`stocks_today`, `penny`, `intraday`, `gainers`, `losers` (+ `index.json`).
-Each JSON includes a `"source"` field naming which site the data came from.
+| Feed | What it holds |
+|------|---------------|
+| `calendar` | Mainboard IPOs with an RHP filed at SEBI: dates, registrar, status |
+| `pipeline` | Companies with a draft offer document, or an RHP not open yet |
+| `rhp` | Per IPO: official document links + facts from the cover page |
+| `updates` | SEBI press releases (title + link) and new filings |
+| `_cache` | Documents already read (SEBI is slow, so each is read once) |
 
-## Multi-source fallback (resilience)
+Rules (top of `v2.js`): never fetch NSE / BSE pages, never copy other apps'
+websites, facts and links only, no prices of any kind, no GMP.
 
-Each feed tries multiple sources **in order** — if a primary site blocks our IP
-or changes layout, the backup keeps the app working with **no app update**:
+## Retired feeds: keep the empty files
 
-| Feed | Primary | Backups |
-|------|---------|---------|
-| gmp | ipowatch.in | ipoji.com |
-| upcoming_mainboard | ipowatch.in | NSE `all-upcoming-issues` → ipoji.com |
-| upcoming_sme | ipowatch.in | ipoji.com |
-| gainers / losers | 5paisa | NSE `live-analysis-variations` |
-| week52_high / week52_low | 5paisa | NSE `live-analysis-data-52week*` |
-| subscription | NSE `ipo-current-issue` + `ipo-active-category` | — |
-| bulk_deals / indices | NSE | — |
-| listing | ipowatch.in | — |
-| news | publisher RSS (ET, Moneycontrol, Livemint, Business Standard) | — |
-| ipo_reviews / stocks_today / penny / intraday | ipowatch / 5paisa (no clean equivalent; the app also falls back to scraping on the user's own device) | — |
+The feeds of app 1.x were removed on 18 Dec 2026, after 2.0 went live: `gmp`,
+`calendar`, `subscription`, `indices`, `listing`, `stocks_today`, `penny`,
+`intraday`, `gainers`, `losers`, `week52_high`, `week52_low`, `bulk_deals`,
+`news`, `ipo_reviews`, `upcoming_mainboard`, `upcoming_sme`. Their scraper
+(`scrape.js`) is deleted; it is still in the git history.
 
-- First source that returns rows wins; the winner is recorded in the JSON's
-  `"source"` field.
-- If **all** sources fail, the JSON is **left unchanged** (app keeps last-good).
-- Test the backups locally: `FORCE_BACKUP=1 npm run scrape` (drops each
-  feed's primary so the backups run).
-
-> **Note — investorgain was removed (July 2026).** Its report API
-> (`webnodejs.investorgain.com/cloud/report/data-read/...`) was retired and now
-> answers every request with `{"msg":"API not found"}`; the site renders its
-> tables with JavaScript, so it can't be scraped statically either. It used to
-> be the *only* source for `subscription`, which silently served stale data for
-> 16 days before this was caught — hence the staleness alerting below.
+Their files in `docs/data/` are now empty lists, and **must not be deleted**.
+App 1.x scrapes websites on the user's own phone when a feed is missing (404),
+and that would show grey market premium in our app again. With an empty list it
+shows an empty screen and scrapes nothing. `check-health.js` fails the run if
+one of these files is missing or has data in it.
 
 ## Knowing when a feed breaks
 
-Silent staleness was the real failure mode, so the job now reports it:
+`check-health.js` runs last, after the data is live. The run turns red, and
+GitHub emails the repo owner, when the 2.0 feeds were not refreshed for 48
+hours. One slow run is normal and stays quiet.
 
-- `docs/data/index.json` carries a **`status`** block — per feed: `ok`, which
-  source won, row count, and `staleHours` + the per-source error messages when
-  everything failed. Open it to see health at a glance.
-- Every run emits GitHub **annotations**: a warning when a feed had to fall back
-  to a backup (primary is broken — fix it before the backup breaks too), and
-  when a feed couldn't refresh at all.
-- The job **fails** (red ❌) only when a feed is genuinely unusable: no data file
-  at all, or all sources failing for more than **48h** (`STALE_FAIL_HOURS` in
-  `scrape.js`). One flaky scrape won't page you; a dead source will.
+## Schedule
 
-## One-time setup (≈5 minutes)
-
-1. Create a **new PUBLIC** GitHub repo (e.g. `trendalert-data`). Public is
-   required for unlimited free Actions minutes — keep NO secrets here.
-2. Copy everything in this `backend/` folder to that repo's **root** and push:
-   `scrape.js`, `package.json`, `.github/workflows/scrape.yml`.
-3. Repo → **Settings → Actions → General → Workflow permissions** →
-   "Read and write permissions" → Save. (Lets the job commit the data.)
-4. Repo → **Actions** tab → run **"Scrape data"** once manually
-   (workflow_dispatch). It creates `docs/data/*.json`.
-5. Repo → **Settings → Pages** → Source: "Deploy from a branch" →
-   Branch: `main` / folder: **`/docs`** → Save.
-6. Your data base URL is:
-   `https://<your-username>.github.io/<repo>/data/`
-   e.g. open `…/data/gmp.json` in a browser to confirm.
-
-## Wire the app
-
-Put that base URL in **Firebase Remote Config** under key
-**`stock_data_base_url`** (the app reads it; there's also a hardcoded default in
-`lib/network/data_feed.dart`). If a source ever breaks or you want to swap it,
-edit `scrape.js` here — no app update needed.
+`.github/workflows/scrape.yml`: every 20 minutes from about 7:30 AM to 12 AM
+IST. GitHub often delays or skips scheduled runs, so cron-job.org also starts
+the job. It calls the workflow by file name: **don't rename `scrape.yml`**.
 
 ## Run locally
 
 ```bash
 npm install
-npm run scrape      # writes docs/data/*.json
+npm test              # cover-page parser on real layouts
+npm run v2            # writes docs/data/v2/*.json
+npm run check-health
 ```
 
-## Re-running a run in the Actions tab
-
-Safe to do. The commit step pushes with `git push origin HEAD:main` and, if the
-push is rejected, rebases onto the current `origin/main` and retries (3×).
-
-That matters because **re-running an old run checks out that run's original
-commit** — so without the rebase the push is a non-fast-forward and the job goes
-red even though the scrape succeeded. (That was the failure on run #171.)
-`fetch-depth: 0` on checkout exists for the same reason — a shallow clone
-can't rebase.
+The app's base URL is `https://steptechnovision.github.io/trendalert-data/data`
+(default in the app's `lib/network/data_feed.dart`; Firebase Remote Config key
+`stock_data_base_url` can override it).

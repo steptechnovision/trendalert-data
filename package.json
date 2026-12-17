@@ -3,9 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Scrapes IPO/stock sources once and publishes cached JSON for the app (GitHub Actions, free).",
+  "description": "Builds the IPO app's JSON feeds from SEBI's public filings (GitHub Actions, free).",
   "scripts": {
-    "scrape": "node scrape.js",
     "check-health": "node check-health.js",
     "v2": "node v2.js",
     "test": "node test-cover.mjs"

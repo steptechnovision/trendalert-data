@@ -1,29 +1,17 @@
-name: Scrape data
+# Keep this file's NAME: an outside scheduler (cron-job.org) starts the job by
+# calling "scrape.yml", because GitHub's own schedule is often late or skipped.
+name: Update IPO data
 
 on:
   schedule:
-    # ┌──────────────────────────────────────────────────────────────────────┐
-    # │ HOW TO CHANGE THE REFRESH INTERVAL                                     │
-    # │ Edit ONLY the number after */ below, then commit + push this file.     │
-    # │   '*/30 2-18 * * *'  → every 30 min                                    │
-    # │   '*/20 2-18 * * *'  → every 20 min   (current — recommended)          │
-    # │   '*/15 2-18 * * *'  → every 15 min                                    │
-    # │   '*/10 2-18 * * *'  → every 10 min   (GitHub min is 5; <15 is jittery │
-    # │                        and doubles requests to the source sites)       │
-    # │ The `2-18` part = active hours in UTC (≈ 7:30 AM–12 AM IST). Leave it. │
-    # └──────────────────────────────────────────────────────────────────────┘
-    #
-    # Off-peak minutes on purpose: GitHub delays and drops scheduled runs most
-    # around :00/:20/:40 (busiest times). With '*/20' we got only 2–5 runs a
-    # day for weeks (Nov 2026). Same 20-minute spacing, shifted to :07/:27/:47.
+    # Every 20 minutes, 2-18 UTC (about 7:30 AM to 12 AM IST). Off-peak minutes
+    # on purpose: GitHub drops most runs around :00/:20/:40.
     - cron: '7,27,47 2-18 * * *'
-  workflow_dispatch: {} # lets you run it manually from the Actions tab
+  workflow_dispatch: {} # manual run from the Actions tab, and cron-job.org
   push:
-    # Run right away when the scraper itself changes, so a fix goes live
-    # without waiting for the (unreliable) schedule.
+    # Run right away when the job itself changes, so a fix goes live at once.
     branches: [main]
     paths:
-      - 'scrape.js'
       - 'v2.js'
       - 'package.json'
       - '.github/workflows/scrape.yml'
@@ -37,17 +25,13 @@ concurrency:
 
 jobs:
   scrape:
-    # Pinned, not `ubuntu-latest`: that label migrates to Ubuntu 26 from
-    # 2026-10-19, and an unattended cron job shouldn't move OS underfoot. Bump
-    # this deliberately (to ubuntu-26.04) once that image is GA and tested.
+    # Pinned, not `ubuntu-latest`: an unattended cron job shouldn't move OS
+    # underfoot. Bump this deliberately.
     runs-on: ubuntu-24.04
     steps:
-      # checkout/setup-node on @v7 run on the Node 24 action runtime — the v4
-      # pair ran on Node 20, which GitHub has deprecated.
       - uses: actions/checkout@v7
         with:
           # Full history so the push step below can rebase onto origin/main.
-          # (A shallow clone can't rebase, which made re-runs fail.)
           fetch-depth: 0
 
       - uses: actions/setup-node@v7
@@ -57,8 +41,14 @@ jobs:
       - name: Install deps
         run: npm install
 
-      - name: Scrape sources -> JSON
-        run: npm run scrape
+      # SEBI can be slow or briefly down: a failure here leaves the previous
+      # files in place, and the health check below reports it after 48 hours.
+      - name: Build feeds (SEBI filings)
+        continue-on-error: true
+        timeout-minutes: 15
+        env:
+          V2_BUDGET_MS: '660000'
+        run: npm run v2
 
       - name: Commit updated data
         run: |
@@ -66,73 +56,34 @@ jobs:
           git config user.name "data-bot"
           git config user.email "actions@users.noreply.github.com"
 
-          git add docs/data
+          git add docs/data/v2
           if git diff --quiet --cached; then
             echo "No data changes."
             exit 0
           fi
-          git commit -m "data: update $(date -u +%FT%TZ)"
+          git commit -m "data(v2): update $(date -u +%FT%TZ)"
 
-          # Re-running an OLD run checks out that run's (stale) commit, and a
-          # scheduled run can also race a concurrent push. Either way a plain
-          # `git push` is rejected as non-fast-forward, which used to fail the
-          # job. Rebase our data commit onto the current main and retry.
+          # A re-run of an old run, or a push at the same moment, makes a plain
+          # `git push` fail. Rebase our data commit onto current main and retry.
           for attempt in 1 2 3; do
             if git push origin HEAD:main; then
               echo "Pushed on attempt $attempt."
               exit 0
             fi
-            echo "Push rejected (attempt $attempt) — rebasing onto origin/main…"
+            echo "Push rejected (attempt $attempt), rebasing onto origin/main"
             git fetch origin main || true
-            # Our commit only ever touches docs/data, so on the rare content
-            # conflict the freshly-scraped copy is the one we want. During a
-            # rebase "theirs" is the commit being replayed — i.e. ours.
+            # Our commit only touches docs/data/v2. During a rebase "theirs" is
+            # the commit being replayed, i.e. our fresh copy.
             if ! git rebase -X theirs origin/main; then
               git rebase --abort || true
               echo "::warning::rebase failed; retrying from a clean fetch"
             fi
             sleep $((attempt * 5))
           done
-
           echo "::error::could not push data after 3 attempts"
           exit 1
 
-      # 2.0 feeds (docs/data/v2): official SEBI filings only, see v2.js.
-      # Runs AFTER the current app's data is committed and live, with its own
-      # time limit, so SEBI's slow downloads can never delay or break those
-      # feeds. A failure here only leaves the previous v2 files in place.
-      - name: Build 2.0 feeds (SEBI filings)
-        continue-on-error: true
-        timeout-minutes: 15
-        env:
-          V2_BUDGET_MS: '660000'
-        run: npm run v2
-
-      - name: Commit 2.0 feeds
-        continue-on-error: true
-        run: |
-          set -u
-          git add docs/data/v2
-          if git diff --quiet --cached; then
-            echo "No 2.0 data changes."
-            exit 0
-          fi
-          git commit -m "data(v2): update $(date -u +%FT%TZ)"
-          for attempt in 1 2 3; do
-            if git push origin HEAD:main; then
-              echo "Pushed on attempt $attempt."
-              exit 0
-            fi
-            git fetch origin main || true
-            if ! git rebase -X theirs origin/main; then
-              git rebase --abort || true
-            fi
-            sleep $((attempt * 5))
-          done
-          echo "::warning::could not push 2.0 data after 3 attempts"
-
-      # Runs last, on purpose: the data is already committed and live by now,
-      # so a broken feed turns the build red without ever blocking the healthy
-      # feeds from publishing.
+      # Last on purpose: the data is already live, so a problem turns the run
+      # red (GitHub emails the owner) without blocking anything.
       - name: Check feed health
         run: npm run check-health

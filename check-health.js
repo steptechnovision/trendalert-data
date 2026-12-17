@@ -1,49 +1,58 @@
-// Fails the workflow when a feed is genuinely unusable — but only AFTER the
-// scrape has been committed and published.
+// Fails the workflow when the 2.0 feeds stop refreshing, but only AFTER the
+// data has been committed and published. GitHub then emails the repo owner.
 //
-// Splitting this out of scrape.js matters: if the scraper itself exited
-// non-zero, the "Commit updated data" step would never run, so one broken feed
-// would stop the other fifteen healthy ones from reaching the app. Publish
-// first, complain second.
+// v2.js rewrites pipeline / rhp / updates on every run in which SEBI answered,
+// so their age is the real health signal. One slow or failed run is normal and
+// stays quiet; two days without SEBI data is a real problem.
+//
+// Also fails when a retired feed is missing or holds data again (see README,
+// "Retired feeds": old app versions scrape websites themselves if it's gone).
 
 import { readFile } from 'node:fs/promises';
 
 const STALE_FAIL_HOURS = 48;
+const V2 = ['pipeline', 'rhp', 'updates', 'calendar'];
+const RETIRED = [
+  'gmp', 'calendar', 'subscription', 'indices', 'listing', 'stocks_today',
+  'penny', 'intraday', 'gainers', 'losers', 'week52_high', 'week52_low',
+  'bulk_deals', 'news', 'ipo_reviews', 'upcoming_mainboard', 'upcoming_sme',
+];
 
-// Retired feeds: their source (5paisa) changed its page around 2 Dec 2026 and
-// app 2.0 removes these lists, so the owner chose (12 Dec 2026) not to rebuild
-// them. They keep serving their last data; a failure is logged as a notice
-// instead of failing the run, so real problems in other feeds stand out.
-const RETIRED = new Set(['stocks_today', 'penny']);
-
-const index = JSON.parse(
-  await readFile(new URL('./docs/data/index.json', import.meta.url), 'utf8'),
-);
+const read = async (path) =>
+  JSON.parse(await readFile(new URL(`./docs/data/${path}.json`, import.meta.url), 'utf8'));
 
 const problems = [];
-for (const [feed, s] of Object.entries(index.status || {})) {
-  if (s.ok) continue;
-  const errors = (s.errors || []).join('; ');
-  if (RETIRED.has(feed)) {
-    console.log(`::notice title=${feed} retired::not refreshed (${s.staleHours ?? '?'}h old); removed in app 2.0.`);
-    continue;
+
+for (const feed of V2) {
+  try {
+    const j = await read(`v2/${feed}`);
+    const age = (Date.now() - Date.parse(j.updatedAt)) / 3600e3;
+    if (!Array.isArray(j.items)) problems.push(`v2/${feed}: no items list`);
+    else if (!(age < STALE_FAIL_HOURS)) {
+      const msg = `v2/${feed}: not refreshed for ${Math.round(age)}h`;
+      // The calendar keeps its last file when there is no IPO at all to show,
+      // so an old one alone can be a quiet market, not a fault.
+      if (feed === 'calendar') console.log(`::warning title=Calendar not refreshed::${msg}`);
+      else problems.push(msg);
+    } else console.log(`v2/${feed}: ${j.items.length} items, ${age.toFixed(1)}h old`);
+  } catch (e) {
+    problems.push(`v2/${feed}: unreadable (${e.message})`);
   }
-  if (s.staleHours == null) {
-    problems.push(`${feed}: no data at all (all sources failed). ${errors}`);
-  } else if (s.staleHours >= STALE_FAIL_HOURS) {
-    problems.push(`${feed}: ${s.staleHours}h stale (all sources failed). ${errors}`);
+}
+
+for (const feed of RETIRED) {
+  try {
+    const j = await read(feed);
+    if (!Array.isArray(j.items) || j.items.length) problems.push(`${feed}: retired feed must stay an empty list`);
+  } catch (e) {
+    problems.push(`${feed}: retired feed must exist as an empty list (${e.message})`);
   }
 }
 
 if (!problems.length) {
-  const ok = Object.values(index.status || {}).filter((s) => s.ok).length;
-  const total = Object.keys(index.status || {}).length;
-  console.log(`Feed health OK — ${ok}/${total} feeds refreshed this run.`);
+  console.log('Feed health OK.');
   process.exit(0);
 }
-
-for (const p of problems) {
-  console.log(`::error title=Feed unusable::${p}`);
-}
-console.log(`\n${problems.length} feed(s) need attention:\n - ${problems.join('\n - ')}`);
+for (const p of problems) console.log(`::error title=Feed problem::${p}`);
+console.log(`\n${problems.length} problem(s):\n - ${problems.join('\n - ')}`);
 process.exit(1);

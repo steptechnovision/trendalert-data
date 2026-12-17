@@ -1,25 +1,7 @@
 {
-  "updatedAt": "2026-12-17T17:00:52.722Z",
-  "source": "nse",
-  "count": 2,
-  "items": [
-    {
-      "title": "Anjali Labtech Limited",
-      "openDate": "18 Dec",
-      "closeDate": "22 Dec",
-      "size": "1,50,39,062 shares",
-      "priceBand": "₹512 to ₹539",
-      "type": "Mainboard",
-      "url": ""
-    },
-    {
-      "title": "NDR InvIT Trust",
-      "openDate": "18 Dec",
-      "closeDate": "22 Dec",
-      "size": "2,86,45,845 shares",
-      "priceBand": "₹144 to ₹145",
-      "type": "Mainboard",
-      "url": ""
-    }
-  ]
+  "updatedAt": "2026-12-17T19:27:54.666Z",
+  "source": "retired",
+  "retired": true,
+  "count": 0,
+  "items": []
 }

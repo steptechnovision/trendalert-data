@@ -1,167 +1,167 @@
 {
-  "updatedAt": "2026-12-17T08:00:45.203Z",
+  "updatedAt": "2026-12-17T08:20:57.261Z",
   "source": "nse",
   "count": 20,
   "items": [
     {
       "name": "BSE",
-      "ltp": "3945.4",
-      "gainPct": "-2.29 %",
+      "ltp": "3937.5",
+      "gainPct": "-2.49 %",
       "dayLow": "3923",
       "dayHigh": "4037",
-      "volume": "23.19 L"
-    },
-    {
-      "name": "INFY",
-      "ltp": "1106",
-      "gainPct": "-1.93 %",
-      "dayLow": "1093.4",
-      "dayHigh": "1117.5",
-      "volume": "63.90 L"
+      "volume": "25.22 L"
     },
     {
       "name": "TCS",
-      "ltp": "2515.3",
-      "gainPct": "-1.83 %",
-      "dayLow": "2506.3",
+      "ltp": "2506.9",
+      "gainPct": "-2.15 %",
+      "dayLow": "2505",
       "dayHigh": "2560",
-      "volume": "24.12 L"
+      "volume": "25.51 L"
+    },
+    {
+      "name": "INFY",
+      "ltp": "1103.7",
+      "gainPct": "-2.14 %",
+      "dayLow": "1093.4",
+      "dayHigh": "1117.5",
+      "volume": "69.67 L"
     },
     {
       "name": "INDIGO",
-      "ltp": "5706.5",
-      "gainPct": "-1.61 %",
+      "ltp": "5693",
+      "gainPct": "-1.84 %",
       "dayLow": "5616",
       "dayHigh": "5739",
-      "volume": "6.11 L"
+      "volume": "6.63 L"
     },
     {
       "name": "SHRIRAMFIN",
-      "ltp": "873.75",
-      "gainPct": "-1.59 %",
+      "ltp": "871.65",
+      "gainPct": "-1.83 %",
       "dayLow": "866.6",
       "dayHigh": "886",
-      "volume": "51.39 L"
-    },
-    {
-      "name": "HDFCLIFE",
-      "ltp": "603.2",
-      "gainPct": "-1.54 %",
-      "dayLow": "598.75",
-      "dayHigh": "612.75",
-      "volume": "13.31 L"
+      "volume": "53.39 L"
     },
     {
       "name": "BAJAJ-AUTO",
-      "ltp": "10333",
-      "gainPct": "-1.4 %",
-      "dayLow": "10307",
+      "ltp": "10314",
+      "gainPct": "-1.58 %",
+      "dayLow": "10302",
       "dayHigh": "10478",
-      "volume": "1.67 L"
+      "volume": "1.75 L"
     },
     {
       "name": "TMPV",
-      "ltp": "254.15",
-      "gainPct": "-1.28 %",
+      "ltp": "254.05",
+      "gainPct": "-1.32 %",
       "dayLow": "252.7",
       "dayHigh": "259.8",
-      "volume": "53.76 L"
+      "volume": "56.17 L"
+    },
+    {
+      "name": "HDFCLIFE",
+      "ltp": "605",
+      "gainPct": "-1.25 %",
+      "dayLow": "598.75",
+      "dayHigh": "612.75",
+      "volume": "15.40 L"
     },
     {
       "name": "NESTLEIND",
-      "ltp": "1300.5",
-      "gainPct": "-1.1 %",
+      "ltp": "1299.4",
+      "gainPct": "-1.19 %",
       "dayLow": "1292",
       "dayHigh": "1316.2",
-      "volume": "5.01 L"
-    },
-    {
-      "name": "M&M",
-      "ltp": "3452",
-      "gainPct": "-1.07 %",
-      "dayLow": "3405",
-      "dayHigh": "3498.3",
-      "volume": "12.98 L"
+      "volume": "5.56 L"
     },
     {
       "name": "HCLTECH",
-      "ltp": "1447.6",
-      "gainPct": "-0.98 %",
+      "ltp": "1446.1",
+      "gainPct": "-1.09 %",
       "dayLow": "1435.4",
       "dayHigh": "1463.4",
-      "volume": "18.97 L"
-    },
-    {
-      "name": "ADANIENT",
-      "ltp": "2400.2",
-      "gainPct": "-0.98 %",
-      "dayLow": "2388.1",
-      "dayHigh": "2429.6",
-      "volume": "8.34 L"
-    },
-    {
-      "name": "HINDALCO",
-      "ltp": "916.05",
-      "gainPct": "-0.97 %",
-      "dayLow": "910.3",
-      "dayHigh": "930.7",
-      "volume": "45.03 L"
-    },
-    {
-      "name": "ADANIPORTS",
-      "ltp": "1819.7",
-      "gainPct": "-0.95 %",
-      "dayLow": "1810.5",
-      "dayHigh": "1842",
-      "volume": "6.83 L"
-    },
-    {
-      "name": "BAJAJFINSV",
-      "ltp": "1855",
-      "gainPct": "-0.93 %",
-      "dayLow": "1844.6",
-      "dayHigh": "1871.2",
-      "volume": "4.14 L"
+      "volume": "20.07 L"
     },
     {
       "name": "MARUTI",
-      "ltp": "13484",
-      "gainPct": "-0.85 %",
+      "ltp": "13463",
+      "gainPct": "-1.01 %",
       "dayLow": "13271",
       "dayHigh": "13615",
-      "volume": "1.45 L"
+      "volume": "1.50 L"
     },
     {
-      "name": "AXISBANK",
-      "ltp": "1428",
-      "gainPct": "-0.83 %",
-      "dayLow": "1422.8",
-      "dayHigh": "1442.3",
-      "volume": "20.52 L"
+      "name": "BAJAJFINSV",
+      "ltp": "1853.5",
+      "gainPct": "-1.01 %",
+      "dayLow": "1844.6",
+      "dayHigh": "1871.2",
+      "volume": "4.37 L"
     },
     {
       "name": "GRASIM",
-      "ltp": "3112",
-      "gainPct": "-0.8 %",
+      "ltp": "3107.6",
+      "gainPct": "-0.94 %",
       "dayLow": "3078",
       "dayHigh": "3137.2",
-      "volume": "2.38 L"
-    },
-    {
-      "name": "EICHERMOT",
-      "ltp": "8372.5",
-      "gainPct": "-0.68 %",
-      "dayLow": "8262",
-      "dayHigh": "8401",
-      "volume": "1.36 L"
+      "volume": "2.49 L"
     },
     {
       "name": "ASIANPAINT",
-      "ltp": "2566.6",
-      "gainPct": "-0.65 %",
+      "ltp": "2559",
+      "gainPct": "-0.94 %",
       "dayLow": "2532",
       "dayHigh": "2573.2",
-      "volume": "2.54 L"
+      "volume": "2.69 L"
+    },
+    {
+      "name": "ADANIENT",
+      "ltp": "2402.5",
+      "gainPct": "-0.88 %",
+      "dayLow": "2388.1",
+      "dayHigh": "2429.6",
+      "volume": "8.94 L"
+    },
+    {
+      "name": "ADANIPORTS",
+      "ltp": "1821",
+      "gainPct": "-0.88 %",
+      "dayLow": "1810.5",
+      "dayHigh": "1842",
+      "volume": "8.15 L"
+    },
+    {
+      "name": "M&M",
+      "ltp": "3458.9",
+      "gainPct": "-0.87 %",
+      "dayLow": "3405",
+      "dayHigh": "3498.3",
+      "volume": "13.50 L"
+    },
+    {
+      "name": "HINDALCO",
+      "ltp": "917.35",
+      "gainPct": "-0.83 %",
+      "dayLow": "910.3",
+      "dayHigh": "930.7",
+      "volume": "46.38 L"
+    },
+    {
+      "name": "EICHERMOT",
+      "ltp": "8369",
+      "gainPct": "-0.72 %",
+      "dayLow": "8262",
+      "dayHigh": "8401",
+      "volume": "1.41 L"
+    },
+    {
+      "name": "HDFCBANK",
+      "ltp": "873.25",
+      "gainPct": "-0.65 %",
+      "dayLow": "858",
+      "dayHigh": "875.1",
+      "volume": "143.63 L"
     }
   ]
 }

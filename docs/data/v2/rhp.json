@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T18:20:22.330Z",
+  "updatedAt": "2026-12-19T21:34:25.190Z",
   "source": "SEBI public filings",
-  "count": 20,
+  "count": 19,
   "items": [
     {
       "ipo": "Encube Ethicals",
@@ -143,86 +143,6 @@
         "Offer Structure": 623,
         "Basis for Offer Price": 166,
         "Risk Factors": 21
-      }
-    },
-    {
-      "ipo": "Swara Baby Products",
-      "docs": [
-        {
-          "title": "Red Herring Prospectus (RHP)",
-          "kind": "rhp",
-          "source": "SEBI",
-          "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/swara-baby-products-limited-rhp_103317.html",
-          "date": "2026-11-29"
-        },
-        {
-          "title": "Abridged prospectus",
-          "kind": "abridged",
-          "source": "SEBI",
-          "url": "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Swara%20Baby%20Products%20Limited-p_p.pdf",
-          "date": "2026-11-29"
-        },
-        {
-          "title": "Corrigendum to the RHP",
-          "kind": "corrigendum",
-          "source": "SEBI",
-          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/swara-baby-products-limited-corrigendum-to-rhp_87659.html",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Prospectus",
-          "kind": "prospectus",
-          "source": "SEBI",
-          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/swara-baby-products-limited-prospectus_91083.html",
-          "date": "2026-12-07"
-        }
-      ],
-      "facts": [
-        {
-          "label": "Company",
-          "value": "Swara Baby Products Limited",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Website",
-          "value": "www.swarababy.com",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Bid / offer opens",
-          "value": "2026-12-02",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Bid / offer closes",
-          "value": "2026-12-04",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Anchor investor bidding",
-          "value": "2026-12-01",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Face value",
-          "value": "₹2 per share",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Proposed listing",
-          "value": "NSE, BSE",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Registrar to the offer",
-          "value": "MUFG Intime India Private Limited",
-          "ref": "RHP cover page"
-        }
-      ],
-      "sections": {
-        "Offer Structure": 518,
-        "Basis for Offer Price": 168,
-        "Risk Factors": 23
       }
     },
     {

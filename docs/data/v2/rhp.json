@@ -1,79 +1,8 @@
 {
-  "updatedAt": "2026-12-20T17:00:56.350Z",
+  "updatedAt": "2026-12-20T18:44:13.996Z",
   "source": "SEBI public filings",
-  "count": 19,
+  "count": 18,
   "items": [
-    {
-      "ipo": "Encube Ethicals",
-      "docs": [
-        {
-          "title": "Red Herring Prospectus (RHP)",
-          "kind": "rhp",
-          "source": "SEBI",
-          "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html",
-          "date": "2026-11-28"
-        },
-        {
-          "title": "Prospectus",
-          "kind": "prospectus",
-          "source": "SEBI",
-          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/encube-ethicals-limited-prospectus_106128.html",
-          "date": "2026-12-07"
-        }
-      ],
-      "facts": [
-        {
-          "label": "Company",
-          "value": "Encube Ethicals Limited",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Website",
-          "value": "www.encubeethicals.com",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Bid / offer opens",
-          "value": "2026-12-03",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Bid / offer closes",
-          "value": "2026-12-07",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Anchor investor bidding",
-          "value": "2026-12-02",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Offer type",
-          "value": "Offer for sale",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Face value",
-          "value": "₹1 per share",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Proposed listing",
-          "value": "NSE, BSE",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Registrar to the offer",
-          "value": "MUFG Intime India Private Limited",
-          "ref": "RHP cover page"
-        }
-      ],
-      "sections": {
-        "Offer Structure": 509,
-        "Basis for Offer Price": 134,
-        "Risk Factors": 21
-      }
-    },
     {
       "ipo": "Integris Medtech",
       "docs": [

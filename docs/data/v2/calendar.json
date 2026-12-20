@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T17:00:56.349Z",
+  "updatedAt": "2026-12-20T18:44:13.995Z",
   "source": "SEBI public filings",
-  "count": 19,
+  "count": 18,
   "items": [
     {
       "name": "Ujin Pharma",
@@ -84,6 +84,38 @@
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/anjali-labtech-limited-rhp_106285.html"
     },
     {
+      "name": "Sillverton Industries",
+      "site": "sillvertonindustries.com",
+      "type": "Mainboard",
+      "anchor": "2026-12-15",
+      "open": "2026-12-16",
+      "close": "2026-12-18",
+      "allotment": "2026-12-21",
+      "refund": "2026-12-22",
+      "listing": "2026-12-23",
+      "registrar": "Bigshare Services Private Limited",
+      "status": "allotment",
+      "filed": "2026-12-11",
+      "source": "RHP filed with SEBI",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sillverton-industries-limited-rhp_106247.html"
+    },
+    {
+      "name": "Svatantra Microfin",
+      "site": "svatantramicrofin.com",
+      "type": "Mainboard",
+      "anchor": "2026-12-15",
+      "open": "2026-12-16",
+      "close": "2026-12-18",
+      "allotment": "2026-12-21",
+      "refund": "2026-12-22",
+      "listing": "2026-12-23",
+      "registrar": "MUFG Intime India Private Limited",
+      "status": "allotment",
+      "filed": "2026-12-11",
+      "source": "RHP filed with SEBI",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-rhp_106218.html"
+    },
+    {
       "name": "Krishna Buildspace",
       "site": "krishna.build",
       "type": "Mainboard",
@@ -114,54 +146,6 @@
       "filed": "2026-12-16",
       "source": "RHP filed with SEBI",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html"
-    },
-    {
-      "name": "Sillverton Industries",
-      "site": "sillvertonindustries.com",
-      "type": "Mainboard",
-      "anchor": "2026-12-15",
-      "open": "2026-12-16",
-      "close": "2026-12-18",
-      "allotment": "2026-12-21",
-      "refund": "2026-12-22",
-      "listing": "2026-12-23",
-      "registrar": "Bigshare Services Private Limited",
-      "status": "closed",
-      "filed": "2026-12-11",
-      "source": "RHP filed with SEBI",
-      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sillverton-industries-limited-rhp_106247.html"
-    },
-    {
-      "name": "Svatantra Microfin",
-      "site": "svatantramicrofin.com",
-      "type": "Mainboard",
-      "anchor": "2026-12-15",
-      "open": "2026-12-16",
-      "close": "2026-12-18",
-      "allotment": "2026-12-21",
-      "refund": "2026-12-22",
-      "listing": "2026-12-23",
-      "registrar": "MUFG Intime India Private Limited",
-      "status": "closed",
-      "filed": "2026-12-11",
-      "source": "RHP filed with SEBI",
-      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-rhp_106218.html"
-    },
-    {
-      "name": "Encube Ethicals",
-      "site": "encubeethicals.com",
-      "type": "Mainboard",
-      "anchor": "2026-12-02",
-      "open": "2026-12-03",
-      "close": "2026-12-07",
-      "allotment": "2026-12-08",
-      "refund": "2026-12-09",
-      "listing": "2026-12-10",
-      "registrar": "MUFG Intime India Private Limited",
-      "status": "listed",
-      "filed": "2026-11-28",
-      "source": "RHP filed with SEBI",
-      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html"
     },
     {
       "name": "Integris Medtech",

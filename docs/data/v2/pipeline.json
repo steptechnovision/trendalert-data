@@ -1,8 +1,15 @@
 {
-  "updatedAt": "2026-12-21T05:30:51.375Z",
+  "updatedAt": "2026-12-21T06:00:48.436Z",
   "source": "SEBI public filings",
   "count": 29,
   "items": [
+    {
+      "name": "Chandan Steel",
+      "filed": "2026-12-21",
+      "board": "Mainboard",
+      "status": "review",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/chandan-steel-limited-udrhp-1_106383.html"
+    },
     {
       "name": "Eco Fuel Systems (India)",
       "filed": "2026-12-18",
@@ -203,13 +210,6 @@
       "board": "Mainboard",
       "status": "review",
       "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/snva-traveltech-limited-udrhp_105682.html"
-    },
-    {
-      "name": "South Eastern Coalfields",
-      "filed": "2026-11-04",
-      "board": "Mainboard",
-      "status": "review",
-      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/south-eastern-coalfields-limited-drhp_105620.html"
     }
   ]
 }

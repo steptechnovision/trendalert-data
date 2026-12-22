@@ -343,29 +343,6 @@
    }
   }
  },
- "https://www.sebi.gov.in/filings/public-issues/nov-2026/integris-medtech-limited-rhp_98912.html": {
-  "ok": true,
-  "v": 2,
-  "at": "2026-12-15T10:21:18.160Z",
-  "tries": 1,
-  "cover": {
-   "site": "integrismedtech.com",
-   "anchor": "2026-12-03",
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "registrar": "KFin Technologies Limited",
-   "leadManagers": [],
-   "freshIssue": "₹600 crore",
-   "offerType": "Fresh issue + offer for sale",
-   "faceValue": "",
-   "exchanges": "NSE, BSE",
-   "sections": {
-    "Offer Structure": 623,
-    "Basis for Offer Price": 166,
-    "Risk Factors": 21
-   }
-  }
- },
  "https://www.sebi.gov.in/filings/public-issues/dec-2026/swara-baby-products-limited-corrigendum-to-rhp_87659.html": {
   "ok": "",
   "at": "2026-12-13T01:40:19.463Z",
@@ -567,6 +544,31 @@
    "open": "2026-12-11",
    "close": "2026-12-15",
    "anchor": "2026-12-10"
+  }
+ },
+ "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-rhp_106412.html": {
+  "ok": true,
+  "v": 2,
+  "at": "2026-12-22T10:00:53.823Z",
+  "tries": 1,
+  "cover": {
+   "site": "oswalcables.com",
+   "anchor": "2026-12-24",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "registrar": "MUFG Intime India Private Limited",
+   "leadManagers": [
+    "Pantomath Capital Advisors Private Limited"
+   ],
+   "freshIssue": "",
+   "offerType": "",
+   "faceValue": "₹5",
+   "exchanges": "NSE, BSE",
+   "sections": {
+    "Offer Structure": 469,
+    "Basis for Offer Price": 142,
+    "Risk Factors": 30
+   }
   }
  }
 }

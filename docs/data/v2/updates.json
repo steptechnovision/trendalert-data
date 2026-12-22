@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-22T06:01:01.376Z",
+  "updatedAt": "2026-12-22T06:30:57.779Z",
   "source": "SEBI press releases and public filings",
-  "count": 59,
+  "count": 60,
   "items": [
+    {
+      "title": "Carlsberg India filed its final prospectus",
+      "kind": "prospectus",
+      "source": "SEBI filings",
+      "at": "2026-12-22",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/carlsberg-india-limited-prospectus_106410.html",
+      "ipo": "Carlsberg India"
+    },
     {
       "title": "Sillverton Industries filed its final prospectus",
       "kind": "prospectus",
@@ -42,6 +50,14 @@
       "at": "2026-12-21",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-prospectus_106385.html",
       "ipo": "Svatantra Microfin"
+    },
+    {
+      "title": "Saffron Speciality Papers filed a draft offer document with SEBI",
+      "kind": "drhp",
+      "source": "SEBI filings",
+      "at": "2026-12-18",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/saffron-speciality-papers-limited-drhp_106407.html",
+      "ipo": "Saffron Speciality Papers"
     },
     {
       "title": "Eco Fuel Systems (India) filed its Red Herring Prospectus",
@@ -466,14 +482,6 @@
       "at": "2026-11-23",
       "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/pride-hotels-limited-addendum-to-the-drhp_105935.html",
       "ipo": "Pride Hotels"
-    },
-    {
-      "title": "Mahanadi Coalfields filed its final prospectus",
-      "kind": "prospectus",
-      "source": "SEBI filings",
-      "at": "2026-11-23",
-      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/mahanadi-coalfields-ltd-prospectus_105841.html",
-      "ipo": "Mahanadi Coalfields"
     }
   ]
 }

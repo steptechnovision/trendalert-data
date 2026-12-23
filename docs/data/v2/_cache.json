@@ -320,29 +320,6 @@
    }
   }
  },
- "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html": {
-  "ok": true,
-  "v": 2,
-  "at": "2026-12-15T10:20:19.805Z",
-  "tries": 1,
-  "cover": {
-   "site": "encubeethicals.com",
-   "anchor": "2026-12-02",
-   "open": "2026-12-03",
-   "close": "2026-12-07",
-   "registrar": "MUFG Intime India Private Limited",
-   "leadManagers": [],
-   "freshIssue": "",
-   "offerType": "Offer for sale",
-   "faceValue": "₹1",
-   "exchanges": "NSE, BSE",
-   "sections": {
-    "Offer Structure": 509,
-    "Basis for Offer Price": 134,
-    "Risk Factors": 21
-   }
-  }
- },
  "https://www.sebi.gov.in/filings/public-issues/dec-2026/swara-baby-products-limited-corrigendum-to-rhp_87659.html": {
   "ok": "",
   "at": "2026-12-13T01:40:19.463Z",
@@ -568,6 +545,30 @@
     "Offer Structure": 469,
     "Basis for Offer Price": 142,
     "Risk Factors": 30
+   }
+  }
+ },
+ "https://www.sebi.gov.in/filings/public-issues/dec-2026/shriram-food-industry-limited-red-herring-prospectus_106436.html": {
+  "ok": true,
+  "v": 2,
+  "at": "2026-12-23T07:01:04.574Z",
+  "tries": 1,
+  "cover": {
+   "site": "shriramfood.com",
+   "anchor": "",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "registrar": "MUFG Intime India Private Limited",
+   "leadManagers": [
+    "Choice Capital Advisors Private Limited"
+   ],
+   "freshIssue": "",
+   "offerType": "",
+   "faceValue": "",
+   "exchanges": "NSE, BSE",
+   "sections": {
+    "Offer Structure": 405,
+    "Risk Factors": 25
    }
   }
  }

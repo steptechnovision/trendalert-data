@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T10:01:00.963Z",
+  "updatedAt": "2026-12-23T10:30:58.960Z",
   "source": "SEBI public filings",
   "count": 30,
   "items": [
@@ -10,6 +10,13 @@
       "status": "approved",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/shriram-food-industry-limited-red-herring-prospectus_106436.html",
       "open": "2026-12-28"
+    },
+    {
+      "name": "Absolute Projects (India)",
+      "filed": "2026-12-22",
+      "board": "Mainboard",
+      "status": "review",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/absolute-projects-india-limited-addendum-to-drhp_106448.html"
     },
     {
       "name": "Oswal Cables",
@@ -211,13 +218,6 @@
       "board": "Mainboard",
       "status": "review",
       "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sitaram-denims-india-ltd-drhp_105736.html"
-    },
-    {
-      "name": "Learnfluence Education",
-      "filed": "2026-11-12",
-      "board": "Mainboard",
-      "status": "review",
-      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/learnfluence-education-limited-addendum-to-drhp_105776.html"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T17:00:50.825Z",
+  "updatedAt": "2026-12-24T21:15:24.927Z",
   "source": "SEBI public filings",
-  "count": 17,
+  "count": 16,
   "items": [
     {
       "ipo": "Mehta Hitech Industries",
@@ -59,77 +59,6 @@
       "sections": {
         "Basis for Issue Price": 212,
         "Risk Factors": 26
-      }
-    },
-    {
-      "ipo": "Gujarat Victory Forgings",
-      "docs": [
-        {
-          "title": "Red Herring Prospectus (RHP)",
-          "kind": "rhp",
-          "source": "SEBI",
-          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Prospectus",
-          "kind": "prospectus",
-          "source": "SEBI",
-          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-prospectus_106154.html",
-          "date": "2026-12-10"
-        }
-      ],
-      "facts": [
-        {
-          "label": "Company",
-          "value": "Gujarat Victory Forgings Limited",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Website",
-          "value": "www.gvfpl.com",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Bid / offer opens",
-          "value": "2026-12-07",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Bid / offer closes",
-          "value": "2026-12-09",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Anchor investor bidding",
-          "value": "2026-12-04",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Offer type",
-          "value": "Fresh issue + offer for sale",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Face value",
-          "value": "₹10 per share",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Proposed listing",
-          "value": "NSE, BSE",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Registrar to the offer",
-          "value": "KFin Technologies Limited",
-          "ref": "RHP cover page"
-        }
-      ],
-      "sections": {
-        "Offer Structure": 393,
-        "Basis for Offer Price": 131,
-        "Risk Factors": 24
       }
     },
     {

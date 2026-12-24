@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-24T08:30:44.681Z",
+  "updatedAt": "2026-12-24T08:44:22.505Z",
   "source": "SEBI press releases and public filings",
   "count": 60,
   "items": [
+    {
+      "title": "APPL Containers filed its final prospectus",
+      "kind": "prospectus",
+      "source": "SEBI filings",
+      "at": "2026-12-24",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-prospectus_106472.html",
+      "ipo": "APPL Containers"
+    },
     {
       "title": "Shriram Food Industry filed its Red Herring Prospectus",
       "kind": "rhp",
@@ -474,14 +482,6 @@
       "at": "2026-11-27",
       "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/master-chains-n-jewels-limited-addendum-to-drhp_103301.html",
       "ipo": "Master Chains N Jewels"
-    },
-    {
-      "title": "NLC India Renewables filed a draft offer document with SEBI",
-      "kind": "drhp",
-      "source": "SEBI filings",
-      "at": "2026-11-25",
-      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/nlc-india-renewables-limited-drhp_97166.html",
-      "ipo": "NLC India Renewables"
     }
   ]
 }

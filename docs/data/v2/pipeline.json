@@ -1,8 +1,15 @@
 {
-  "updatedAt": "2026-12-24T09:00:58.944Z",
+  "updatedAt": "2026-12-24T09:30:59.448Z",
   "source": "SEBI public filings",
   "count": 30,
   "items": [
+    {
+      "name": "Acko Technology & Services",
+      "filed": "2026-12-24",
+      "board": "Mainboard",
+      "status": "review",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/acko-technology-and-services-limited-drhp_106477.html"
+    },
     {
       "name": "Shriram Food Industry",
       "filed": "2026-12-23",
@@ -211,13 +218,6 @@
       "board": "Mainboard",
       "status": "review",
       "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sitaram-denims-india-ltd-drhp_105736.html"
-    },
-    {
-      "name": "Learnfluence Education",
-      "filed": "2026-11-12",
-      "board": "Mainboard",
-      "status": "review",
-      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/learnfluence-education-limited-addendum-to-drhp_105776.html"
     }
   ]
 }

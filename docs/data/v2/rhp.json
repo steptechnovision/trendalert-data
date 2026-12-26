@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-26T17:00:54.397Z",
+  "updatedAt": "2026-12-26T19:32:58.767Z",
   "source": "SEBI public filings",
-  "count": 15,
+  "count": 14,
   "items": [
     {
       "ipo": "Oravel Stays",
@@ -524,65 +524,6 @@
         "Offer Structure": 560,
         "Basis for Offer Price": 128,
         "Risk Factors": 27
-      }
-    },
-    {
-      "ipo": "Veritas Finance",
-      "docs": [
-        {
-          "title": "Red Herring Prospectus (RHP)",
-          "kind": "rhp",
-          "source": "SEBI",
-          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/veritas-finance-limited-rhp_106210.html",
-          "date": "2026-12-11"
-        }
-      ],
-      "facts": [
-        {
-          "label": "Company",
-          "value": "Veritas Finance Limited",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Website",
-          "value": "www.veritasfin.in",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Bid / offer opens",
-          "value": "2026-12-09",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Bid / offer closes",
-          "value": "2026-12-11",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Anchor investor bidding",
-          "value": "2026-12-08",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Face value",
-          "value": "₹10 per share",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Proposed listing",
-          "value": "NSE, BSE",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Registrar to the offer",
-          "value": "KFin Technologies Limited",
-          "ref": "RHP cover page"
-        }
-      ],
-      "sections": {
-        "Offer Structure": 502,
-        "Basis for Offer Price": 132,
-        "Risk Factors": 22
       }
     },
     {

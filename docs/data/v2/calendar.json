@@ -1,24 +1,8 @@
 {
-  "updatedAt": "2026-12-27T17:00:50.799Z",
+  "updatedAt": "2026-12-27T20:10:42.690Z",
   "source": "SEBI public filings",
-  "count": 14,
+  "count": 13,
   "items": [
-    {
-      "name": "Anjali LabTech",
-      "site": "anjalilabtech.com",
-      "type": "Mainboard",
-      "anchor": "2026-12-17",
-      "open": "2026-12-18",
-      "close": "2026-12-22",
-      "allotment": "2026-12-23",
-      "refund": "2026-12-24",
-      "listing": "2026-12-28",
-      "registrar": "MUFG Intime India Private Limited",
-      "status": "allotment",
-      "filed": "2026-12-15",
-      "source": "RHP filed with SEBI",
-      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/anjali-labtech-limited-rhp_106285.html"
-    },
     {
       "name": "Oswal Cables",
       "site": "oswalcables.com",
@@ -30,7 +14,7 @@
       "refund": "2027-01-01",
       "listing": "2027-01-04",
       "registrar": "MUFG Intime India Private Limited",
-      "status": "upcoming",
+      "status": "open",
       "filed": "2026-12-21",
       "source": "RHP filed with SEBI",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-rhp_106412.html"
@@ -46,7 +30,7 @@
       "refund": "2027-01-01",
       "listing": "2027-01-04",
       "registrar": "MUFG Intime India Private Limited",
-      "status": "upcoming",
+      "status": "open",
       "filed": "2026-12-23",
       "source": "RHP filed with SEBI",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/shriram-food-industry-limited-red-herring-prospectus_106436.html"
@@ -62,7 +46,7 @@
       "refund": "2026-12-29",
       "listing": "2026-12-30",
       "registrar": "MUFG Intime India Private Limited",
-      "status": "closed",
+      "status": "allotment",
       "filed": "2026-12-16",
       "source": "RHP filed with SEBI",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/krishna-buildspace-limited-rhp_106295.html"
@@ -78,26 +62,26 @@
       "refund": "2026-12-29",
       "listing": "2026-12-30",
       "registrar": "MUFG Intime India Private Limited",
-      "status": "closed",
+      "status": "allotment",
       "filed": "2026-12-16",
       "source": "RHP filed with SEBI",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html"
     },
     {
-      "name": "Social Worth Technologies",
-      "site": "fibe.in",
+      "name": "Anjali LabTech",
+      "site": "anjalilabtech.com",
       "type": "Mainboard",
-      "anchor": "2026-12-09",
-      "open": "2026-12-10",
-      "close": "2026-12-14",
-      "allotment": "2026-12-15",
-      "refund": "2026-12-16",
-      "listing": "2026-12-17",
+      "anchor": "2026-12-17",
+      "open": "2026-12-18",
+      "close": "2026-12-22",
+      "allotment": "2026-12-23",
+      "refund": "2026-12-24",
+      "listing": "2026-12-28",
       "registrar": "MUFG Intime India Private Limited",
-      "status": "listed",
-      "filed": "2026-12-08",
+      "status": "listing",
+      "filed": "2026-12-15",
       "source": "RHP filed with SEBI",
-      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/social-worth-technologies-limited-rhp_106126.html"
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/anjali-labtech-limited-rhp_106285.html"
     },
     {
       "name": "Oravel Stays",

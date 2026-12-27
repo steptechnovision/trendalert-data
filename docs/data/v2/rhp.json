@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-27T17:00:50.800Z",
+  "updatedAt": "2026-12-27T20:10:42.691Z",
   "source": "SEBI public filings",
-  "count": 14,
+  "count": 13,
   "items": [
     {
       "ipo": "Oravel Stays",
@@ -144,96 +144,6 @@
         "Offer Structure": 517,
         "Basis for Offer Price": 196,
         "Risk Factors": 27
-      }
-    },
-    {
-      "ipo": "Social Worth Technologies",
-      "docs": [
-        {
-          "title": "Red Herring Prospectus (RHP)",
-          "kind": "rhp",
-          "source": "SEBI",
-          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/social-worth-technologies-limited-rhp_106126.html",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Abridged prospectus",
-          "kind": "abridged",
-          "source": "SEBI",
-          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/SOCIAL%20WORTH%20TECHNOLOGIES%20LIMITED-p_p.pdf",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Corrigendum to the RHP",
-          "kind": "corrigendum",
-          "source": "SEBI",
-          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Social%20Worth%20Technologies%20Limited%20-Corrigendum%20to%20RHP._p.pdf",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "Prospectus",
-          "kind": "prospectus",
-          "source": "SEBI",
-          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/social-worth-technologies-limited-prospectus_106405.html",
-          "date": "2026-12-14"
-        }
-      ],
-      "facts": [
-        {
-          "label": "Company",
-          "value": "Social Worth Technologies Limited",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Website",
-          "value": "www.fibe.in",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Bid / offer opens",
-          "value": "2026-12-10",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Bid / offer closes",
-          "value": "2026-12-14",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Anchor investor bidding",
-          "value": "2026-12-09",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Offer type",
-          "value": "Fresh issue + offer for sale",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Fresh issue",
-          "value": "Up to ₹750 crore",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Face value",
-          "value": "₹5 per share",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Proposed listing",
-          "value": "NSE, BSE",
-          "ref": "RHP cover page"
-        },
-        {
-          "label": "Registrar to the offer",
-          "value": "MUFG Intime India Private Limited",
-          "ref": "RHP cover page"
-        }
-      ],
-      "sections": {
-        "Offer Structure": 459,
-        "Basis for Offer Price": 166,
-        "Risk Factors": 24
       }
     },
     {

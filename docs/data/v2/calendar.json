@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T17:00:53.837Z",
+  "updatedAt": "2026-12-28T20:23:04.690Z",
   "source": "SEBI public filings",
-  "count": 13,
+  "count": 11,
   "items": [
     {
       "name": "Oswal Cables",
@@ -66,54 +66,6 @@
       "filed": "2026-12-16",
       "source": "RHP filed with SEBI",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html"
-    },
-    {
-      "name": "Anjali LabTech",
-      "site": "anjalilabtech.com",
-      "type": "Mainboard",
-      "anchor": "2026-12-17",
-      "open": "2026-12-18",
-      "close": "2026-12-22",
-      "allotment": "2026-12-23",
-      "refund": "2026-12-24",
-      "listing": "2026-12-28",
-      "registrar": "MUFG Intime India Private Limited",
-      "status": "listing",
-      "filed": "2026-12-15",
-      "source": "RHP filed with SEBI",
-      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/anjali-labtech-limited-rhp_106285.html"
-    },
-    {
-      "name": "Oravel Stays",
-      "site": "prismlife.com",
-      "type": "Mainboard",
-      "anchor": "2026-12-10",
-      "open": "2026-12-11",
-      "close": "2026-12-15",
-      "allotment": "2026-12-16",
-      "refund": "2026-12-17",
-      "listing": "2026-12-18",
-      "registrar": "MUFG Intime India Private Limited",
-      "status": "listed",
-      "filed": "2026-12-06",
-      "source": "RHP filed with SEBI",
-      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html"
-    },
-    {
-      "name": "Atomberg Technologies",
-      "site": "atomberg.com",
-      "type": "Mainboard",
-      "anchor": "2026-12-10",
-      "open": "2026-12-11",
-      "close": "2026-12-15",
-      "allotment": "2026-12-16",
-      "refund": "2026-12-17",
-      "listing": "2026-12-18",
-      "registrar": "MUFG Intime India Private Limited",
-      "status": "listed",
-      "filed": "2026-12-07",
-      "source": "RHP filed with SEBI",
-      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html"
     },
     {
       "name": "Sillverton Industries",
@@ -210,6 +162,22 @@
       "filed": "2026-12-14",
       "source": "RHP filed with SEBI",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/hotel-polo-towers-limited-rhp_106258.html"
+    },
+    {
+      "name": "Anjali LabTech",
+      "site": "anjalilabtech.com",
+      "type": "Mainboard",
+      "anchor": "2026-12-17",
+      "open": "2026-12-18",
+      "close": "2026-12-22",
+      "allotment": "2026-12-23",
+      "refund": "2026-12-24",
+      "listing": "2026-12-28",
+      "registrar": "MUFG Intime India Private Limited",
+      "status": "listed",
+      "filed": "2026-12-15",
+      "source": "RHP filed with SEBI",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/anjali-labtech-limited-rhp_106285.html"
     }
   ]
 }

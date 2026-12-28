@@ -244,56 +244,6 @@
    }
   }
  },
- "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/TMC%20TRANSFORMERS%20(INDIA)%20LIMITED-p_p.pdf": {
-  "ok": true,
-  "v": 2,
-  "at": "2026-12-15T10:20:07.552Z",
-  "tries": 1,
-  "cover": {
-   "site": "tmc-india.com",
-   "anchor": "2026-12-03",
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "registrar": "MUFG Intime India Private Limited",
-   "leadManagers": [
-    "Exchanges being BSE Limited",
-    "Private Limited"
-   ],
-   "freshIssue": "",
-   "offerType": "",
-   "faceValue": "₹10",
-   "exchanges": "NSE, BSE",
-   "sections": {
-    "Basis for Issue Price": 151,
-    "Risk Factors": 21
-   }
-  }
- },
- "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Travelstack%20Tech%20Limited-p_p.pdf": {
-  "ok": true,
-  "v": 2,
-  "at": "2026-12-15T10:20:10.784Z",
-  "tries": 1,
-  "cover": {
-   "site": "travelplusapp.com",
-   "anchor": "2026-12-03",
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "registrar": "MUFG Intime India Private Limited",
-   "leadManagers": [
-    "IIFL Capital Services Limited",
-    "Nuvama Wealth Management Limited"
-   ],
-   "freshIssue": "₹200 crore",
-   "offerType": "Fresh issue + offer for sale",
-   "faceValue": "",
-   "exchanges": "NSE, BSE",
-   "sections": {
-    "Basis for Offer Price": 156,
-    "Risk Factors": 22
-   }
-  }
- },
  "https://www.sebi.gov.in/filings/public-issues/dec-2026/swara-baby-products-limited-corrigendum-to-rhp_87659.html": {
   "ok": "",
   "at": "2026-12-13T01:40:19.463Z",
@@ -544,6 +494,15 @@
     "Offer Structure": 405,
     "Risk Factors": 25
    }
+  }
+ },
+ "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-addendum-to-rhp_106501.html": {
+  "ok": true,
+  "at": "2026-12-28T12:30:57.675Z",
+  "cover": {
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "anchor": ""
   }
  }
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:00:59.954Z",
+  "updatedAt": "2026-12-28T12:30:58.033Z",
   "source": "SEBI press releases and public filings",
   "count": 60,
   "items": [
@@ -10,6 +10,14 @@
       "at": "2026-12-28",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/krishna-buildspace-limited-prospectus_106497.html",
       "ipo": "Krishna Buildspace"
+    },
+    {
+      "title": "Oswal Cables: addendum to its offer document",
+      "kind": "addendum",
+      "source": "SEBI filings",
+      "at": "2026-12-24",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-addendum-to-rhp_106501.html",
+      "ipo": "Oswal Cables"
     },
     {
       "title": "Acko Technology & Services filed a draft offer document with SEBI",
@@ -452,22 +460,6 @@
       "ipo": "Mehta Hitech Industries"
     },
     {
-      "title": "TMC Transformers (India) filed its Red Herring Prospectus",
-      "kind": "rhp",
-      "source": "SEBI filings",
-      "at": "2026-11-30",
-      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/tmc-transformers-india-limited-rhp_103902.html",
-      "ipo": "TMC Transformers (India)"
-    },
-    {
-      "title": "Travelstack Tech filed its Red Herring Prospectus",
-      "kind": "rhp",
-      "source": "SEBI filings",
-      "at": "2026-11-30",
-      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html",
-      "ipo": "Travelstack Tech"
-    },
-    {
       "title": "HGS (India) filed its final prospectus",
       "kind": "prospectus",
       "source": "SEBI filings",
@@ -482,6 +474,14 @@
       "at": "2026-11-30",
       "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/foodlink-fandb-holdings-india-limited-prospectus_85365.html",
       "ipo": "Foodlink F&B Holdings India"
+    },
+    {
+      "title": "Vardaan Biotech: corrigendum to its offer document",
+      "kind": "corrigendum",
+      "source": "SEBI filings",
+      "at": "2026-11-28",
+      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/vardaan-biotech-limited-corrigendum-to-drhp_106378.html",
+      "ipo": "Vardaan Biotech"
     }
   ]
 }

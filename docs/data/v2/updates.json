@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-29T09:30:44.765Z",
+  "updatedAt": "2026-12-29T10:00:53.259Z",
   "source": "SEBI press releases and public filings",
   "count": 60,
   "items": [
+    {
+      "title": "S.D. International: addendum to its offer document",
+      "kind": "addendum",
+      "source": "SEBI filings",
+      "at": "2026-12-29",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/s-d-international-limited-addendum-to-drhp_106515.html",
+      "ipo": "S.D. International"
+    },
     {
       "title": "Battery Smart filed a draft offer document with SEBI",
       "kind": "drhp",
@@ -474,14 +482,6 @@
       "at": "2026-12-01",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html",
       "ipo": "Mehta Hitech Industries"
-    },
-    {
-      "title": "HGS (India) filed its final prospectus",
-      "kind": "prospectus",
-      "source": "SEBI filings",
-      "at": "2026-11-30",
-      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/hgs-india-limited-prospectus_102572.html",
-      "ipo": "HGS (India)"
     }
   ]
 }

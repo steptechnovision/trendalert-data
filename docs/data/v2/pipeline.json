@@ -1,8 +1,15 @@
 {
-  "updatedAt": "2026-12-29T09:30:44.765Z",
+  "updatedAt": "2026-12-29T10:00:53.259Z",
   "source": "SEBI public filings",
   "count": 31,
   "items": [
+    {
+      "name": "S.D. International",
+      "filed": "2026-12-29",
+      "board": "Mainboard",
+      "status": "review",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/s-d-international-limited-addendum-to-drhp_106515.html"
+    },
     {
       "name": "Battery Smart",
       "filed": "2026-12-29",
@@ -219,13 +226,6 @@
       "board": "Mainboard",
       "status": "review",
       "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/il-jin-electronics-india-limited-drhp_105795.html"
-    },
-    {
-      "name": "Rediff com India",
-      "filed": "2026-11-14",
-      "board": "Mainboard",
-      "status": "review",
-      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/rediff-com-india-limited-udrhp-i_105794.html"
     }
   ]
 }

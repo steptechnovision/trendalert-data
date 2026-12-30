@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:14:47.262Z",
+  "updatedAt": "2026-12-30T09:30:56.626Z",
   "source": "SEBI public filings",
   "count": 30,
   "items": [
@@ -16,6 +16,13 @@
       "board": "Mainboard",
       "status": "review",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/battery-smart-limited-drhp_106505.html"
+    },
+    {
+      "name": "FarEye Technologies",
+      "filed": "2026-12-28",
+      "board": "Mainboard",
+      "status": "review",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/fareye-technologies-limited-drhp_106536.html"
     },
     {
       "name": "Acko Technology & Services",
@@ -211,13 +218,6 @@
       "board": "Mainboard",
       "status": "review",
       "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sagar-defence-engineering-limited-udrhp-i_105801.html"
-    },
-    {
-      "name": "Il Jin Electronics (India)",
-      "filed": "2026-11-17",
-      "board": "Mainboard",
-      "status": "review",
-      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/il-jin-electronics-india-limited-drhp_105795.html"
     }
   ]
 }

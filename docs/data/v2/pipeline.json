@@ -1,8 +1,15 @@
 {
-  "updatedAt": "2026-12-30T11:01:00.535Z",
+  "updatedAt": "2026-12-30T12:30:49.694Z",
   "source": "SEBI public filings",
   "count": 30,
   "items": [
+    {
+      "name": "Straive",
+      "filed": "2026-12-30",
+      "board": "Mainboard",
+      "status": "review",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/straive-limited-drhp_106545.html"
+    },
     {
       "name": "S.D. International",
       "filed": "2026-12-29",
@@ -211,13 +218,6 @@
       "board": "Mainboard",
       "status": "review",
       "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/eldorado-agritech-limited-addendum-to-the-drhp_105811.html"
-    },
-    {
-      "name": "Sagar Defence Engineering",
-      "filed": "2026-11-19",
-      "board": "Mainboard",
-      "status": "review",
-      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sagar-defence-engineering-limited-udrhp-i_105801.html"
     }
   ]
 }

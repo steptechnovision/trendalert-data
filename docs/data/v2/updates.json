@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-30T11:01:00.536Z",
+  "updatedAt": "2026-12-30T12:30:49.695Z",
   "source": "SEBI press releases and public filings",
   "count": 60,
   "items": [
+    {
+      "title": "Straive filed a draft offer document with SEBI",
+      "kind": "drhp",
+      "source": "SEBI filings",
+      "at": "2026-12-30",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/straive-limited-drhp_106545.html",
+      "ipo": "Straive"
+    },
     {
       "title": "S.D. International: addendum to its offer document",
       "kind": "addendum",
@@ -474,14 +482,6 @@
       "at": "2026-12-02",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/maharashtra-state-electricity-distribution-company-limited-drhp_83102.html",
       "ipo": "Maharashtra State Electricity Distribution Company"
-    },
-    {
-      "title": "Meganet Technologies Global filed a draft offer document with SEBI",
-      "kind": "drhp",
-      "source": "SEBI filings",
-      "at": "2026-12-02",
-      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/meganet-technologies-global-limited-drhp_82612.html",
-      "ipo": "Meganet Technologies Global"
     }
   ]
 }

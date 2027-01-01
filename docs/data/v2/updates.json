@@ -1,8 +1,24 @@
 {
-  "updatedAt": "2027-01-01T10:30:44.367Z",
+  "updatedAt": "2027-01-01T11:01:02.643Z",
   "source": "SEBI press releases and public filings",
   "count": 60,
   "items": [
+    {
+      "title": "Aggcon Equipments filed a draft offer document with SEBI",
+      "kind": "drhp",
+      "source": "SEBI filings",
+      "at": "2027-01-01",
+      "url": "https://www.sebi.gov.in/filings/public-issues/jan-2027/aggcon-equipments-limited-drhp_106613.html",
+      "ipo": "Aggcon Equipments"
+    },
+    {
+      "title": "Zepto: addendum to its offer document",
+      "kind": "addendum",
+      "source": "SEBI filings",
+      "at": "2027-01-01",
+      "url": "https://www.sebi.gov.in/filings/public-issues/jan-2027/zepto-limited-addendum-to-udrhp-i_106611.html",
+      "ipo": "Zepto"
+    },
     {
       "title": "Straive filed a draft offer document with SEBI",
       "kind": "drhp",
@@ -466,22 +482,6 @@
       "at": "2026-12-03",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/razorpay-software-limited-udrhp-i_83084.html",
       "ipo": "Razorpay Software"
-    },
-    {
-      "title": "Gujarat Victory Forgings filed its Red Herring Prospectus",
-      "kind": "rhp",
-      "source": "SEBI filings",
-      "at": "2026-12-02",
-      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html",
-      "ipo": "Gujarat Victory Forgings"
-    },
-    {
-      "title": "Maharashtra State Electricity Distribution Company filed a draft offer document with SEBI",
-      "kind": "drhp",
-      "source": "SEBI filings",
-      "at": "2026-12-02",
-      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/maharashtra-state-electricity-distribution-company-limited-drhp_83102.html",
-      "ipo": "Maharashtra State Electricity Distribution Company"
     }
   ]
 }

@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2027-01-01T10:30:44.367Z",
+  "updatedAt": "2027-01-01T11:01:02.643Z",
   "source": "SEBI public filings",
   "count": 29,
   "items": [
+    {
+      "name": "Aggcon Equipments",
+      "filed": "2027-01-01",
+      "board": "Mainboard",
+      "status": "review",
+      "url": "https://www.sebi.gov.in/filings/public-issues/jan-2027/aggcon-equipments-limited-drhp_106613.html"
+    },
+    {
+      "name": "Zepto",
+      "filed": "2027-01-01",
+      "board": "Mainboard",
+      "status": "review",
+      "url": "https://www.sebi.gov.in/filings/public-issues/jan-2027/zepto-limited-addendum-to-udrhp-i_106611.html"
+    },
     {
       "name": "Straive",
       "filed": "2026-12-30",
@@ -196,20 +210,6 @@
       "board": "Mainboard",
       "status": "review",
       "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/pride-hotels-limited-addendum-to-the-drhp_105935.html"
-    },
-    {
-      "name": "Chartered Speed Limited_Addendum to the",
-      "filed": "2026-11-19",
-      "board": "Mainboard",
-      "status": "review",
-      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/chartered-speed-limited-addendum-to-the-drhp_105815.html"
-    },
-    {
-      "name": "Eldorado Agritech",
-      "filed": "2026-11-19",
-      "board": "Mainboard",
-      "status": "review",
-      "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/eldorado-agritech-limited-addendum-to-the-drhp_105811.html"
     }
   ]
 }

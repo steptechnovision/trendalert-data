@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2027-01-01T13:01:03.718Z",
+  "updatedAt": "2027-01-01T14:30:41.983Z",
   "source": "SEBI press releases and public filings",
   "count": 60,
   "items": [
+    {
+      "title": "Conviction by the Special Court in the prosecution cases",
+      "kind": "press",
+      "source": "SEBI press release",
+      "at": "2027-01-01",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jan-2027/conviction-by-the-special-court-in-the-prosecution-cases_106615.html",
+      "ipo": ""
+    },
     {
       "title": "Aggcon Equipments filed a draft offer document with SEBI",
       "kind": "drhp",
@@ -474,14 +482,6 @@
       "at": "2026-12-04",
       "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/matangi-rubber-limited-prospectus_105976.html",
       "ipo": "Matangi Rubber"
-    },
-    {
-      "title": "Razorpay Software filed a draft offer document with SEBI",
-      "kind": "drhp",
-      "source": "SEBI filings",
-      "at": "2026-12-03",
-      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/razorpay-software-limited-udrhp-i_83084.html",
-      "ipo": "Razorpay Software"
     }
   ]
 }
